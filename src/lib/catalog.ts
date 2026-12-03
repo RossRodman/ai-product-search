@@ -1,6 +1,3 @@
-// Shared vocabulary: the seed generator, the DB and the query parser all use
-// these lists, so the LLM can only pick filter values that exist in the data.
-
 export const CATEGORIES = [
   "protein",
   "snacks",

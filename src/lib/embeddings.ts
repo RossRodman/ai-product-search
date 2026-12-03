@@ -15,7 +15,6 @@ export async function embed(texts: string[]): Promise<number[][]> {
   return res.data.map((d) => d.embedding);
 }
 
-/** pgvector literal: '[0.1,0.2,...]' */
 export function toVectorLiteral(v: number[]): string {
   return `[${v.join(",")}]`;
 }

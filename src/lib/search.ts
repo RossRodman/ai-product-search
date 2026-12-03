@@ -1,6 +1,5 @@
 import type { QueryFilters } from "./query-parser";
 
-/** A product as returned to the client. Every field is copied from a DB row. */
 export type ProductResult = {
   id: string;
   name: string;
@@ -48,11 +47,6 @@ export function rowToResult(row: ProductRow): ProductResult {
   };
 }
 
-/**
- * Hybrid search: hard filters in WHERE, ranking = vector similarity (meaning,
- * synonyms, other languages) + trigram similarity (typos, exact words).
- * Without an embedding it falls back to trigram-only ranking.
- */
 export function buildSearchSql(
   filters: QueryFilters,
   opts: { embedding: string | null; rawQuery: string; limit?: number },
@@ -66,8 +60,10 @@ export function buildSearchSql(
   const where: string[] = [];
   if (filters.category) where.push(`category = ${p(filters.category)}`);
   if (filters.dietary.length) where.push(`dietary @> ${p(filters.dietary)}::text[]`);
-  if (filters.min_price_usd != null) where.push(`price_cents >= ${p(Math.round(filters.min_price_usd * 100))}`);
-  if (filters.max_price_usd != null) where.push(`price_cents <= ${p(Math.round(filters.max_price_usd * 100))}`);
+  if (filters.min_price_usd != null)
+    where.push(`price_cents >= ${p(Math.round(filters.min_price_usd * 100))}`);
+  if (filters.max_price_usd != null)
+    where.push(`price_cents <= ${p(Math.round(filters.max_price_usd * 100))}`);
   if (filters.in_stock_only) where.push(`stock_qty > 0`);
 
   const textQ = p(`${filters.semantic_query} ${opts.rawQuery}`.trim());

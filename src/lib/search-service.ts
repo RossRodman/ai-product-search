@@ -14,7 +14,6 @@ export type SearchResponse = {
 export async function searchProducts(query: string): Promise<SearchResponse> {
   const [{ filters, parser }, embedding] = await Promise.all([
     parseQuery(query),
-    // Embed the raw query in parallel with parsing to save a round trip.
     embeddingsEnabled() ? embed([query]).then(([v]) => toVectorLiteral(v)) : Promise.resolve(null),
   ]);
 

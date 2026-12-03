@@ -1,6 +1,5 @@
 import { Pool } from "pg";
 
-// One pool per server instance (reused across hot reloads in dev).
 const globalForDb = globalThis as unknown as { pgPool?: Pool };
 
 export function getPool(): Pool {
