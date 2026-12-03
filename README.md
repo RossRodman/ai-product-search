@@ -24,23 +24,28 @@ If Claude is unavailable, a heuristic parser is used. If there is no OpenAI key,
 ## Getting started
 
 ```bash
+corepack enable               # once: provides the pnpm version pinned in package.json
 cp .env.example .env          # fill in keys (optional for a first run)
-npm install
-npm run db:up                 # Postgres + pgvector in Docker (port 5433)
-npm run db:setup              # schema + 200 products (+ embeddings if OPENAI_API_KEY is set)
-npm run dev                   # http://localhost:3000
+pnpm install
+pnpm db:up                    # Postgres + pgvector in Docker (port 5433)
+pnpm db:setup                 # schema + 200 products (+ embeddings if OPENAI_API_KEY is set)
+pnpm dev                      # http://localhost:3000
 ```
 
 Claude credentials: `ant auth login` locally, or set `ANTHROPIC_API_KEY` (required on Vercel).
 
 ## Scripts
 
-| Script | What it does |
-|---|---|
-| `npm run data:generate` | Regenerates `data/products.json` (deterministic) |
-| `npm run db:setup` | Creates the schema, upserts the products, adds embeddings |
-| `npm test` | Tests, including "AI never invents a price" |
-| `npm run typecheck` | `tsc --noEmit` |
+| Script                      | What it does                                              |
+| --------------------------- | --------------------------------------------------------- |
+| `pnpm data:generate`        | Regenerates `data/products.json` (deterministic)          |
+| `pnpm db:setup`             | Creates the schema, upserts the products, adds embeddings |
+| `pnpm test`                 | Tests, including "AI never invents a price"               |
+| `pnpm typecheck`            | `tsc --noEmit`                                            |
+| `pnpm lint` / `pnpm format` | ESLint / Prettier                                         |
+| `pnpm test:e2e`             | Playwright E2E (builds the app first)                     |
+
+CI (GitHub Actions) runs lint, format check, typecheck, unit tests, and a production build with E2E on every PR and push to `main`.
 
 ## Layout
 
@@ -59,5 +64,5 @@ tests/                        Vitest
 
 ## Deploying to Vercel
 
-1. Create a Postgres with pgvector (Neon or Supabase), then run `DATABASE_URL=... npm run db:setup` against it.
+1. Create a Postgres with pgvector (Neon or Supabase), then run `DATABASE_URL=... pnpm db:setup` against it.
 2. Import the repo in Vercel, and set `DATABASE_URL`, `ANTHROPIC_API_KEY` and `OPENAI_API_KEY`.

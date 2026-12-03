@@ -9,11 +9,9 @@ CREATE TABLE IF NOT EXISTS products (
   description  TEXT NOT NULL,
   tags         TEXT[] NOT NULL DEFAULT '{}',
   dietary      TEXT[] NOT NULL DEFAULT '{}',
-  -- Money as integer cents: the only source of truth for prices.
   price_cents  INTEGER NOT NULL CHECK (price_cents >= 0),
   currency     TEXT NOT NULL DEFAULT 'USD',
   stock_qty    INTEGER NOT NULL DEFAULT 0 CHECK (stock_qty >= 0),
-  -- Text used both for the embedding and for fuzzy (typo-tolerant) matching.
   search_text  TEXT NOT NULL,
   embedding    vector(1536),
   updated_at   TIMESTAMPTZ NOT NULL DEFAULT now()

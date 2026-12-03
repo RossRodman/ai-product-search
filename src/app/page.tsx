@@ -3,7 +3,12 @@
 import { useState } from "react";
 import type { SearchResponse } from "@/lib/search-service";
 
-const EXAMPLES = ["vegan protein under $40", "веганський протеїн до 40$", "chocolat protien bar", "cheapest keto snack"];
+const EXAMPLES = [
+  "vegan protein under $40",
+  "веганський протеїн до 40$",
+  "chocolat protien bar",
+  "cheapest keto snack",
+];
 
 export default function Home() {
   const [query, setQuery] = useState("");
@@ -31,7 +36,9 @@ export default function Home() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-12">
       <h1 className="text-2xl font-semibold">AI product search</h1>
-      <p className="mt-1 text-sm text-neutral-500">Ask in your own words. Prices and stock come only from the store database.</p>
+      <p className="mt-1 text-sm text-neutral-500">
+        Ask in your own words. Prices and stock come only from the store database.
+      </p>
 
       <form
         className="mt-6 flex gap-2"
@@ -46,14 +53,21 @@ export default function Home() {
           placeholder="vegan protein under $40"
           className="flex-1 rounded-md border border-neutral-300 px-3 py-2 dark:border-neutral-700 dark:bg-neutral-900"
         />
-        <button disabled={loading} className="rounded-md bg-black px-4 py-2 text-white disabled:opacity-50 dark:bg-white dark:text-black">
+        <button
+          disabled={loading}
+          className="rounded-md bg-black px-4 py-2 text-white disabled:opacity-50 dark:bg-white dark:text-black"
+        >
           {loading ? "Searching…" : "Search"}
         </button>
       </form>
 
       <div className="mt-3 flex flex-wrap gap-2">
         {EXAMPLES.map((ex) => (
-          <button key={ex} onClick={() => search(ex)} className="rounded-full border px-3 py-1 text-xs text-neutral-600 dark:text-neutral-300">
+          <button
+            key={ex}
+            onClick={() => search(ex)}
+            className="rounded-full border px-3 py-1 text-xs text-neutral-600 dark:text-neutral-300"
+          >
             {ex}
           </button>
         ))}

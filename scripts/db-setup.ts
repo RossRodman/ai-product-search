@@ -1,7 +1,3 @@
-/**
- * Creates the schema and loads data/products.json (with embeddings if OPENAI_API_KEY is set).
- * Safe to re-run: upserts by id. Run: npm run db:setup
- */
 import "dotenv/config";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -58,8 +54,20 @@ async function main() {
          search_text = EXCLUDED.search_text,
          embedding = COALESCE(EXCLUDED.embedding, products.embedding),
          updated_at = now()`,
-      [p.id, p.name, p.brand, p.category, p.description, p.tags, p.dietary,
-        p.price_cents, p.currency, p.stock_qty, texts[i], vectors[i]],
+      [
+        p.id,
+        p.name,
+        p.brand,
+        p.category,
+        p.description,
+        p.tags,
+        p.dietary,
+        p.price_cents,
+        p.currency,
+        p.stock_qty,
+        texts[i],
+        vectors[i],
+      ],
     );
   }
   console.log(`Loaded ${products.length} products`);

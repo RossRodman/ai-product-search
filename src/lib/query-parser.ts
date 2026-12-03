@@ -3,16 +3,13 @@ import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod";
 import { CATEGORIES, DIETARY_TAGS, SORT_OPTIONS } from "./catalog";
 
-/**
- * What the LLM is allowed to return: search *intent* only.
- * There is deliberately no field for product names, prices or stock of
- * specific products. Those come from the database, never from the model.
- */
 export const QueryFiltersSchema = z
   .object({
     semantic_query: z
       .string()
-      .describe("The product being looked for, in English, without price/stock words. Fix typos, expand synonyms."),
+      .describe(
+        "The product being looked for, in English, without price/stock words. Fix typos, expand synonyms.",
+      ),
     category: z.enum(CATEGORIES).nullable(),
     dietary: z.array(z.enum(DIETARY_TAGS)),
     min_price_usd: z.number().nullable(),
@@ -40,13 +37,12 @@ export async function parseQueryWithClaude(query: string): Promise<QueryFilters>
   const response = await client.beta.messages.parse({
     model: process.env.ANTHROPIC_MODEL || "claude-opus-5-5",
     max_tokens: 2048,
-    // If a safety classifier declines, the API retries on a fallback model.
     betas: ["server-side-fallback-2026-07-01"],
     fallbacks: "default",
     system: SYSTEM_PROMPT,
     messages: [{ role: "user", content: query }],
     output_config: {
-      effort: "low", // simple extraction: keep latency and cost down
+      effort: "low",
       format: betaZodOutputFormat(QueryFiltersSchema),
     },
   });
@@ -57,10 +53,6 @@ export async function parseQueryWithClaude(query: string): Promise<QueryFilters>
   return response.parsed_output;
 }
 
-/**
- * No-LLM fallback: used when Claude is unavailable, and in tests.
- * Catches the most common patterns only.
- */
 export function parseQueryHeuristic(query: string): QueryFilters {
   const q = query.toLowerCase();
   const num = (re: RegExp) => {
@@ -90,7 +82,9 @@ export function parseQueryHeuristic(query: string): QueryFilters {
   };
 }
 
-export async function parseQuery(query: string): Promise<{ filters: QueryFilters; parser: "claude" | "heuristic" }> {
+export async function parseQuery(
+  query: string,
+): Promise<{ filters: QueryFilters; parser: "claude" | "heuristic" }> {
   try {
     return { filters: await parseQueryWithClaude(query), parser: "claude" };
   } catch (err) {
