@@ -4,3 +4,4 @@ pnpm-lock.yaml
 data/products.json
 playwright-report
 test-results
+drizzle/meta
