@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { QueryFiltersSchema, parseQueryHeuristic } from "@/lib/query-parser";
-import { buildSearchSql, rowToResult, type ProductRow } from "@/lib/search";
+import { drizzle } from "drizzle-orm/node-postgres";
+import { buildSearchQuery, rowToResult, type ProductRow } from "@/lib/search";
+import * as schema from "@/lib/schema";
 
 describe("AI cannot supply prices", () => {
   it("the LLM output schema has no product or price fields", () => {
@@ -33,9 +35,9 @@ describe("AI cannot supply prices", () => {
       category: "protein",
       description: "…",
       dietary: ["vegan"],
-      price_cents: 3499,
+      priceCents: 3499,
       currency: "USD",
-      stock_qty: 0,
+      stockQty: 0,
       score: 0.9,
     };
     const result = rowToResult(row);
@@ -55,9 +57,20 @@ describe("query → filters → SQL", () => {
 
   it("turns the price limit into a parameterised cents filter", () => {
     const f = parseQueryHeuristic("vegan protein under $40");
-    const sql = buildSearchSql(f, { embedding: null, rawQuery: "vegan protein under $40" });
-    expect(sql.text).toMatch(/price_cents <= \$\d+/);
-    expect(sql.values).toContain(4000);
-    expect(sql.text).not.toContain("4000");
+    const db = drizzle.mock({ schema });
+    const query = buildSearchQuery(db, f, { embedding: null, rawQuery: "vegan protein under $40" }).toSQL();
+    expect(query.sql).toMatch(/"products"\."price_cents" <= \$\d+/);
+    expect(query.params).toContain(4000);
+    expect(query.sql).not.toContain("4000");
+  });
+
+  it("adds vector similarity only when an embedding is available", () => {
+    const f = parseQueryHeuristic("vegan protein");
+    const db = drizzle.mock({ schema });
+    const keyword = buildSearchQuery(db, f, { embedding: null, rawQuery: "vegan protein" }).toSQL();
+    const hybrid = buildSearchQuery(db, f, { embedding: [0.1, 0.2], rawQuery: "vegan protein" }).toSQL();
+    expect(keyword.sql).not.toContain("<=>");
+    expect(hybrid.sql).toContain("<=>");
+    expect(hybrid.params).toContain("[0.1,0.2]");
   });
 });
