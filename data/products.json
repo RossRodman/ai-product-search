@@ -1,10 +1,111 @@
 [
   {
     "id": "p001",
-    "name": "Pea Protein Isolate (Vanilla)",
-    "brand": "BlueCrest",
+    "name": "Egg White Protein (Vanilla)",
+    "brand": "TrueForm",
     "category": "protein",
-    "description": "BlueCrest Pea Protein Isolate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "description": "TrueForm Egg White Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegetarian",
+      "lactose-free"
+    ],
+    "price_cents": 4799,
+    "currency": "USD",
+    "stock_qty": 39
+  },
+  {
+    "id": "p002",
+    "name": "Hemp Protein Powder (Salted Caramel)",
+    "brand": "Vitalis",
+    "category": "protein",
+    "description": "Vitalis Hemp Protein Powder: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegan",
+      "keto"
+    ],
+    "price_cents": 2099,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p003",
+    "name": "Soy Protein Powder (Vanilla)",
+    "brand": "Oak & Oat",
+    "category": "protein",
+    "description": "Oak & Oat Soy Protein Powder: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 5499,
+    "currency": "USD",
+    "stock_qty": 78
+  },
+  {
+    "id": "p004",
+    "name": "Egg White Protein (Chocolate)",
+    "brand": "PurePath",
+    "category": "protein",
+    "description": "PurePath Egg White Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegetarian",
+      "lactose-free"
+    ],
+    "price_cents": 3699,
+    "currency": "USD",
+    "stock_qty": 104
+  },
+  {
+    "id": "p005",
+    "name": "Brown Rice Protein (Chocolate)",
+    "brand": "Oak & Oat",
+    "category": "protein",
+    "description": "Oak & Oat Brown Rice Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free",
+      "organic"
+    ],
+    "price_cents": 3099,
+    "currency": "USD",
+    "stock_qty": 36
+  },
+  {
+    "id": "p006",
+    "name": "Pea Protein Isolate (Chocolate)",
+    "brand": "NorthPeak",
+    "category": "protein",
+    "description": "NorthPeak Pea Protein Isolate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
     "tags": [
       "protein powder",
       "muscle",
@@ -15,150 +116,137 @@
       "vegan",
       "gluten-free"
     ],
-    "price_cents": 4599,
+    "price_cents": 5899,
     "currency": "USD",
-    "stock_qty": 80
-  },
-  {
-    "id": "p002",
-    "name": "Protein Bar (Unflavored)",
-    "brand": "Oak & Oat",
-    "category": "snacks",
-    "description": "Oak & Oat Protein Bar: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 1199,
-    "currency": "USD",
-    "stock_qty": 103
-  },
-  {
-    "id": "p003",
-    "name": "Vitamin D3 + K2 (Vanilla)",
-    "brand": "PurePath",
-    "category": "vitamins",
-    "description": "PurePath Vitamin D3 + K2: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 4099,
-    "currency": "USD",
-    "stock_qty": 36
-  },
-  {
-    "id": "p004",
-    "name": "Pre-Workout Energy (Unflavored)",
-    "brand": "Oak & Oat",
-    "category": "pre-workout",
-    "description": "Oak & Oat Pre-Workout Energy: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 4599,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p005",
-    "name": "Oat Milk Barista (Chocolate)",
-    "brand": "TrueForm",
-    "category": "drinks",
-    "description": "TrueForm Oat Milk Barista: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 399,
-    "currency": "USD",
-    "stock_qty": 3
-  },
-  {
-    "id": "p006",
-    "name": "Overnight Oats (Vanilla)",
-    "brand": "NorthPeak",
-    "category": "breakfast",
-    "description": "NorthPeak Overnight Oats: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 799,
-    "currency": "USD",
-    "stock_qty": 63
+    "stock_qty": 84
   },
   {
     "id": "p007",
-    "name": "Almond Flour (Chocolate)",
-    "brand": "GreenRoot",
-    "category": "baking",
-    "description": "GreenRoot Almond Flour: pantry staple for healthier baking.",
+    "name": "Brown Rice Protein (Vanilla)",
+    "brand": "Kinfolk Nutrition",
+    "category": "protein",
+    "description": "Kinfolk Nutrition Brown Rice Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
     "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free",
+      "organic"
+    ],
+    "price_cents": 2399,
+    "currency": "USD",
+    "stock_qty": 52
+  },
+  {
+    "id": "p008",
+    "name": "Pea Protein Isolate (Unflavored)",
+    "brand": "Kinfolk Nutrition",
+    "category": "protein",
+    "description": "Kinfolk Nutrition Pea Protein Isolate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
     ],
     "dietary": [
       "vegan",
       "gluten-free"
     ],
-    "price_cents": 1899,
-    "currency": "USD",
-    "stock_qty": 97
-  },
-  {
-    "id": "p008",
-    "name": "Natural Deodorant (Unflavored)",
-    "brand": "Vitalis",
-    "category": "personal-care",
-    "description": "Vitalis Natural Deodorant: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 499,
+    "price_cents": 2699,
     "currency": "USD",
     "stock_qty": 0
   },
   {
     "id": "p009",
-    "name": "Whey Protein Concentrate (Chocolate)",
-    "brand": "Oak & Oat",
+    "name": "Plant Protein Blend (Salted Caramel)",
+    "brand": "NorthPeak",
     "category": "protein",
-    "description": "Oak & Oat Whey Protein Concentrate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "description": "NorthPeak Plant Protein Blend: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 4099,
+    "currency": "USD",
+    "stock_qty": 74
+  },
+  {
+    "id": "p010",
+    "name": "Casein Night Protein (Salted Caramel)",
+    "brand": "TrueForm",
+    "category": "protein",
+    "description": "TrueForm Casein Night Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "price_cents": 2399,
+    "currency": "USD",
+    "stock_qty": 113
+  },
+  {
+    "id": "p011",
+    "name": "Egg White Protein (Unflavored)",
+    "brand": "PurePath",
+    "category": "protein",
+    "description": "PurePath Egg White Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegetarian",
+      "lactose-free"
+    ],
+    "price_cents": 6099,
+    "currency": "USD",
+    "stock_qty": 63
+  },
+  {
+    "id": "p012",
+    "name": "Hemp Protein Powder (Vanilla)",
+    "brand": "TrueForm",
+    "category": "protein",
+    "description": "TrueForm Hemp Protein Powder: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegan",
+      "keto"
+    ],
+    "price_cents": 2599,
+    "currency": "USD",
+    "stock_qty": 68
+  },
+  {
+    "id": "p013",
+    "name": "Whey Protein Concentrate (Unflavored)",
+    "brand": "Kinfolk Nutrition",
+    "category": "protein",
+    "description": "Kinfolk Nutrition Whey Protein Concentrate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
     "tags": [
       "protein powder",
       "muscle",
@@ -168,150 +256,32 @@
     "dietary": [
       "vegetarian"
     ],
-    "price_cents": 3399,
+    "price_cents": 4499,
     "currency": "USD",
-    "stock_qty": 25
-  },
-  {
-    "id": "p010",
-    "name": "Almond Butter Bites (Chocolate)",
-    "brand": "Sunfield",
-    "category": "snacks",
-    "description": "Sunfield Almond Butter Bites: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegetarian",
-      "gluten-free"
-    ],
-    "price_cents": 2999,
-    "currency": "USD",
-    "stock_qty": 24
-  },
-  {
-    "id": "p011",
-    "name": "Magnesium Glycinate (Berry)",
-    "brand": "PurePath",
-    "category": "vitamins",
-    "description": "PurePath Magnesium Glycinate: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 1099,
-    "currency": "USD",
-    "stock_qty": 81
-  },
-  {
-    "id": "p012",
-    "name": "Creatine Monohydrate (Original)",
-    "brand": "Kinfolk Nutrition",
-    "category": "pre-workout",
-    "description": "Kinfolk Nutrition Creatine Monohydrate: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 1799,
-    "currency": "USD",
-    "stock_qty": 51
-  },
-  {
-    "id": "p013",
-    "name": "Cold Brew Coffee (Chocolate)",
-    "brand": "GreenRoot",
-    "category": "drinks",
-    "description": "GreenRoot Cold Brew Coffee: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 599,
-    "currency": "USD",
-    "stock_qty": 0
+    "stock_qty": 41
   },
   {
     "id": "p014",
-    "name": "Granola Clusters (Berry)",
-    "brand": "Vitalis",
-    "category": "breakfast",
-    "description": "Vitalis Granola Clusters: quick and filling start to the day.",
+    "name": "Pea Protein Isolate (Vanilla)",
+    "brand": "Oak & Oat",
+    "category": "protein",
+    "description": "Oak & Oat Pea Protein Isolate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
     "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 1699,
-    "currency": "USD",
-    "stock_qty": 9
-  },
-  {
-    "id": "p015",
-    "name": "Coconut Sugar (Unflavored)",
-    "brand": "Kinfolk Nutrition",
-    "category": "baking",
-    "description": "Kinfolk Nutrition Coconut Sugar: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
     ],
     "dietary": [
       "vegan",
-      "organic"
+      "gluten-free"
     ],
-    "price_cents": 899,
+    "price_cents": 3799,
     "currency": "USD",
-    "stock_qty": 21
+    "stock_qty": 36
   },
   {
-    "id": "p016",
-    "name": "Bamboo Toothbrush Set (Original)",
-    "brand": "TrueForm",
-    "category": "personal-care",
-    "description": "TrueForm Bamboo Toothbrush Set: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 799,
-    "currency": "USD",
-    "stock_qty": 67
-  },
-  {
-    "id": "p017",
+    "id": "p015",
     "name": "Plant Protein Blend (Chocolate)",
     "brand": "Vitalis",
     "category": "protein",
@@ -326,468 +296,73 @@
       "vegan",
       "organic"
     ],
-    "price_cents": 5399,
+    "price_cents": 6999,
     "currency": "USD",
-    "stock_qty": 71
+    "stock_qty": 120
+  },
+  {
+    "id": "p016",
+    "name": "Casein Night Protein (Unflavored)",
+    "brand": "TrueForm",
+    "category": "protein",
+    "description": "TrueForm Casein Night Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "price_cents": 4499,
+    "currency": "USD",
+    "stock_qty": 36
+  },
+  {
+    "id": "p017",
+    "name": "Plant Protein Blend (Vanilla)",
+    "brand": "GreenRoot",
+    "category": "protein",
+    "description": "GreenRoot Plant Protein Blend: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 6099,
+    "currency": "USD",
+    "stock_qty": 95
   },
   {
     "id": "p018",
-    "name": "Roasted Chickpeas (Berry)",
-    "brand": "Sunfield",
-    "category": "snacks",
-    "description": "Sunfield Roasted Chickpeas: a satisfying snack between meals, box of 12.",
+    "name": "Pea Protein Isolate (Salted Caramel)",
+    "brand": "Kinfolk Nutrition",
+    "category": "protein",
+    "description": "Kinfolk Nutrition Pea Protein Isolate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
     "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
     ],
     "dietary": [
       "vegan",
       "gluten-free"
     ],
-    "price_cents": 1199,
+    "price_cents": 2499,
     "currency": "USD",
-    "stock_qty": 101
+    "stock_qty": 99
   },
   {
     "id": "p019",
-    "name": "Omega-3 Algae Oil (Chocolate)",
-    "brand": "Kinfolk Nutrition",
-    "category": "vitamins",
-    "description": "Kinfolk Nutrition Omega-3 Algae Oil: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 4099,
-    "currency": "USD",
-    "stock_qty": 65
-  },
-  {
-    "id": "p020",
-    "name": "BCAA Powder (Original)",
-    "brand": "GreenRoot",
-    "category": "pre-workout",
-    "description": "GreenRoot BCAA Powder: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 4599,
-    "currency": "USD",
-    "stock_qty": 94
-  },
-  {
-    "id": "p021",
-    "name": "Kombucha Ginger (Original)",
-    "brand": "NorthPeak",
-    "category": "drinks",
-    "description": "NorthPeak Kombucha Ginger: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 1599,
-    "currency": "USD",
-    "stock_qty": 15
-  },
-  {
-    "id": "p022",
-    "name": "Chia Pudding Mix (Unflavored)",
-    "brand": "GreenRoot",
-    "category": "breakfast",
-    "description": "GreenRoot Chia Pudding Mix: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 1899,
-    "currency": "USD",
-    "stock_qty": 26
-  },
-  {
-    "id": "p023",
-    "name": "Gluten-Free Flour Mix (Berry)",
-    "brand": "GreenRoot",
-    "category": "baking",
-    "description": "GreenRoot Gluten-Free Flour Mix: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 1599,
-    "currency": "USD",
-    "stock_qty": 24
-  },
-  {
-    "id": "p024",
-    "name": "Collagen Face Cream (Vanilla)",
-    "brand": "TrueForm",
-    "category": "personal-care",
-    "description": "TrueForm Collagen Face Cream: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [],
-    "price_cents": 1599,
-    "currency": "USD",
-    "stock_qty": 47
-  },
-  {
-    "id": "p025",
-    "name": "Soy Protein Powder (Berry)",
-    "brand": "TrueForm",
-    "category": "protein",
-    "description": "TrueForm Soy Protein Powder: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 4099,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p026",
-    "name": "Dark Chocolate Rice Cakes (Berry)",
-    "brand": "BlueCrest",
-    "category": "snacks",
-    "description": "BlueCrest Dark Chocolate Rice Cakes: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "keto",
-      "sugar-free"
-    ],
-    "price_cents": 3099,
-    "currency": "USD",
-    "stock_qty": 25
-  },
-  {
-    "id": "p027",
-    "name": "Multivitamin (Berry)",
-    "brand": "Vitalis",
-    "category": "vitamins",
-    "description": "Vitalis Multivitamin: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 1499,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p028",
-    "name": "Electrolyte Mix (Vanilla)",
-    "brand": "Sunfield",
-    "category": "pre-workout",
-    "description": "Sunfield Electrolyte Mix: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "sugar-free",
-      "keto"
-    ],
-    "price_cents": 2699,
-    "currency": "USD",
-    "stock_qty": 40
-  },
-  {
-    "id": "p029",
-    "name": "Matcha Latte Mix (Vanilla)",
-    "brand": "PurePath",
-    "category": "drinks",
-    "description": "PurePath Matcha Latte Mix: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 2999,
-    "currency": "USD",
-    "stock_qty": 118
-  },
-  {
-    "id": "p030",
-    "name": "Protein Pancake Mix (Unflavored)",
-    "brand": "GreenRoot",
-    "category": "breakfast",
-    "description": "GreenRoot Protein Pancake Mix: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 1599,
-    "currency": "USD",
-    "stock_qty": 47
-  },
-  {
-    "id": "p031",
-    "name": "Cacao Powder (Original)",
-    "brand": "Vitalis",
-    "category": "baking",
-    "description": "Vitalis Cacao Powder: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 1599,
-    "currency": "USD",
-    "stock_qty": 40
-  },
-  {
-    "id": "p032",
-    "name": "Vegan Lip Balm (Unflavored)",
-    "brand": "IronLeaf",
-    "category": "personal-care",
-    "description": "IronLeaf Vegan Lip Balm: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 2199,
-    "currency": "USD",
-    "stock_qty": 65
-  },
-  {
-    "id": "p033",
-    "name": "Brown Rice Protein (Berry)",
-    "brand": "PurePath",
-    "category": "protein",
-    "description": "PurePath Brown Rice Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free",
-      "organic"
-    ],
-    "price_cents": 3899,
-    "currency": "USD",
-    "stock_qty": 38
-  },
-  {
-    "id": "p034",
-    "name": "Keto Cookie (Vanilla)",
-    "brand": "PurePath",
-    "category": "snacks",
-    "description": "PurePath Keto Cookie: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 799,
-    "currency": "USD",
-    "stock_qty": 37
-  },
-  {
-    "id": "p035",
-    "name": "Vitamin B12 (Unflavored)",
-    "brand": "IronLeaf",
-    "category": "vitamins",
-    "description": "IronLeaf Vitamin B12: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 999,
-    "currency": "USD",
-    "stock_qty": 24
-  },
-  {
-    "id": "p036",
-    "name": "Beta-Alanine (Unflavored)",
-    "brand": "IronLeaf",
-    "category": "pre-workout",
-    "description": "IronLeaf Beta-Alanine: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 4699,
-    "currency": "USD",
-    "stock_qty": 97
-  },
-  {
-    "id": "p037",
-    "name": "Almond Milk Unsweetened (Original)",
-    "brand": "GreenRoot",
-    "category": "drinks",
-    "description": "GreenRoot Almond Milk Unsweetened: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free",
-      "keto"
-    ],
-    "price_cents": 2599,
-    "currency": "USD",
-    "stock_qty": 100
-  },
-  {
-    "id": "p038",
-    "name": "Muesli No Added Sugar (Chocolate)",
-    "brand": "Vitalis",
-    "category": "breakfast",
-    "description": "Vitalis Muesli No Added Sugar: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 699,
-    "currency": "USD",
-    "stock_qty": 96
-  },
-  {
-    "id": "p039",
-    "name": "Erythritol Sweetener (Original)",
-    "brand": "IronLeaf",
-    "category": "baking",
-    "description": "IronLeaf Erythritol Sweetener: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free",
-      "keto"
-    ],
-    "price_cents": 1399,
-    "currency": "USD",
-    "stock_qty": 59
-  },
-  {
-    "id": "p040",
-    "name": "Charcoal Toothpaste (Vanilla)",
-    "brand": "TrueForm",
-    "category": "personal-care",
-    "description": "TrueForm Charcoal Toothpaste: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 3099,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p041",
-    "name": "Casein Night Protein (Original)",
+    "name": "Casein Night Protein (Chocolate)",
     "brand": "GreenRoot",
     "category": "protein",
     "description": "GreenRoot Casein Night Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
@@ -801,155 +376,16 @@
       "vegetarian",
       "gluten-free"
     ],
-    "price_cents": 4899,
+    "price_cents": 7699,
     "currency": "USD",
-    "stock_qty": 91
+    "stock_qty": 86
   },
   {
-    "id": "p042",
-    "name": "Trail Mix (Unflavored)",
-    "brand": "TrueForm",
-    "category": "snacks",
-    "description": "TrueForm Trail Mix: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 2299,
-    "currency": "USD",
-    "stock_qty": 102
-  },
-  {
-    "id": "p043",
-    "name": "Iron + Vitamin C (Chocolate)",
-    "brand": "IronLeaf",
-    "category": "vitamins",
-    "description": "IronLeaf Iron + Vitamin C: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "gluten-free"
-    ],
-    "price_cents": 2499,
-    "currency": "USD",
-    "stock_qty": 81
-  },
-  {
-    "id": "p044",
-    "name": "Caffeine-Free Pump (Vanilla)",
-    "brand": "Kinfolk Nutrition",
-    "category": "pre-workout",
-    "description": "Kinfolk Nutrition Caffeine-Free Pump: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 4299,
-    "currency": "USD",
-    "stock_qty": 101
-  },
-  {
-    "id": "p045",
-    "name": "Protein Coffee (Berry)",
-    "brand": "IronLeaf",
-    "category": "drinks",
-    "description": "IronLeaf Protein Coffee: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegetarian",
-      "gluten-free"
-    ],
-    "price_cents": 399,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p046",
-    "name": "Buckwheat Porridge (Berry)",
-    "brand": "Sunfield",
-    "category": "breakfast",
-    "description": "Sunfield Buckwheat Porridge: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free",
-      "organic"
-    ],
-    "price_cents": 2399,
-    "currency": "USD",
-    "stock_qty": 55
-  },
-  {
-    "id": "p047",
-    "name": "Flaxseed Meal (Vanilla)",
-    "brand": "GreenRoot",
-    "category": "baking",
-    "description": "GreenRoot Flaxseed Meal: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 899,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p048",
-    "name": "Shea Body Butter (Berry)",
-    "brand": "PurePath",
-    "category": "personal-care",
-    "description": "PurePath Shea Body Butter: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 1999,
-    "currency": "USD",
-    "stock_qty": 85
-  },
-  {
-    "id": "p049",
+    "id": "p020",
     "name": "Hemp Protein Powder (Unflavored)",
-    "brand": "Sunfield",
+    "brand": "BlueCrest",
     "category": "protein",
-    "description": "Sunfield Hemp Protein Powder: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "description": "BlueCrest Hemp Protein Powder: 20-30 g of protein per serving, mixes easily with water or plant milk.",
     "tags": [
       "protein powder",
       "muscle",
@@ -960,934 +396,13 @@
       "vegan",
       "keto"
     ],
-    "price_cents": 3099,
+    "price_cents": 3199,
     "currency": "USD",
-    "stock_qty": 62
+    "stock_qty": 20
   },
   {
-    "id": "p050",
-    "name": "Seaweed Crisps (Chocolate)",
-    "brand": "Vitalis",
-    "category": "snacks",
-    "description": "Vitalis Seaweed Crisps: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 1799,
-    "currency": "USD",
-    "stock_qty": 39
-  },
-  {
-    "id": "p051",
-    "name": "Zinc Picolinate (Unflavored)",
-    "brand": "GreenRoot",
-    "category": "vitamins",
-    "description": "GreenRoot Zinc Picolinate: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 2699,
-    "currency": "USD",
-    "stock_qty": 63
-  },
-  {
-    "id": "p052",
-    "name": "L-Citrulline (Vanilla)",
-    "brand": "BlueCrest",
-    "category": "pre-workout",
-    "description": "BlueCrest L-Citrulline: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 3399,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p053",
-    "name": "Sparkling Electrolyte Water (Original)",
-    "brand": "GreenRoot",
-    "category": "drinks",
-    "description": "GreenRoot Sparkling Electrolyte Water: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 2799,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p054",
-    "name": "Keto Cereal (Original)",
-    "brand": "Vitalis",
-    "category": "breakfast",
-    "description": "Vitalis Keto Cereal: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "keto",
-      "gluten-free"
-    ],
-    "price_cents": 1499,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p055",
-    "name": "Vanilla Extract (Unflavored)",
-    "brand": "NorthPeak",
-    "category": "baking",
-    "description": "NorthPeak Vanilla Extract: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 1099,
-    "currency": "USD",
-    "stock_qty": 84
-  },
-  {
-    "id": "p056",
-    "name": "Aloe Vera Gel (Berry)",
-    "brand": "NorthPeak",
-    "category": "personal-care",
-    "description": "NorthPeak Aloe Vera Gel: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 3899,
-    "currency": "USD",
-    "stock_qty": 79
-  },
-  {
-    "id": "p057",
-    "name": "Egg White Protein (Vanilla)",
-    "brand": "Oak & Oat",
-    "category": "protein",
-    "description": "Oak & Oat Egg White Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegetarian",
-      "lactose-free"
-    ],
-    "price_cents": 6699,
-    "currency": "USD",
-    "stock_qty": 21
-  },
-  {
-    "id": "p058",
-    "name": "Oat Energy Balls (Berry)",
-    "brand": "NorthPeak",
-    "category": "snacks",
-    "description": "NorthPeak Oat Energy Balls: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "gluten-free"
-    ],
-    "price_cents": 499,
-    "currency": "USD",
-    "stock_qty": 80
-  },
-  {
-    "id": "p059",
-    "name": "Probiotic 30B (Chocolate)",
-    "brand": "Oak & Oat",
-    "category": "vitamins",
-    "description": "Oak & Oat Probiotic 30B: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegetarian",
-      "lactose-free"
-    ],
-    "price_cents": 4399,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p060",
-    "name": "Beetroot Nitrate Shot (Chocolate)",
-    "brand": "IronLeaf",
-    "category": "pre-workout",
-    "description": "IronLeaf Beetroot Nitrate Shot: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 2699,
-    "currency": "USD",
-    "stock_qty": 64
-  },
-  {
-    "id": "p061",
-    "name": "Golden Turmeric Latte (Original)",
-    "brand": "Kinfolk Nutrition",
-    "category": "drinks",
-    "description": "Kinfolk Nutrition Golden Turmeric Latte: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 2899,
-    "currency": "USD",
-    "stock_qty": 62
-  },
-  {
-    "id": "p062",
-    "name": "Nut Butter (Chocolate)",
-    "brand": "Kinfolk Nutrition",
-    "category": "breakfast",
-    "description": "Kinfolk Nutrition Nut Butter: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 1799,
-    "currency": "USD",
-    "stock_qty": 97
-  },
-  {
-    "id": "p063",
-    "name": "Oat Flour (Unflavored)",
-    "brand": "Vitalis",
-    "category": "baking",
-    "description": "Vitalis Oat Flour: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 1799,
-    "currency": "USD",
-    "stock_qty": 82
-  },
-  {
-    "id": "p064",
-    "name": "Mineral Sunscreen SPF 50 (Chocolate)",
-    "brand": "Oak & Oat",
-    "category": "personal-care",
-    "description": "Oak & Oat Mineral Sunscreen SPF 50: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 3899,
-    "currency": "USD",
-    "stock_qty": 91
-  },
-  {
-    "id": "p065",
-    "name": "Pea Protein Isolate (Original)",
-    "brand": "BlueCrest",
-    "category": "protein",
-    "description": "BlueCrest Pea Protein Isolate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 5899,
-    "currency": "USD",
-    "stock_qty": 46
-  },
-  {
-    "id": "p066",
-    "name": "Protein Bar (Unflavored)",
-    "brand": "IronLeaf",
-    "category": "snacks",
-    "description": "IronLeaf Protein Bar: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 3099,
-    "currency": "USD",
-    "stock_qty": 40
-  },
-  {
-    "id": "p067",
-    "name": "Vitamin D3 + K2 (Vanilla)",
-    "brand": "TrueForm",
-    "category": "vitamins",
-    "description": "TrueForm Vitamin D3 + K2: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 3099,
-    "currency": "USD",
-    "stock_qty": 82
-  },
-  {
-    "id": "p068",
-    "name": "Pre-Workout Energy (Berry)",
-    "brand": "PurePath",
-    "category": "pre-workout",
-    "description": "PurePath Pre-Workout Energy: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 5799,
-    "currency": "USD",
-    "stock_qty": 32
-  },
-  {
-    "id": "p069",
-    "name": "Oat Milk Barista (Original)",
-    "brand": "Sunfield",
-    "category": "drinks",
-    "description": "Sunfield Oat Milk Barista: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 2299,
-    "currency": "USD",
-    "stock_qty": 22
-  },
-  {
-    "id": "p070",
-    "name": "Overnight Oats (Unflavored)",
-    "brand": "Kinfolk Nutrition",
-    "category": "breakfast",
-    "description": "Kinfolk Nutrition Overnight Oats: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 1499,
-    "currency": "USD",
-    "stock_qty": 8
-  },
-  {
-    "id": "p071",
-    "name": "Almond Flour (Berry)",
-    "brand": "TrueForm",
-    "category": "baking",
-    "description": "TrueForm Almond Flour: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 1599,
-    "currency": "USD",
-    "stock_qty": 53
-  },
-  {
-    "id": "p072",
-    "name": "Natural Deodorant (Vanilla)",
-    "brand": "Sunfield",
-    "category": "personal-care",
-    "description": "Sunfield Natural Deodorant: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 2299,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p073",
-    "name": "Whey Protein Concentrate (Original)",
-    "brand": "NorthPeak",
-    "category": "protein",
-    "description": "NorthPeak Whey Protein Concentrate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 2599,
-    "currency": "USD",
-    "stock_qty": 99
-  },
-  {
-    "id": "p074",
-    "name": "Almond Butter Bites (Chocolate)",
-    "brand": "BlueCrest",
-    "category": "snacks",
-    "description": "BlueCrest Almond Butter Bites: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegetarian",
-      "gluten-free"
-    ],
-    "price_cents": 599,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p075",
-    "name": "Magnesium Glycinate (Original)",
-    "brand": "Sunfield",
-    "category": "vitamins",
-    "description": "Sunfield Magnesium Glycinate: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 1799,
-    "currency": "USD",
-    "stock_qty": 75
-  },
-  {
-    "id": "p076",
-    "name": "Creatine Monohydrate (Berry)",
-    "brand": "TrueForm",
-    "category": "pre-workout",
-    "description": "TrueForm Creatine Monohydrate: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 2999,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p077",
-    "name": "Cold Brew Coffee (Berry)",
-    "brand": "PurePath",
-    "category": "drinks",
-    "description": "PurePath Cold Brew Coffee: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 1599,
-    "currency": "USD",
-    "stock_qty": 31
-  },
-  {
-    "id": "p078",
-    "name": "Granola Clusters (Berry)",
-    "brand": "Oak & Oat",
-    "category": "breakfast",
-    "description": "Oak & Oat Granola Clusters: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 1399,
-    "currency": "USD",
-    "stock_qty": 13
-  },
-  {
-    "id": "p079",
-    "name": "Coconut Sugar (Vanilla)",
-    "brand": "BlueCrest",
-    "category": "baking",
-    "description": "BlueCrest Coconut Sugar: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 2099,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p080",
-    "name": "Bamboo Toothbrush Set (Original)",
-    "brand": "NorthPeak",
-    "category": "personal-care",
-    "description": "NorthPeak Bamboo Toothbrush Set: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 1599,
-    "currency": "USD",
-    "stock_qty": 27
-  },
-  {
-    "id": "p081",
-    "name": "Plant Protein Blend (Vanilla)",
-    "brand": "Oak & Oat",
-    "category": "protein",
-    "description": "Oak & Oat Plant Protein Blend: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 6899,
-    "currency": "USD",
-    "stock_qty": 77
-  },
-  {
-    "id": "p082",
-    "name": "Roasted Chickpeas (Berry)",
-    "brand": "Sunfield",
-    "category": "snacks",
-    "description": "Sunfield Roasted Chickpeas: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 2899,
-    "currency": "USD",
-    "stock_qty": 24
-  },
-  {
-    "id": "p083",
-    "name": "Omega-3 Algae Oil (Berry)",
-    "brand": "Oak & Oat",
-    "category": "vitamins",
-    "description": "Oak & Oat Omega-3 Algae Oil: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 1299,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p084",
-    "name": "BCAA Powder (Original)",
-    "brand": "Vitalis",
-    "category": "pre-workout",
-    "description": "Vitalis BCAA Powder: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 5399,
-    "currency": "USD",
-    "stock_qty": 59
-  },
-  {
-    "id": "p085",
-    "name": "Kombucha Ginger (Chocolate)",
-    "brand": "GreenRoot",
-    "category": "drinks",
-    "description": "GreenRoot Kombucha Ginger: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 699,
-    "currency": "USD",
-    "stock_qty": 80
-  },
-  {
-    "id": "p086",
-    "name": "Chia Pudding Mix (Berry)",
-    "brand": "Sunfield",
-    "category": "breakfast",
-    "description": "Sunfield Chia Pudding Mix: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 899,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p087",
-    "name": "Gluten-Free Flour Mix (Unflavored)",
-    "brand": "BlueCrest",
-    "category": "baking",
-    "description": "BlueCrest Gluten-Free Flour Mix: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 1399,
-    "currency": "USD",
-    "stock_qty": 110
-  },
-  {
-    "id": "p088",
-    "name": "Collagen Face Cream (Chocolate)",
-    "brand": "Sunfield",
-    "category": "personal-care",
-    "description": "Sunfield Collagen Face Cream: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [],
-    "price_cents": 599,
-    "currency": "USD",
-    "stock_qty": 69
-  },
-  {
-    "id": "p089",
-    "name": "Soy Protein Powder (Chocolate)",
-    "brand": "NorthPeak",
-    "category": "protein",
-    "description": "NorthPeak Soy Protein Powder: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 3899,
-    "currency": "USD",
-    "stock_qty": 91
-  },
-  {
-    "id": "p090",
-    "name": "Dark Chocolate Rice Cakes (Unflavored)",
-    "brand": "TrueForm",
-    "category": "snacks",
-    "description": "TrueForm Dark Chocolate Rice Cakes: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "keto",
-      "sugar-free"
-    ],
-    "price_cents": 1799,
-    "currency": "USD",
-    "stock_qty": 77
-  },
-  {
-    "id": "p091",
-    "name": "Multivitamin (Vanilla)",
-    "brand": "GreenRoot",
-    "category": "vitamins",
-    "description": "GreenRoot Multivitamin: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 3999,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p092",
-    "name": "Electrolyte Mix (Berry)",
-    "brand": "Kinfolk Nutrition",
-    "category": "pre-workout",
-    "description": "Kinfolk Nutrition Electrolyte Mix: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "sugar-free",
-      "keto"
-    ],
-    "price_cents": 2399,
-    "currency": "USD",
-    "stock_qty": 61
-  },
-  {
-    "id": "p093",
-    "name": "Matcha Latte Mix (Original)",
-    "brand": "Vitalis",
-    "category": "drinks",
-    "description": "Vitalis Matcha Latte Mix: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 2099,
-    "currency": "USD",
-    "stock_qty": 117
-  },
-  {
-    "id": "p094",
-    "name": "Protein Pancake Mix (Unflavored)",
-    "brand": "IronLeaf",
-    "category": "breakfast",
-    "description": "IronLeaf Protein Pancake Mix: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 799,
-    "currency": "USD",
-    "stock_qty": 91
-  },
-  {
-    "id": "p095",
-    "name": "Cacao Powder (Original)",
-    "brand": "Vitalis",
-    "category": "baking",
-    "description": "Vitalis Cacao Powder: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 899,
-    "currency": "USD",
-    "stock_qty": 4
-  },
-  {
-    "id": "p096",
-    "name": "Vegan Lip Balm (Vanilla)",
-    "brand": "IronLeaf",
-    "category": "personal-care",
-    "description": "IronLeaf Vegan Lip Balm: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 1899,
-    "currency": "USD",
-    "stock_qty": 60
-  },
-  {
-    "id": "p097",
-    "name": "Brown Rice Protein (Berry)",
+    "id": "p021",
+    "name": "Brown Rice Protein (Unflavored)",
     "brand": "BlueCrest",
     "category": "protein",
     "description": "BlueCrest Brown Rice Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
@@ -1902,156 +417,55 @@
       "gluten-free",
       "organic"
     ],
-    "price_cents": 2299,
+    "price_cents": 3899,
     "currency": "USD",
-    "stock_qty": 91
+    "stock_qty": 76
   },
   {
-    "id": "p098",
-    "name": "Keto Cookie (Unflavored)",
+    "id": "p022",
+    "name": "Whey Protein Concentrate (Chocolate)",
     "brand": "TrueForm",
-    "category": "snacks",
-    "description": "TrueForm Keto Cookie: a satisfying snack between meals, box of 12.",
+    "category": "protein",
+    "description": "TrueForm Whey Protein Concentrate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
     "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 3899,
+    "currency": "USD",
+    "stock_qty": 48
+  },
+  {
+    "id": "p023",
+    "name": "Plant Protein Blend (Unflavored)",
+    "brand": "GreenRoot",
+    "category": "protein",
+    "description": "GreenRoot Plant Protein Blend: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
     ],
     "dietary": [
       "vegan",
       "organic"
     ],
-    "price_cents": 499,
+    "price_cents": 7099,
     "currency": "USD",
-    "stock_qty": 65
+    "stock_qty": 2
   },
   {
-    "id": "p099",
-    "name": "Vitamin B12 (Vanilla)",
-    "brand": "Oak & Oat",
-    "category": "vitamins",
-    "description": "Oak & Oat Vitamin B12: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 2599,
-    "currency": "USD",
-    "stock_qty": 69
-  },
-  {
-    "id": "p100",
-    "name": "Beta-Alanine (Chocolate)",
+    "id": "p024",
+    "name": "Casein Night Protein (Vanilla)",
     "brand": "Sunfield",
-    "category": "pre-workout",
-    "description": "Sunfield Beta-Alanine: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 1399,
-    "currency": "USD",
-    "stock_qty": 21
-  },
-  {
-    "id": "p101",
-    "name": "Almond Milk Unsweetened (Original)",
-    "brand": "Sunfield",
-    "category": "drinks",
-    "description": "Sunfield Almond Milk Unsweetened: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free",
-      "keto"
-    ],
-    "price_cents": 2799,
-    "currency": "USD",
-    "stock_qty": 74
-  },
-  {
-    "id": "p102",
-    "name": "Muesli No Added Sugar (Unflavored)",
-    "brand": "Vitalis",
-    "category": "breakfast",
-    "description": "Vitalis Muesli No Added Sugar: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 499,
-    "currency": "USD",
-    "stock_qty": 59
-  },
-  {
-    "id": "p103",
-    "name": "Erythritol Sweetener (Berry)",
-    "brand": "Vitalis",
-    "category": "baking",
-    "description": "Vitalis Erythritol Sweetener: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free",
-      "keto"
-    ],
-    "price_cents": 1799,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p104",
-    "name": "Charcoal Toothpaste (Vanilla)",
-    "brand": "Oak & Oat",
-    "category": "personal-care",
-    "description": "Oak & Oat Charcoal Toothpaste: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 3799,
-    "currency": "USD",
-    "stock_qty": 57
-  },
-  {
-    "id": "p105",
-    "name": "Casein Night Protein (Berry)",
-    "brand": "Kinfolk Nutrition",
     "category": "protein",
-    "description": "Kinfolk Nutrition Casein Night Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "description": "Sunfield Casein Night Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
     "tags": [
       "protein powder",
       "muscle",
@@ -2062,16 +476,233 @@
       "vegetarian",
       "gluten-free"
     ],
-    "price_cents": 2299,
+    "price_cents": 5699,
     "currency": "USD",
-    "stock_qty": 58
+    "stock_qty": 109
   },
   {
-    "id": "p106",
-    "name": "Trail Mix (Original)",
+    "id": "p025",
+    "name": "Soy Protein Powder (Salted Caramel)",
+    "brand": "PurePath",
+    "category": "protein",
+    "description": "PurePath Soy Protein Powder: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "tags": [
+      "protein powder",
+      "muscle",
+      "post-workout",
+      "shake"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 5499,
+    "currency": "USD",
+    "stock_qty": 23
+  },
+  {
+    "id": "p026",
+    "name": "Dark Chocolate Rice Cakes (Chocolate)",
+    "brand": "BlueCrest",
+    "category": "snacks",
+    "description": "BlueCrest Dark Chocolate Rice Cakes: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "keto",
+      "sugar-free"
+    ],
+    "price_cents": 999,
+    "currency": "USD",
+    "stock_qty": 84
+  },
+  {
+    "id": "p027",
+    "name": "Protein Bar (Sea Salt)",
+    "brand": "IronLeaf",
+    "category": "snacks",
+    "description": "IronLeaf Protein Bar: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 699,
+    "currency": "USD",
+    "stock_qty": 6
+  },
+  {
+    "id": "p028",
+    "name": "Seaweed Crisps (Peanut)",
     "brand": "Oak & Oat",
     "category": "snacks",
-    "description": "Oak & Oat Trail Mix: a satisfying snack between meals, box of 12.",
+    "description": "Oak & Oat Seaweed Crisps: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 999,
+    "currency": "USD",
+    "stock_qty": 46
+  },
+  {
+    "id": "p029",
+    "name": "Seaweed Crisps (Berry)",
+    "brand": "Sunfield",
+    "category": "snacks",
+    "description": "Sunfield Seaweed Crisps: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 3199,
+    "currency": "USD",
+    "stock_qty": 53
+  },
+  {
+    "id": "p030",
+    "name": "Oat Energy Balls (Berry)",
+    "brand": "GreenRoot",
+    "category": "snacks",
+    "description": "GreenRoot Oat Energy Balls: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "gluten-free"
+    ],
+    "price_cents": 3099,
+    "currency": "USD",
+    "stock_qty": 101
+  },
+  {
+    "id": "p031",
+    "name": "Dark Chocolate Rice Cakes (Sea Salt)",
+    "brand": "TrueForm",
+    "category": "snacks",
+    "description": "TrueForm Dark Chocolate Rice Cakes: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "keto",
+      "sugar-free"
+    ],
+    "price_cents": 1699,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p032",
+    "name": "Keto Cookie (Sea Salt)",
+    "brand": "BlueCrest",
+    "category": "snacks",
+    "description": "BlueCrest Keto Cookie: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 2899,
+    "currency": "USD",
+    "stock_qty": 47
+  },
+  {
+    "id": "p033",
+    "name": "Oat Energy Balls (Chocolate)",
+    "brand": "Oak & Oat",
+    "category": "snacks",
+    "description": "Oak & Oat Oat Energy Balls: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "gluten-free"
+    ],
+    "price_cents": 3499,
+    "currency": "USD",
+    "stock_qty": 104
+  },
+  {
+    "id": "p034",
+    "name": "Roasted Chickpeas (Berry)",
+    "brand": "TrueForm",
+    "category": "snacks",
+    "description": "TrueForm Roasted Chickpeas: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 2699,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p035",
+    "name": "Keto Cookie (Berry)",
+    "brand": "NorthPeak",
+    "category": "snacks",
+    "description": "NorthPeak Keto Cookie: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 799,
+    "currency": "USD",
+    "stock_qty": 82
+  },
+  {
+    "id": "p036",
+    "name": "Trail Mix (Sea Salt)",
+    "brand": "Sunfield",
+    "category": "snacks",
+    "description": "Sunfield Trail Mix: a satisfying snack between meals, box of 12.",
     "tags": [
       "snack",
       "on the go",
@@ -2081,156 +712,56 @@
     "dietary": [
       "vegetarian"
     ],
-    "price_cents": 2299,
+    "price_cents": 3499,
     "currency": "USD",
-    "stock_qty": 79
+    "stock_qty": 76
   },
   {
-    "id": "p107",
-    "name": "Iron + Vitamin C (Original)",
-    "brand": "Kinfolk Nutrition",
-    "category": "vitamins",
-    "description": "Kinfolk Nutrition Iron + Vitamin C: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "gluten-free"
-    ],
-    "price_cents": 4399,
-    "currency": "USD",
-    "stock_qty": 114
-  },
-  {
-    "id": "p108",
-    "name": "Caffeine-Free Pump (Unflavored)",
-    "brand": "GreenRoot",
-    "category": "pre-workout",
-    "description": "GreenRoot Caffeine-Free Pump: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 1799,
-    "currency": "USD",
-    "stock_qty": 4
-  },
-  {
-    "id": "p109",
-    "name": "Protein Coffee (Original)",
+    "id": "p037",
+    "name": "Almond Butter Bites (Chocolate)",
     "brand": "TrueForm",
-    "category": "drinks",
-    "description": "TrueForm Protein Coffee: ready to drink, pack of 6.",
+    "category": "snacks",
+    "description": "TrueForm Almond Butter Bites: a satisfying snack between meals, box of 12.",
     "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
     ],
     "dietary": [
       "vegetarian",
       "gluten-free"
     ],
-    "price_cents": 2099,
+    "price_cents": 2999,
     "currency": "USD",
-    "stock_qty": 39
+    "stock_qty": 43
   },
   {
-    "id": "p110",
-    "name": "Buckwheat Porridge (Vanilla)",
+    "id": "p038",
+    "name": "Keto Cookie (Peanut)",
     "brand": "Vitalis",
-    "category": "breakfast",
-    "description": "Vitalis Buckwheat Porridge: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free",
-      "organic"
-    ],
-    "price_cents": 2299,
-    "currency": "USD",
-    "stock_qty": 30
-  },
-  {
-    "id": "p111",
-    "name": "Flaxseed Meal (Vanilla)",
-    "brand": "IronLeaf",
-    "category": "baking",
-    "description": "IronLeaf Flaxseed Meal: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 1699,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p112",
-    "name": "Shea Body Butter (Original)",
-    "brand": "PurePath",
-    "category": "personal-care",
-    "description": "PurePath Shea Body Butter: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 2599,
-    "currency": "USD",
-    "stock_qty": 76
-  },
-  {
-    "id": "p113",
-    "name": "Hemp Protein Powder (Berry)",
-    "brand": "Vitalis",
-    "category": "protein",
-    "description": "Vitalis Hemp Protein Powder: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegan",
-      "keto"
-    ],
-    "price_cents": 6699,
-    "currency": "USD",
-    "stock_qty": 1
-  },
-  {
-    "id": "p114",
-    "name": "Seaweed Crisps (Unflavored)",
-    "brand": "TrueForm",
     "category": "snacks",
-    "description": "TrueForm Seaweed Crisps: a satisfying snack between meals, box of 12.",
+    "description": "Vitalis Keto Cookie: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 3099,
+    "currency": "USD",
+    "stock_qty": 42
+  },
+  {
+    "id": "p039",
+    "name": "Seaweed Crisps (Sea Salt)",
+    "brand": "Kinfolk Nutrition",
+    "category": "snacks",
+    "description": "Kinfolk Nutrition Seaweed Crisps: a satisfying snack between meals, box of 12.",
     "tags": [
       "snack",
       "on the go",
@@ -2241,13 +772,368 @@
       "vegan",
       "non-gmo"
     ],
-    "price_cents": 1099,
+    "price_cents": 2299,
     "currency": "USD",
-    "stock_qty": 107
+    "stock_qty": 102
   },
   {
-    "id": "p115",
-    "name": "Zinc Picolinate (Unflavored)",
+    "id": "p040",
+    "name": "Dark Chocolate Rice Cakes (Berry)",
+    "brand": "GreenRoot",
+    "category": "snacks",
+    "description": "GreenRoot Dark Chocolate Rice Cakes: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "keto",
+      "sugar-free"
+    ],
+    "price_cents": 1499,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p041",
+    "name": "Keto Cookie (Chocolate)",
+    "brand": "NorthPeak",
+    "category": "snacks",
+    "description": "NorthPeak Keto Cookie: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 2399,
+    "currency": "USD",
+    "stock_qty": 115
+  },
+  {
+    "id": "p042",
+    "name": "Almond Butter Bites (Sea Salt)",
+    "brand": "TrueForm",
+    "category": "snacks",
+    "description": "TrueForm Almond Butter Bites: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "price_cents": 1799,
+    "currency": "USD",
+    "stock_qty": 18
+  },
+  {
+    "id": "p043",
+    "name": "Seaweed Crisps (Chocolate)",
+    "brand": "PurePath",
+    "category": "snacks",
+    "description": "PurePath Seaweed Crisps: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 699,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p044",
+    "name": "Roasted Chickpeas (Sea Salt)",
+    "brand": "PurePath",
+    "category": "snacks",
+    "description": "PurePath Roasted Chickpeas: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 1699,
+    "currency": "USD",
+    "stock_qty": 86
+  },
+  {
+    "id": "p045",
+    "name": "Trail Mix (Chocolate)",
+    "brand": "Sunfield",
+    "category": "snacks",
+    "description": "Sunfield Trail Mix: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 2799,
+    "currency": "USD",
+    "stock_qty": 80
+  },
+  {
+    "id": "p046",
+    "name": "Protein Bar (Berry)",
+    "brand": "Oak & Oat",
+    "category": "snacks",
+    "description": "Oak & Oat Protein Bar: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 1699,
+    "currency": "USD",
+    "stock_qty": 56
+  },
+  {
+    "id": "p047",
+    "name": "Oat Energy Balls (Peanut)",
+    "brand": "Vitalis",
+    "category": "snacks",
+    "description": "Vitalis Oat Energy Balls: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "gluten-free"
+    ],
+    "price_cents": 1399,
+    "currency": "USD",
+    "stock_qty": 18
+  },
+  {
+    "id": "p048",
+    "name": "Dark Chocolate Rice Cakes (Peanut)",
+    "brand": "Oak & Oat",
+    "category": "snacks",
+    "description": "Oak & Oat Dark Chocolate Rice Cakes: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "keto",
+      "sugar-free"
+    ],
+    "price_cents": 1199,
+    "currency": "USD",
+    "stock_qty": 66
+  },
+  {
+    "id": "p049",
+    "name": "Trail Mix (Berry)",
+    "brand": "BlueCrest",
+    "category": "snacks",
+    "description": "BlueCrest Trail Mix: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 1699,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p050",
+    "name": "Almond Butter Bites (Peanut)",
+    "brand": "NorthPeak",
+    "category": "snacks",
+    "description": "NorthPeak Almond Butter Bites: a satisfying snack between meals, box of 12.",
+    "tags": [
+      "snack",
+      "on the go",
+      "bar",
+      "healthy snack"
+    ],
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "price_cents": 799,
+    "currency": "USD",
+    "stock_qty": 9
+  },
+  {
+    "id": "p051",
+    "name": "Probiotic 30B (Liquid drops)",
+    "brand": "TrueForm",
+    "category": "vitamins",
+    "description": "TrueForm Probiotic 30B: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegetarian",
+      "lactose-free"
+    ],
+    "price_cents": 2799,
+    "currency": "USD",
+    "stock_qty": 114
+  },
+  {
+    "id": "p052",
+    "name": "Magnesium Glycinate (60 capsules)",
+    "brand": "Kinfolk Nutrition",
+    "category": "vitamins",
+    "description": "Kinfolk Nutrition Magnesium Glycinate: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 1799,
+    "currency": "USD",
+    "stock_qty": 104
+  },
+  {
+    "id": "p053",
+    "name": "Omega-3 Algae Oil (60 capsules)",
+    "brand": "Kinfolk Nutrition",
+    "category": "vitamins",
+    "description": "Kinfolk Nutrition Omega-3 Algae Oil: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 3299,
+    "currency": "USD",
+    "stock_qty": 98
+  },
+  {
+    "id": "p054",
+    "name": "Omega-3 Algae Oil (Liquid drops)",
+    "brand": "IronLeaf",
+    "category": "vitamins",
+    "description": "IronLeaf Omega-3 Algae Oil: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 2599,
+    "currency": "USD",
+    "stock_qty": 66
+  },
+  {
+    "id": "p055",
+    "name": "Omega-3 Algae Oil (90 tablets)",
+    "brand": "BlueCrest",
+    "category": "vitamins",
+    "description": "BlueCrest Omega-3 Algae Oil: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 2899,
+    "currency": "USD",
+    "stock_qty": 117
+  },
+  {
+    "id": "p056",
+    "name": "Vitamin B12 (120 capsules)",
+    "brand": "Kinfolk Nutrition",
+    "category": "vitamins",
+    "description": "Kinfolk Nutrition Vitamin B12: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 3599,
+    "currency": "USD",
+    "stock_qty": 76
+  },
+  {
+    "id": "p057",
+    "name": "Vitamin D3 + K2 (Liquid drops)",
+    "brand": "BlueCrest",
+    "category": "vitamins",
+    "description": "BlueCrest Vitamin D3 + K2: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 3999,
+    "currency": "USD",
+    "stock_qty": 106
+  },
+  {
+    "id": "p058",
+    "name": "Zinc Picolinate (60 capsules)",
     "brand": "IronLeaf",
     "category": "vitamins",
     "description": "IronLeaf Zinc Picolinate: daily supplement, 60 servings.",
@@ -2261,153 +1147,36 @@
       "vegan",
       "organic"
     ],
+    "price_cents": 4099,
+    "currency": "USD",
+    "stock_qty": 41
+  },
+  {
+    "id": "p059",
+    "name": "Magnesium Glycinate (90 tablets)",
+    "brand": "Oak & Oat",
+    "category": "vitamins",
+    "description": "Oak & Oat Magnesium Glycinate: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
     "price_cents": 3899,
     "currency": "USD",
-    "stock_qty": 37
+    "stock_qty": 105
   },
   {
-    "id": "p116",
-    "name": "L-Citrulline (Vanilla)",
-    "brand": "Oak & Oat",
-    "category": "pre-workout",
-    "description": "Oak & Oat L-Citrulline: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 5999,
-    "currency": "USD",
-    "stock_qty": 71
-  },
-  {
-    "id": "p117",
-    "name": "Sparkling Electrolyte Water (Original)",
+    "id": "p060",
+    "name": "Probiotic 30B (90 tablets)",
     "brand": "BlueCrest",
-    "category": "drinks",
-    "description": "BlueCrest Sparkling Electrolyte Water: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 2399,
-    "currency": "USD",
-    "stock_qty": 71
-  },
-  {
-    "id": "p118",
-    "name": "Keto Cereal (Vanilla)",
-    "brand": "IronLeaf",
-    "category": "breakfast",
-    "description": "IronLeaf Keto Cereal: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "keto",
-      "gluten-free"
-    ],
-    "price_cents": 1599,
-    "currency": "USD",
-    "stock_qty": 117
-  },
-  {
-    "id": "p119",
-    "name": "Vanilla Extract (Berry)",
-    "brand": "BlueCrest",
-    "category": "baking",
-    "description": "BlueCrest Vanilla Extract: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 1699,
-    "currency": "USD",
-    "stock_qty": 65
-  },
-  {
-    "id": "p120",
-    "name": "Aloe Vera Gel (Vanilla)",
-    "brand": "TrueForm",
-    "category": "personal-care",
-    "description": "TrueForm Aloe Vera Gel: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 3199,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p121",
-    "name": "Egg White Protein (Vanilla)",
-    "brand": "NorthPeak",
-    "category": "protein",
-    "description": "NorthPeak Egg White Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegetarian",
-      "lactose-free"
-    ],
-    "price_cents": 7399,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p122",
-    "name": "Oat Energy Balls (Vanilla)",
-    "brand": "Oak & Oat",
-    "category": "snacks",
-    "description": "Oak & Oat Oat Energy Balls: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "gluten-free"
-    ],
-    "price_cents": 499,
-    "currency": "USD",
-    "stock_qty": 76
-  },
-  {
-    "id": "p123",
-    "name": "Probiotic 30B (Berry)",
-    "brand": "Vitalis",
     "category": "vitamins",
-    "description": "Vitalis Probiotic 30B: daily supplement, 60 servings.",
+    "description": "BlueCrest Probiotic 30B: daily supplement, 60 servings.",
     "tags": [
       "supplement",
       "vitamin",
@@ -2418,16 +1187,329 @@
       "vegetarian",
       "lactose-free"
     ],
-    "price_cents": 3899,
+    "price_cents": 1399,
     "currency": "USD",
-    "stock_qty": 23
+    "stock_qty": 116
   },
   {
-    "id": "p124",
-    "name": "Beetroot Nitrate Shot (Original)",
+    "id": "p061",
+    "name": "Vitamin D3 + K2 (60 capsules)",
+    "brand": "Vitalis",
+    "category": "vitamins",
+    "description": "Vitalis Vitamin D3 + K2: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 1799,
+    "currency": "USD",
+    "stock_qty": 93
+  },
+  {
+    "id": "p062",
+    "name": "Vitamin B12 (Liquid drops)",
+    "brand": "Sunfield",
+    "category": "vitamins",
+    "description": "Sunfield Vitamin B12: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 3399,
+    "currency": "USD",
+    "stock_qty": 102
+  },
+  {
+    "id": "p063",
+    "name": "Zinc Picolinate (90 tablets)",
+    "brand": "Kinfolk Nutrition",
+    "category": "vitamins",
+    "description": "Kinfolk Nutrition Zinc Picolinate: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 2799,
+    "currency": "USD",
+    "stock_qty": 9
+  },
+  {
+    "id": "p064",
+    "name": "Iron + Vitamin C (120 capsules)",
+    "brand": "Vitalis",
+    "category": "vitamins",
+    "description": "Vitalis Iron + Vitamin C: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "gluten-free"
+    ],
+    "price_cents": 4099,
+    "currency": "USD",
+    "stock_qty": 51
+  },
+  {
+    "id": "p065",
+    "name": "Magnesium Glycinate (Liquid drops)",
+    "brand": "Vitalis",
+    "category": "vitamins",
+    "description": "Vitalis Magnesium Glycinate: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 3099,
+    "currency": "USD",
+    "stock_qty": 63
+  },
+  {
+    "id": "p066",
+    "name": "Vitamin B12 (90 tablets)",
+    "brand": "NorthPeak",
+    "category": "vitamins",
+    "description": "NorthPeak Vitamin B12: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 1399,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p067",
+    "name": "Zinc Picolinate (120 capsules)",
+    "brand": "GreenRoot",
+    "category": "vitamins",
+    "description": "GreenRoot Zinc Picolinate: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 2199,
+    "currency": "USD",
+    "stock_qty": 101
+  },
+  {
+    "id": "p068",
+    "name": "Multivitamin (90 tablets)",
     "brand": "BlueCrest",
+    "category": "vitamins",
+    "description": "BlueCrest Multivitamin: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 1099,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p069",
+    "name": "Iron + Vitamin C (90 tablets)",
+    "brand": "PurePath",
+    "category": "vitamins",
+    "description": "PurePath Iron + Vitamin C: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "gluten-free"
+    ],
+    "price_cents": 3399,
+    "currency": "USD",
+    "stock_qty": 103
+  },
+  {
+    "id": "p070",
+    "name": "Probiotic 30B (120 capsules)",
+    "brand": "BlueCrest",
+    "category": "vitamins",
+    "description": "BlueCrest Probiotic 30B: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegetarian",
+      "lactose-free"
+    ],
+    "price_cents": 4199,
+    "currency": "USD",
+    "stock_qty": 42
+  },
+  {
+    "id": "p071",
+    "name": "Iron + Vitamin C (60 capsules)",
+    "brand": "NorthPeak",
+    "category": "vitamins",
+    "description": "NorthPeak Iron + Vitamin C: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "gluten-free"
+    ],
+    "price_cents": 3099,
+    "currency": "USD",
+    "stock_qty": 58
+  },
+  {
+    "id": "p072",
+    "name": "Probiotic 30B (60 capsules)",
+    "brand": "PurePath",
+    "category": "vitamins",
+    "description": "PurePath Probiotic 30B: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegetarian",
+      "lactose-free"
+    ],
+    "price_cents": 1799,
+    "currency": "USD",
+    "stock_qty": 63
+  },
+  {
+    "id": "p073",
+    "name": "Multivitamin (60 capsules)",
+    "brand": "Vitalis",
+    "category": "vitamins",
+    "description": "Vitalis Multivitamin: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 2999,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p074",
+    "name": "Vitamin B12 (60 capsules)",
+    "brand": "Sunfield",
+    "category": "vitamins",
+    "description": "Sunfield Vitamin B12: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 3299,
+    "currency": "USD",
+    "stock_qty": 14
+  },
+  {
+    "id": "p075",
+    "name": "Magnesium Glycinate (120 capsules)",
+    "brand": "NorthPeak",
+    "category": "vitamins",
+    "description": "NorthPeak Magnesium Glycinate: daily supplement, 60 servings.",
+    "tags": [
+      "supplement",
+      "vitamin",
+      "immunity",
+      "capsules"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 899,
+    "currency": "USD",
+    "stock_qty": 29
+  },
+  {
+    "id": "p076",
+    "name": "Pre-Workout Energy (Watermelon)",
+    "brand": "Oak & Oat",
     "category": "pre-workout",
-    "description": "BlueCrest Beetroot Nitrate Shot: take 20-30 minutes before training.",
+    "description": "Oak & Oat Pre-Workout Energy: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 2299,
+    "currency": "USD",
+    "stock_qty": 63
+  },
+  {
+    "id": "p077",
+    "name": "Beetroot Nitrate Shot (Citrus)",
+    "brand": "Sunfield",
+    "category": "pre-workout",
+    "description": "Sunfield Beetroot Nitrate Shot: take 20-30 minutes before training.",
     "tags": [
       "workout",
       "energy",
@@ -2443,148 +1525,11 @@
     "stock_qty": 70
   },
   {
-    "id": "p125",
-    "name": "Golden Turmeric Latte (Unflavored)",
-    "brand": "Oak & Oat",
-    "category": "drinks",
-    "description": "Oak & Oat Golden Turmeric Latte: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 1399,
-    "currency": "USD",
-    "stock_qty": 49
-  },
-  {
-    "id": "p126",
-    "name": "Nut Butter (Chocolate)",
-    "brand": "GreenRoot",
-    "category": "breakfast",
-    "description": "GreenRoot Nut Butter: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 699,
-    "currency": "USD",
-    "stock_qty": 87
-  },
-  {
-    "id": "p127",
-    "name": "Oat Flour (Chocolate)",
-    "brand": "Kinfolk Nutrition",
-    "category": "baking",
-    "description": "Kinfolk Nutrition Oat Flour: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 2099,
-    "currency": "USD",
-    "stock_qty": 71
-  },
-  {
-    "id": "p128",
-    "name": "Mineral Sunscreen SPF 50 (Chocolate)",
-    "brand": "BlueCrest",
-    "category": "personal-care",
-    "description": "BlueCrest Mineral Sunscreen SPF 50: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 3899,
-    "currency": "USD",
-    "stock_qty": 83
-  },
-  {
-    "id": "p129",
-    "name": "Pea Protein Isolate (Vanilla)",
-    "brand": "Kinfolk Nutrition",
-    "category": "protein",
-    "description": "Kinfolk Nutrition Pea Protein Isolate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 4999,
-    "currency": "USD",
-    "stock_qty": 27
-  },
-  {
-    "id": "p130",
-    "name": "Protein Bar (Vanilla)",
-    "brand": "IronLeaf",
-    "category": "snacks",
-    "description": "IronLeaf Protein Bar: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 3399,
-    "currency": "USD",
-    "stock_qty": 117
-  },
-  {
-    "id": "p131",
-    "name": "Vitamin D3 + K2 (Original)",
-    "brand": "BlueCrest",
-    "category": "vitamins",
-    "description": "BlueCrest Vitamin D3 + K2: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 2999,
-    "currency": "USD",
-    "stock_qty": 30
-  },
-  {
-    "id": "p132",
-    "name": "Pre-Workout Energy (Chocolate)",
+    "id": "p078",
+    "name": "Beetroot Nitrate Shot (Watermelon)",
     "brand": "PurePath",
     "category": "pre-workout",
-    "description": "PurePath Pre-Workout Energy: take 20-30 minutes before training.",
+    "description": "PurePath Beetroot Nitrate Shot: take 20-30 minutes before training.",
     "tags": [
       "workout",
       "energy",
@@ -2592,151 +1537,96 @@
       "endurance"
     ],
     "dietary": [
-      "vegan"
-    ],
-    "price_cents": 5799,
-    "currency": "USD",
-    "stock_qty": 61
-  },
-  {
-    "id": "p133",
-    "name": "Oat Milk Barista (Chocolate)",
-    "brand": "PurePath",
-    "category": "drinks",
-    "description": "PurePath Oat Milk Barista: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 1099,
-    "currency": "USD",
-    "stock_qty": 75
-  },
-  {
-    "id": "p134",
-    "name": "Overnight Oats (Unflavored)",
-    "brand": "Oak & Oat",
-    "category": "breakfast",
-    "description": "Oak & Oat Overnight Oats: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 1199,
-    "currency": "USD",
-    "stock_qty": 21
-  },
-  {
-    "id": "p135",
-    "name": "Almond Flour (Unflavored)",
-    "brand": "TrueForm",
-    "category": "baking",
-    "description": "TrueForm Almond Flour: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
       "vegan",
-      "gluten-free"
+      "organic"
     ],
     "price_cents": 1599,
     "currency": "USD",
-    "stock_qty": 106
+    "stock_qty": 86
   },
   {
-    "id": "p136",
-    "name": "Natural Deodorant (Unflavored)",
-    "brand": "TrueForm",
-    "category": "personal-care",
-    "description": "TrueForm Natural Deodorant: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 1999,
-    "currency": "USD",
-    "stock_qty": 54
-  },
-  {
-    "id": "p137",
-    "name": "Whey Protein Concentrate (Vanilla)",
-    "brand": "BlueCrest",
-    "category": "protein",
-    "description": "BlueCrest Whey Protein Concentrate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 5699,
-    "currency": "USD",
-    "stock_qty": 20
-  },
-  {
-    "id": "p138",
-    "name": "Almond Butter Bites (Vanilla)",
+    "id": "p079",
+    "name": "L-Citrulline (Berry)",
     "brand": "Sunfield",
-    "category": "snacks",
-    "description": "Sunfield Almond Butter Bites: a satisfying snack between meals, box of 12.",
+    "category": "pre-workout",
+    "description": "Sunfield L-Citrulline: take 20-30 minutes before training.",
     "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegetarian",
-      "gluten-free"
-    ],
-    "price_cents": 1499,
-    "currency": "USD",
-    "stock_qty": 2
-  },
-  {
-    "id": "p139",
-    "name": "Magnesium Glycinate (Unflavored)",
-    "brand": "BlueCrest",
-    "category": "vitamins",
-    "description": "BlueCrest Magnesium Glycinate: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
     ],
     "dietary": [
       "vegan",
       "gluten-free"
+    ],
+    "price_cents": 2599,
+    "currency": "USD",
+    "stock_qty": 55
+  },
+  {
+    "id": "p080",
+    "name": "Electrolyte Mix (Citrus)",
+    "brand": "GreenRoot",
+    "category": "pre-workout",
+    "description": "GreenRoot Electrolyte Mix: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "sugar-free",
+      "keto"
+    ],
+    "price_cents": 4399,
+    "currency": "USD",
+    "stock_qty": 23
+  },
+  {
+    "id": "p081",
+    "name": "Caffeine-Free Pump (Unflavored)",
+    "brand": "TrueForm",
+    "category": "pre-workout",
+    "description": "TrueForm Caffeine-Free Pump: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
     ],
     "price_cents": 1799,
     "currency": "USD",
     "stock_qty": 0
   },
   {
-    "id": "p140",
-    "name": "Creatine Monohydrate (Chocolate)",
+    "id": "p082",
+    "name": "L-Citrulline (Watermelon)",
+    "brand": "Kinfolk Nutrition",
+    "category": "pre-workout",
+    "description": "Kinfolk Nutrition L-Citrulline: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 2399,
+    "currency": "USD",
+    "stock_qty": 62
+  },
+  {
+    "id": "p083",
+    "name": "Creatine Monohydrate (Berry)",
     "brand": "BlueCrest",
     "category": "pre-workout",
     "description": "BlueCrest Creatine Monohydrate: take 20-30 minutes before training.",
@@ -2750,16 +1640,710 @@
       "vegan",
       "sugar-free"
     ],
-    "price_cents": 1999,
+    "price_cents": 3599,
+    "currency": "USD",
+    "stock_qty": 20
+  },
+  {
+    "id": "p084",
+    "name": "Caffeine-Free Pump (Berry)",
+    "brand": "Kinfolk Nutrition",
+    "category": "pre-workout",
+    "description": "Kinfolk Nutrition Caffeine-Free Pump: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 5199,
     "currency": "USD",
     "stock_qty": 25
   },
   {
-    "id": "p141",
-    "name": "Cold Brew Coffee (Unflavored)",
+    "id": "p085",
+    "name": "Caffeine-Free Pump (Watermelon)",
+    "brand": "Oak & Oat",
+    "category": "pre-workout",
+    "description": "Oak & Oat Caffeine-Free Pump: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 4899,
+    "currency": "USD",
+    "stock_qty": 59
+  },
+  {
+    "id": "p086",
+    "name": "L-Citrulline (Unflavored)",
+    "brand": "PurePath",
+    "category": "pre-workout",
+    "description": "PurePath L-Citrulline: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 3699,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p087",
+    "name": "Electrolyte Mix (Unflavored)",
+    "brand": "TrueForm",
+    "category": "pre-workout",
+    "description": "TrueForm Electrolyte Mix: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "sugar-free",
+      "keto"
+    ],
+    "price_cents": 3099,
+    "currency": "USD",
+    "stock_qty": 31
+  },
+  {
+    "id": "p088",
+    "name": "Electrolyte Mix (Watermelon)",
+    "brand": "Oak & Oat",
+    "category": "pre-workout",
+    "description": "Oak & Oat Electrolyte Mix: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "sugar-free",
+      "keto"
+    ],
+    "price_cents": 1599,
+    "currency": "USD",
+    "stock_qty": 8
+  },
+  {
+    "id": "p089",
+    "name": "BCAA Powder (Watermelon)",
+    "brand": "Kinfolk Nutrition",
+    "category": "pre-workout",
+    "description": "Kinfolk Nutrition BCAA Powder: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 4899,
+    "currency": "USD",
+    "stock_qty": 98
+  },
+  {
+    "id": "p090",
+    "name": "Caffeine-Free Pump (Citrus)",
+    "brand": "NorthPeak",
+    "category": "pre-workout",
+    "description": "NorthPeak Caffeine-Free Pump: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 4099,
+    "currency": "USD",
+    "stock_qty": 58
+  },
+  {
+    "id": "p091",
+    "name": "Creatine Monohydrate (Unflavored)",
+    "brand": "Oak & Oat",
+    "category": "pre-workout",
+    "description": "Oak & Oat Creatine Monohydrate: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 3599,
+    "currency": "USD",
+    "stock_qty": 70
+  },
+  {
+    "id": "p092",
+    "name": "Electrolyte Mix (Berry)",
+    "brand": "NorthPeak",
+    "category": "pre-workout",
+    "description": "NorthPeak Electrolyte Mix: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "sugar-free",
+      "keto"
+    ],
+    "price_cents": 4699,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p093",
+    "name": "Pre-Workout Energy (Berry)",
+    "brand": "BlueCrest",
+    "category": "pre-workout",
+    "description": "BlueCrest Pre-Workout Energy: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 2199,
+    "currency": "USD",
+    "stock_qty": 88
+  },
+  {
+    "id": "p094",
+    "name": "Pre-Workout Energy (Unflavored)",
+    "brand": "Kinfolk Nutrition",
+    "category": "pre-workout",
+    "description": "Kinfolk Nutrition Pre-Workout Energy: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 2699,
+    "currency": "USD",
+    "stock_qty": 109
+  },
+  {
+    "id": "p095",
+    "name": "BCAA Powder (Unflavored)",
+    "brand": "Vitalis",
+    "category": "pre-workout",
+    "description": "Vitalis BCAA Powder: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 1599,
+    "currency": "USD",
+    "stock_qty": 60
+  },
+  {
+    "id": "p096",
+    "name": "Beta-Alanine (Citrus)",
+    "brand": "Vitalis",
+    "category": "pre-workout",
+    "description": "Vitalis Beta-Alanine: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 3599,
+    "currency": "USD",
+    "stock_qty": 15
+  },
+  {
+    "id": "p097",
+    "name": "Creatine Monohydrate (Citrus)",
+    "brand": "Sunfield",
+    "category": "pre-workout",
+    "description": "Sunfield Creatine Monohydrate: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 4099,
+    "currency": "USD",
+    "stock_qty": 100
+  },
+  {
+    "id": "p098",
+    "name": "BCAA Powder (Citrus)",
+    "brand": "Vitalis",
+    "category": "pre-workout",
+    "description": "Vitalis BCAA Powder: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 1399,
+    "currency": "USD",
+    "stock_qty": 8
+  },
+  {
+    "id": "p099",
+    "name": "Beta-Alanine (Watermelon)",
+    "brand": "Oak & Oat",
+    "category": "pre-workout",
+    "description": "Oak & Oat Beta-Alanine: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 3599,
+    "currency": "USD",
+    "stock_qty": 67
+  },
+  {
+    "id": "p100",
+    "name": "Beta-Alanine (Unflavored)",
+    "brand": "BlueCrest",
+    "category": "pre-workout",
+    "description": "BlueCrest Beta-Alanine: take 20-30 minutes before training.",
+    "tags": [
+      "workout",
+      "energy",
+      "gym",
+      "endurance"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 5299,
+    "currency": "USD",
+    "stock_qty": 119
+  },
+  {
+    "id": "p101",
+    "name": "Almond Milk Unsweetened (Vanilla)",
+    "brand": "Sunfield",
+    "category": "drinks",
+    "description": "Sunfield Almond Milk Unsweetened: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free",
+      "keto"
+    ],
+    "price_cents": 299,
+    "currency": "USD",
+    "stock_qty": 106
+  },
+  {
+    "id": "p102",
+    "name": "Cold Brew Coffee (Vanilla)",
+    "brand": "PurePath",
+    "category": "drinks",
+    "description": "PurePath Cold Brew Coffee: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 1899,
+    "currency": "USD",
+    "stock_qty": 57
+  },
+  {
+    "id": "p103",
+    "name": "Kombucha Ginger (Unsweetened)",
+    "brand": "IronLeaf",
+    "category": "drinks",
+    "description": "IronLeaf Kombucha Ginger: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 2599,
+    "currency": "USD",
+    "stock_qty": 38
+  },
+  {
+    "id": "p104",
+    "name": "Almond Milk Unsweetened (Unsweetened)",
+    "brand": "Vitalis",
+    "category": "drinks",
+    "description": "Vitalis Almond Milk Unsweetened: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free",
+      "keto"
+    ],
+    "price_cents": 1699,
+    "currency": "USD",
+    "stock_qty": 21
+  },
+  {
+    "id": "p105",
+    "name": "Matcha Latte Mix (Vanilla)",
+    "brand": "Oak & Oat",
+    "category": "drinks",
+    "description": "Oak & Oat Matcha Latte Mix: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 499,
+    "currency": "USD",
+    "stock_qty": 96
+  },
+  {
+    "id": "p106",
+    "name": "Matcha Latte Mix (Original)",
+    "brand": "Vitalis",
+    "category": "drinks",
+    "description": "Vitalis Matcha Latte Mix: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 1899,
+    "currency": "USD",
+    "stock_qty": 48
+  },
+  {
+    "id": "p107",
+    "name": "Golden Turmeric Latte (Original)",
+    "brand": "Oak & Oat",
+    "category": "drinks",
+    "description": "Oak & Oat Golden Turmeric Latte: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 799,
+    "currency": "USD",
+    "stock_qty": 22
+  },
+  {
+    "id": "p108",
+    "name": "Kombucha Ginger (Original)",
     "brand": "BlueCrest",
     "category": "drinks",
-    "description": "BlueCrest Cold Brew Coffee: ready to drink, pack of 6.",
+    "description": "BlueCrest Kombucha Ginger: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 2199,
+    "currency": "USD",
+    "stock_qty": 66
+  },
+  {
+    "id": "p109",
+    "name": "Oat Milk Barista (Vanilla)",
+    "brand": "BlueCrest",
+    "category": "drinks",
+    "description": "BlueCrest Oat Milk Barista: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 2699,
+    "currency": "USD",
+    "stock_qty": 1
+  },
+  {
+    "id": "p110",
+    "name": "Protein Coffee (6-pack)",
+    "brand": "NorthPeak",
+    "category": "drinks",
+    "description": "NorthPeak Protein Coffee: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "price_cents": 599,
+    "currency": "USD",
+    "stock_qty": 1
+  },
+  {
+    "id": "p111",
+    "name": "Almond Milk Unsweetened (Original)",
+    "brand": "NorthPeak",
+    "category": "drinks",
+    "description": "NorthPeak Almond Milk Unsweetened: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free",
+      "keto"
+    ],
+    "price_cents": 1699,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p112",
+    "name": "Sparkling Electrolyte Water (Unsweetened)",
+    "brand": "Sunfield",
+    "category": "drinks",
+    "description": "Sunfield Sparkling Electrolyte Water: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 1999,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p113",
+    "name": "Sparkling Electrolyte Water (Vanilla)",
+    "brand": "Vitalis",
+    "category": "drinks",
+    "description": "Vitalis Sparkling Electrolyte Water: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 2499,
+    "currency": "USD",
+    "stock_qty": 24
+  },
+  {
+    "id": "p114",
+    "name": "Oat Milk Barista (6-pack)",
+    "brand": "Sunfield",
+    "category": "drinks",
+    "description": "Sunfield Oat Milk Barista: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 2099,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p115",
+    "name": "Kombucha Ginger (Vanilla)",
+    "brand": "BlueCrest",
+    "category": "drinks",
+    "description": "BlueCrest Kombucha Ginger: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 1899,
+    "currency": "USD",
+    "stock_qty": 70
+  },
+  {
+    "id": "p116",
+    "name": "Protein Coffee (Original)",
+    "brand": "Vitalis",
+    "category": "drinks",
+    "description": "Vitalis Protein Coffee: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "price_cents": 1899,
+    "currency": "USD",
+    "stock_qty": 71
+  },
+  {
+    "id": "p117",
+    "name": "Cold Brew Coffee (6-pack)",
+    "brand": "GreenRoot",
+    "category": "drinks",
+    "description": "GreenRoot Cold Brew Coffee: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 699,
+    "currency": "USD",
+    "stock_qty": 88
+  },
+  {
+    "id": "p118",
+    "name": "Protein Coffee (Vanilla)",
+    "brand": "PurePath",
+    "category": "drinks",
+    "description": "PurePath Protein Coffee: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "price_cents": 2799,
+    "currency": "USD",
+    "stock_qty": 52
+  },
+  {
+    "id": "p119",
+    "name": "Cold Brew Coffee (Unsweetened)",
+    "brand": "Oak & Oat",
+    "category": "drinks",
+    "description": "Oak & Oat Cold Brew Coffee: ready to drink, pack of 6.",
     "tags": [
       "drink",
       "beverage",
@@ -2772,38 +2356,78 @@
     ],
     "price_cents": 1199,
     "currency": "USD",
-    "stock_qty": 73
+    "stock_qty": 118
   },
   {
-    "id": "p142",
-    "name": "Granola Clusters (Original)",
+    "id": "p120",
+    "name": "Matcha Latte Mix (6-pack)",
     "brand": "TrueForm",
-    "category": "breakfast",
-    "description": "TrueForm Granola Clusters: quick and filling start to the day.",
+    "category": "drinks",
+    "description": "TrueForm Matcha Latte Mix: ready to drink, pack of 6.",
     "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
     ],
     "dietary": [
       "vegetarian"
     ],
-    "price_cents": 599,
+    "price_cents": 2199,
     "currency": "USD",
-    "stock_qty": 41
+    "stock_qty": 110
   },
   {
-    "id": "p143",
-    "name": "Coconut Sugar (Berry)",
-    "brand": "TrueForm",
-    "category": "baking",
-    "description": "TrueForm Coconut Sugar: pantry staple for healthier baking.",
+    "id": "p121",
+    "name": "Matcha Latte Mix (Unsweetened)",
+    "brand": "Oak & Oat",
+    "category": "drinks",
+    "description": "Oak & Oat Matcha Latte Mix: ready to drink, pack of 6.",
     "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 2799,
+    "currency": "USD",
+    "stock_qty": 19
+  },
+  {
+    "id": "p122",
+    "name": "Almond Milk Unsweetened (6-pack)",
+    "brand": "IronLeaf",
+    "category": "drinks",
+    "description": "IronLeaf Almond Milk Unsweetened: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free",
+      "keto"
+    ],
+    "price_cents": 2999,
+    "currency": "USD",
+    "stock_qty": 118
+  },
+  {
+    "id": "p123",
+    "name": "Kombucha Ginger (6-pack)",
+    "brand": "NorthPeak",
+    "category": "drinks",
+    "description": "NorthPeak Kombucha Ginger: ready to drink, pack of 6.",
+    "tags": [
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
     ],
     "dietary": [
       "vegan",
@@ -2811,113 +2435,33 @@
     ],
     "price_cents": 2099,
     "currency": "USD",
-    "stock_qty": 20
+    "stock_qty": 119
   },
   {
-    "id": "p144",
-    "name": "Bamboo Toothbrush Set (Chocolate)",
-    "brand": "BlueCrest",
-    "category": "personal-care",
-    "description": "BlueCrest Bamboo Toothbrush Set: gentle, cruelty-free personal care.",
+    "id": "p124",
+    "name": "Oat Milk Barista (Original)",
+    "brand": "PurePath",
+    "category": "drinks",
+    "description": "PurePath Oat Milk Barista: ready to drink, pack of 6.",
     "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
+      "drink",
+      "beverage",
+      "milk alternative",
+      "coffee"
     ],
     "dietary": [
       "vegan"
     ],
-    "price_cents": 3099,
+    "price_cents": 2899,
     "currency": "USD",
-    "stock_qty": 48
+    "stock_qty": 114
   },
   {
-    "id": "p145",
-    "name": "Plant Protein Blend (Vanilla)",
-    "brand": "GreenRoot",
-    "category": "protein",
-    "description": "GreenRoot Plant Protein Blend: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 7299,
-    "currency": "USD",
-    "stock_qty": 20
-  },
-  {
-    "id": "p146",
-    "name": "Roasted Chickpeas (Unflavored)",
-    "brand": "TrueForm",
-    "category": "snacks",
-    "description": "TrueForm Roasted Chickpeas: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 599,
-    "currency": "USD",
-    "stock_qty": 62
-  },
-  {
-    "id": "p147",
-    "name": "Omega-3 Algae Oil (Original)",
-    "brand": "Kinfolk Nutrition",
-    "category": "vitamins",
-    "description": "Kinfolk Nutrition Omega-3 Algae Oil: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 2699,
-    "currency": "USD",
-    "stock_qty": 62
-  },
-  {
-    "id": "p148",
-    "name": "BCAA Powder (Chocolate)",
-    "brand": "TrueForm",
-    "category": "pre-workout",
-    "description": "TrueForm BCAA Powder: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 1799,
-    "currency": "USD",
-    "stock_qty": 110
-  },
-  {
-    "id": "p149",
-    "name": "Kombucha Ginger (Chocolate)",
-    "brand": "Sunfield",
+    "id": "p125",
+    "name": "Golden Turmeric Latte (Unsweetened)",
+    "brand": "IronLeaf",
     "category": "drinks",
-    "description": "Sunfield Kombucha Ginger: ready to drink, pack of 6.",
+    "description": "IronLeaf Golden Turmeric Latte: ready to drink, pack of 6.",
     "tags": [
       "drink",
       "beverage",
@@ -2930,11 +2474,267 @@
     ],
     "price_cents": 1699,
     "currency": "USD",
-    "stock_qty": 38
+    "stock_qty": 27
   },
   {
-    "id": "p150",
-    "name": "Chia Pudding Mix (Chocolate)",
+    "id": "p126",
+    "name": "Buckwheat Porridge (Cinnamon)",
+    "brand": "NorthPeak",
+    "category": "breakfast",
+    "description": "NorthPeak Buckwheat Porridge: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free",
+      "organic"
+    ],
+    "price_cents": 1399,
+    "currency": "USD",
+    "stock_qty": 17
+  },
+  {
+    "id": "p127",
+    "name": "Overnight Oats (Berry)",
+    "brand": "Sunfield",
+    "category": "breakfast",
+    "description": "Sunfield Overnight Oats: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 899,
+    "currency": "USD",
+    "stock_qty": 75
+  },
+  {
+    "id": "p128",
+    "name": "Nut Butter (Cocoa)",
+    "brand": "IronLeaf",
+    "category": "breakfast",
+    "description": "IronLeaf Nut Butter: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegan",
+      "non-gmo"
+    ],
+    "price_cents": 1099,
+    "currency": "USD",
+    "stock_qty": 57
+  },
+  {
+    "id": "p129",
+    "name": "Muesli No Added Sugar (Berry)",
+    "brand": "TrueForm",
+    "category": "breakfast",
+    "description": "TrueForm Muesli No Added Sugar: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 599,
+    "currency": "USD",
+    "stock_qty": 42
+  },
+  {
+    "id": "p130",
+    "name": "Protein Pancake Mix (Original)",
+    "brand": "TrueForm",
+    "category": "breakfast",
+    "description": "TrueForm Protein Pancake Mix: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 2199,
+    "currency": "USD",
+    "stock_qty": 56
+  },
+  {
+    "id": "p131",
+    "name": "Keto Cereal (Cocoa)",
+    "brand": "GreenRoot",
+    "category": "breakfast",
+    "description": "GreenRoot Keto Cereal: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "keto",
+      "gluten-free"
+    ],
+    "price_cents": 1799,
+    "currency": "USD",
+    "stock_qty": 91
+  },
+  {
+    "id": "p132",
+    "name": "Overnight Oats (Cocoa)",
+    "brand": "Kinfolk Nutrition",
+    "category": "breakfast",
+    "description": "Kinfolk Nutrition Overnight Oats: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 1299,
+    "currency": "USD",
+    "stock_qty": 20
+  },
+  {
+    "id": "p133",
+    "name": "Granola Clusters (Cinnamon)",
+    "brand": "Kinfolk Nutrition",
+    "category": "breakfast",
+    "description": "Kinfolk Nutrition Granola Clusters: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 1599,
+    "currency": "USD",
+    "stock_qty": 5
+  },
+  {
+    "id": "p134",
+    "name": "Overnight Oats (Original)",
+    "brand": "TrueForm",
+    "category": "breakfast",
+    "description": "TrueForm Overnight Oats: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 599,
+    "currency": "USD",
+    "stock_qty": 63
+  },
+  {
+    "id": "p135",
+    "name": "Overnight Oats (Cinnamon)",
+    "brand": "Oak & Oat",
+    "category": "breakfast",
+    "description": "Oak & Oat Overnight Oats: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 2399,
+    "currency": "USD",
+    "stock_qty": 82
+  },
+  {
+    "id": "p136",
+    "name": "Keto Cereal (Original)",
+    "brand": "Oak & Oat",
+    "category": "breakfast",
+    "description": "Oak & Oat Keto Cereal: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "keto",
+      "gluten-free"
+    ],
+    "price_cents": 2299,
+    "currency": "USD",
+    "stock_qty": 11
+  },
+  {
+    "id": "p137",
+    "name": "Muesli No Added Sugar (Original)",
+    "brand": "PurePath",
+    "category": "breakfast",
+    "description": "PurePath Muesli No Added Sugar: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free"
+    ],
+    "price_cents": 2299,
+    "currency": "USD",
+    "stock_qty": 85
+  },
+  {
+    "id": "p138",
+    "name": "Buckwheat Porridge (Berry)",
+    "brand": "Oak & Oat",
+    "category": "breakfast",
+    "description": "Oak & Oat Buckwheat Porridge: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free",
+      "organic"
+    ],
+    "price_cents": 1299,
+    "currency": "USD",
+    "stock_qty": 45
+  },
+  {
+    "id": "p139",
+    "name": "Chia Pudding Mix (Original)",
     "brand": "IronLeaf",
     "category": "breakfast",
     "description": "IronLeaf Chia Pudding Mix: quick and filling start to the day.",
@@ -2950,149 +2750,72 @@
     ],
     "price_cents": 1799,
     "currency": "USD",
-    "stock_qty": 105
+    "stock_qty": 106
   },
   {
-    "id": "p151",
-    "name": "Gluten-Free Flour Mix (Unflavored)",
-    "brand": "Oak & Oat",
-    "category": "baking",
-    "description": "Oak & Oat Gluten-Free Flour Mix: pantry staple for healthier baking.",
+    "id": "p140",
+    "name": "Granola Clusters (Cocoa)",
+    "brand": "PurePath",
+    "category": "breakfast",
+    "description": "PurePath Granola Clusters: quick and filling start to the day.",
     "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 1599,
+    "currency": "USD",
+    "stock_qty": 63
+  },
+  {
+    "id": "p141",
+    "name": "Chia Pudding Mix (Cocoa)",
+    "brand": "Sunfield",
+    "category": "breakfast",
+    "description": "Sunfield Chia Pudding Mix: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
     ],
     "dietary": [
       "vegan",
       "gluten-free"
     ],
+    "price_cents": 1599,
+    "currency": "USD",
+    "stock_qty": 120
+  },
+  {
+    "id": "p142",
+    "name": "Granola Clusters (Berry)",
+    "brand": "PurePath",
+    "category": "breakfast",
+    "description": "PurePath Granola Clusters: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
     "price_cents": 1299,
     "currency": "USD",
-    "stock_qty": 87
+    "stock_qty": 0
   },
   {
-    "id": "p152",
-    "name": "Collagen Face Cream (Vanilla)",
-    "brand": "Vitalis",
-    "category": "personal-care",
-    "description": "Vitalis Collagen Face Cream: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [],
-    "price_cents": 3999,
-    "currency": "USD",
-    "stock_qty": 51
-  },
-  {
-    "id": "p153",
-    "name": "Soy Protein Powder (Chocolate)",
+    "id": "p143",
+    "name": "Protein Pancake Mix (Berry)",
     "brand": "GreenRoot",
-    "category": "protein",
-    "description": "GreenRoot Soy Protein Powder: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 2199,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p154",
-    "name": "Dark Chocolate Rice Cakes (Original)",
-    "brand": "Sunfield",
-    "category": "snacks",
-    "description": "Sunfield Dark Chocolate Rice Cakes: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "keto",
-      "sugar-free"
-    ],
-    "price_cents": 1999,
-    "currency": "USD",
-    "stock_qty": 45
-  },
-  {
-    "id": "p155",
-    "name": "Multivitamin (Chocolate)",
-    "brand": "Sunfield",
-    "category": "vitamins",
-    "description": "Sunfield Multivitamin: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 2399,
-    "currency": "USD",
-    "stock_qty": 89
-  },
-  {
-    "id": "p156",
-    "name": "Electrolyte Mix (Original)",
-    "brand": "Oak & Oat",
-    "category": "pre-workout",
-    "description": "Oak & Oat Electrolyte Mix: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "sugar-free",
-      "keto"
-    ],
-    "price_cents": 2599,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p157",
-    "name": "Matcha Latte Mix (Berry)",
-    "brand": "IronLeaf",
-    "category": "drinks",
-    "description": "IronLeaf Matcha Latte Mix: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegetarian"
-    ],
-    "price_cents": 599,
-    "currency": "USD",
-    "stock_qty": 5
-  },
-  {
-    "id": "p158",
-    "name": "Protein Pancake Mix (Vanilla)",
-    "brand": "Oak & Oat",
     "category": "breakfast",
-    "description": "Oak & Oat Protein Pancake Mix: quick and filling start to the day.",
+    "description": "GreenRoot Protein Pancake Mix: quick and filling start to the day.",
     "tags": [
       "breakfast",
       "oats",
@@ -3104,155 +2827,35 @@
     ],
     "price_cents": 499,
     "currency": "USD",
-    "stock_qty": 105
-  },
-  {
-    "id": "p159",
-    "name": "Cacao Powder (Unflavored)",
-    "brand": "TrueForm",
-    "category": "baking",
-    "description": "TrueForm Cacao Powder: pantry staple for healthier baking.",
-    "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 799,
-    "currency": "USD",
-    "stock_qty": 54
-  },
-  {
-    "id": "p160",
-    "name": "Vegan Lip Balm (Chocolate)",
-    "brand": "NorthPeak",
-    "category": "personal-care",
-    "description": "NorthPeak Vegan Lip Balm: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 1799,
-    "currency": "USD",
     "stock_qty": 0
   },
   {
-    "id": "p161",
-    "name": "Brown Rice Protein (Original)",
-    "brand": "Vitalis",
-    "category": "protein",
-    "description": "Vitalis Brown Rice Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "id": "p144",
+    "name": "Buckwheat Porridge (Cocoa)",
+    "brand": "IronLeaf",
+    "category": "breakfast",
+    "description": "IronLeaf Buckwheat Porridge: quick and filling start to the day.",
     "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
     ],
     "dietary": [
       "vegan",
       "gluten-free",
       "organic"
     ],
-    "price_cents": 4299,
+    "price_cents": 1999,
     "currency": "USD",
-    "stock_qty": 0
+    "stock_qty": 55
   },
   {
-    "id": "p162",
-    "name": "Keto Cookie (Vanilla)",
-    "brand": "Sunfield",
-    "category": "snacks",
-    "description": "Sunfield Keto Cookie: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 999,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p163",
-    "name": "Vitamin B12 (Original)",
-    "brand": "BlueCrest",
-    "category": "vitamins",
-    "description": "BlueCrest Vitamin B12: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 3699,
-    "currency": "USD",
-    "stock_qty": 102
-  },
-  {
-    "id": "p164",
-    "name": "Beta-Alanine (Chocolate)",
-    "brand": "PurePath",
-    "category": "pre-workout",
-    "description": "PurePath Beta-Alanine: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan"
-    ],
-    "price_cents": 4599,
-    "currency": "USD",
-    "stock_qty": 98
-  },
-  {
-    "id": "p165",
-    "name": "Almond Milk Unsweetened (Chocolate)",
-    "brand": "NorthPeak",
-    "category": "drinks",
-    "description": "NorthPeak Almond Milk Unsweetened: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free",
-      "keto"
-    ],
-    "price_cents": 2599,
-    "currency": "USD",
-    "stock_qty": 111
-  },
-  {
-    "id": "p166",
-    "name": "Muesli No Added Sugar (Berry)",
-    "brand": "GreenRoot",
+    "id": "p145",
+    "name": "Muesli No Added Sugar (Cinnamon)",
+    "brand": "IronLeaf",
     "category": "breakfast",
-    "description": "GreenRoot Muesli No Added Sugar: quick and filling start to the day.",
+    "description": "IronLeaf Muesli No Added Sugar: quick and filling start to the day.",
     "tags": [
       "breakfast",
       "oats",
@@ -3263,13 +2866,272 @@
       "vegan",
       "sugar-free"
     ],
-    "price_cents": 399,
+    "price_cents": 2499,
     "currency": "USD",
-    "stock_qty": 80
+    "stock_qty": 53
   },
   {
-    "id": "p167",
-    "name": "Erythritol Sweetener (Vanilla)",
+    "id": "p146",
+    "name": "Keto Cereal (Cinnamon)",
+    "brand": "IronLeaf",
+    "category": "breakfast",
+    "description": "IronLeaf Keto Cereal: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "keto",
+      "gluten-free"
+    ],
+    "price_cents": 1999,
+    "currency": "USD",
+    "stock_qty": 71
+  },
+  {
+    "id": "p147",
+    "name": "Keto Cereal (Berry)",
+    "brand": "PurePath",
+    "category": "breakfast",
+    "description": "PurePath Keto Cereal: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "keto",
+      "gluten-free"
+    ],
+    "price_cents": 599,
+    "currency": "USD",
+    "stock_qty": 46
+  },
+  {
+    "id": "p148",
+    "name": "Buckwheat Porridge (Original)",
+    "brand": "GreenRoot",
+    "category": "breakfast",
+    "description": "GreenRoot Buckwheat Porridge: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free",
+      "organic"
+    ],
+    "price_cents": 2399,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p149",
+    "name": "Protein Pancake Mix (Cinnamon)",
+    "brand": "Sunfield",
+    "category": "breakfast",
+    "description": "Sunfield Protein Pancake Mix: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 1599,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p150",
+    "name": "Granola Clusters (Original)",
+    "brand": "BlueCrest",
+    "category": "breakfast",
+    "description": "BlueCrest Granola Clusters: quick and filling start to the day.",
+    "tags": [
+      "breakfast",
+      "oats",
+      "cereal",
+      "morning"
+    ],
+    "dietary": [
+      "vegetarian"
+    ],
+    "price_cents": 2199,
+    "currency": "USD",
+    "stock_qty": 102
+  },
+  {
+    "id": "p151",
+    "name": "Flaxseed Meal (250 g)",
+    "brand": "GreenRoot",
+    "category": "baking",
+    "description": "GreenRoot Flaxseed Meal: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 399,
+    "currency": "USD",
+    "stock_qty": 81
+  },
+  {
+    "id": "p152",
+    "name": "Coconut Sugar (1 kg)",
+    "brand": "BlueCrest",
+    "category": "baking",
+    "description": "BlueCrest Coconut Sugar: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 599,
+    "currency": "USD",
+    "stock_qty": 83
+  },
+  {
+    "id": "p153",
+    "name": "Oat Flour (500 g)",
+    "brand": "Sunfield",
+    "category": "baking",
+    "description": "Sunfield Oat Flour: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 399,
+    "currency": "USD",
+    "stock_qty": 28
+  },
+  {
+    "id": "p154",
+    "name": "Erythritol Sweetener (500 g)",
+    "brand": "Oak & Oat",
+    "category": "baking",
+    "description": "Oak & Oat Erythritol Sweetener: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free",
+      "keto"
+    ],
+    "price_cents": 1099,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p155",
+    "name": "Gluten-Free Flour Mix (500 g)",
+    "brand": "PurePath",
+    "category": "baking",
+    "description": "PurePath Gluten-Free Flour Mix: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 1999,
+    "currency": "USD",
+    "stock_qty": 67
+  },
+  {
+    "id": "p156",
+    "name": "Flaxseed Meal (1 kg)",
+    "brand": "PurePath",
+    "category": "baking",
+    "description": "PurePath Flaxseed Meal: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 499,
+    "currency": "USD",
+    "stock_qty": 5
+  },
+  {
+    "id": "p157",
+    "name": "Vanilla Extract (1 kg)",
+    "brand": "Kinfolk Nutrition",
+    "category": "baking",
+    "description": "Kinfolk Nutrition Vanilla Extract: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 999,
+    "currency": "USD",
+    "stock_qty": 114
+  },
+  {
+    "id": "p158",
+    "name": "Coconut Sugar (250 g)",
+    "brand": "Sunfield",
+    "category": "baking",
+    "description": "Sunfield Coconut Sugar: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 699,
+    "currency": "USD",
+    "stock_qty": 34
+  },
+  {
+    "id": "p159",
+    "name": "Erythritol Sweetener (250 g)",
     "brand": "NorthPeak",
     "category": "baking",
     "description": "NorthPeak Erythritol Sweetener: pantry staple for healthier baking.",
@@ -3286,149 +3148,232 @@
     ],
     "price_cents": 1499,
     "currency": "USD",
-    "stock_qty": 95
+    "stock_qty": 73
   },
   {
-    "id": "p168",
-    "name": "Charcoal Toothpaste (Vanilla)",
-    "brand": "TrueForm",
-    "category": "personal-care",
-    "description": "TrueForm Charcoal Toothpaste: gentle, cruelty-free personal care.",
+    "id": "p160",
+    "name": "Oat Flour (Organic 500 g)",
+    "brand": "BlueCrest",
+    "category": "baking",
+    "description": "BlueCrest Oat Flour: pantry staple for healthier baking.",
     "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 1499,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p161",
+    "name": "Erythritol Sweetener (1 kg)",
+    "brand": "TrueForm",
+    "category": "baking",
+    "description": "TrueForm Erythritol Sweetener: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free",
+      "keto"
+    ],
+    "price_cents": 1599,
+    "currency": "USD",
+    "stock_qty": 51
+  },
+  {
+    "id": "p162",
+    "name": "Vanilla Extract (250 g)",
+    "brand": "TrueForm",
+    "category": "baking",
+    "description": "TrueForm Vanilla Extract: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
     ],
     "dietary": [
       "vegan"
     ],
+    "price_cents": 799,
+    "currency": "USD",
+    "stock_qty": 13
+  },
+  {
+    "id": "p163",
+    "name": "Cacao Powder (250 g)",
+    "brand": "Kinfolk Nutrition",
+    "category": "baking",
+    "description": "Kinfolk Nutrition Cacao Powder: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 799,
+    "currency": "USD",
+    "stock_qty": 73
+  },
+  {
+    "id": "p164",
+    "name": "Oat Flour (1 kg)",
+    "brand": "BlueCrest",
+    "category": "baking",
+    "description": "BlueCrest Oat Flour: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 1399,
+    "currency": "USD",
+    "stock_qty": 49
+  },
+  {
+    "id": "p165",
+    "name": "Erythritol Sweetener (Organic 500 g)",
+    "brand": "IronLeaf",
+    "category": "baking",
+    "description": "IronLeaf Erythritol Sweetener: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "sugar-free",
+      "keto"
+    ],
     "price_cents": 1199,
     "currency": "USD",
-    "stock_qty": 44
+    "stock_qty": 10
+  },
+  {
+    "id": "p166",
+    "name": "Flaxseed Meal (Organic 500 g)",
+    "brand": "BlueCrest",
+    "category": "baking",
+    "description": "BlueCrest Flaxseed Meal: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 1599,
+    "currency": "USD",
+    "stock_qty": 106
+  },
+  {
+    "id": "p167",
+    "name": "Almond Flour (Organic 500 g)",
+    "brand": "TrueForm",
+    "category": "baking",
+    "description": "TrueForm Almond Flour: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 1299,
+    "currency": "USD",
+    "stock_qty": 18
+  },
+  {
+    "id": "p168",
+    "name": "Almond Flour (250 g)",
+    "brand": "Vitalis",
+    "category": "baking",
+    "description": "Vitalis Almond Flour: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 1599,
+    "currency": "USD",
+    "stock_qty": 24
   },
   {
     "id": "p169",
-    "name": "Casein Night Protein (Chocolate)",
-    "brand": "PurePath",
-    "category": "protein",
-    "description": "PurePath Casein Night Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "name": "Coconut Sugar (500 g)",
+    "brand": "Kinfolk Nutrition",
+    "category": "baking",
+    "description": "Kinfolk Nutrition Coconut Sugar: pantry staple for healthier baking.",
     "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
     ],
     "dietary": [
-      "vegetarian",
-      "gluten-free"
+      "vegan",
+      "organic"
     ],
-    "price_cents": 7299,
+    "price_cents": 2099,
     "currency": "USD",
-    "stock_qty": 66
+    "stock_qty": 111
   },
   {
     "id": "p170",
-    "name": "Trail Mix (Original)",
-    "brand": "NorthPeak",
-    "category": "snacks",
-    "description": "NorthPeak Trail Mix: a satisfying snack between meals, box of 12.",
+    "name": "Cacao Powder (Organic 500 g)",
+    "brand": "Kinfolk Nutrition",
+    "category": "baking",
+    "description": "Kinfolk Nutrition Cacao Powder: pantry staple for healthier baking.",
     "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
     ],
     "dietary": [
-      "vegetarian"
+      "vegan",
+      "organic"
     ],
-    "price_cents": 2899,
+    "price_cents": 599,
     "currency": "USD",
-    "stock_qty": 0
+    "stock_qty": 104
   },
   {
     "id": "p171",
-    "name": "Iron + Vitamin C (Vanilla)",
-    "brand": "IronLeaf",
-    "category": "vitamins",
-    "description": "IronLeaf Iron + Vitamin C: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "gluten-free"
-    ],
-    "price_cents": 4299,
-    "currency": "USD",
-    "stock_qty": 92
-  },
-  {
-    "id": "p172",
-    "name": "Caffeine-Free Pump (Berry)",
-    "brand": "IronLeaf",
-    "category": "pre-workout",
-    "description": "IronLeaf Caffeine-Free Pump: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 2699,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p173",
-    "name": "Protein Coffee (Vanilla)",
-    "brand": "Oak & Oat",
-    "category": "drinks",
-    "description": "Oak & Oat Protein Coffee: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegetarian",
-      "gluten-free"
-    ],
-    "price_cents": 1899,
-    "currency": "USD",
-    "stock_qty": 70
-  },
-  {
-    "id": "p174",
-    "name": "Buckwheat Porridge (Original)",
-    "brand": "TrueForm",
-    "category": "breakfast",
-    "description": "TrueForm Buckwheat Porridge: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free",
-      "organic"
-    ],
-    "price_cents": 1799,
-    "currency": "USD",
-    "stock_qty": 50
-  },
-  {
-    "id": "p175",
-    "name": "Flaxseed Meal (Original)",
+    "name": "Flaxseed Meal (500 g)",
     "brand": "PurePath",
     "category": "baking",
     "description": "PurePath Flaxseed Meal: pantry staple for healthier baking.",
@@ -3442,153 +3387,13 @@
       "vegan",
       "gluten-free"
     ],
-    "price_cents": 1199,
+    "price_cents": 1299,
     "currency": "USD",
-    "stock_qty": 0
+    "stock_qty": 42
   },
   {
-    "id": "p176",
-    "name": "Shea Body Butter (Unflavored)",
-    "brand": "GreenRoot",
-    "category": "personal-care",
-    "description": "GreenRoot Shea Body Butter: gentle, cruelty-free personal care.",
-    "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 1199,
-    "currency": "USD",
-    "stock_qty": 73
-  },
-  {
-    "id": "p177",
-    "name": "Hemp Protein Powder (Berry)",
-    "brand": "Vitalis",
-    "category": "protein",
-    "description": "Vitalis Hemp Protein Powder: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegan",
-      "keto"
-    ],
-    "price_cents": 4299,
-    "currency": "USD",
-    "stock_qty": 51
-  },
-  {
-    "id": "p178",
-    "name": "Seaweed Crisps (Original)",
-    "brand": "NorthPeak",
-    "category": "snacks",
-    "description": "NorthPeak Seaweed Crisps: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 2299,
-    "currency": "USD",
-    "stock_qty": 77
-  },
-  {
-    "id": "p179",
-    "name": "Zinc Picolinate (Unflavored)",
-    "brand": "TrueForm",
-    "category": "vitamins",
-    "description": "TrueForm Zinc Picolinate: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 2599,
-    "currency": "USD",
-    "stock_qty": 17
-  },
-  {
-    "id": "p180",
-    "name": "L-Citrulline (Original)",
-    "brand": "BlueCrest",
-    "category": "pre-workout",
-    "description": "BlueCrest L-Citrulline: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 3199,
-    "currency": "USD",
-    "stock_qty": 117
-  },
-  {
-    "id": "p181",
-    "name": "Sparkling Electrolyte Water (Unflavored)",
-    "brand": "Vitalis",
-    "category": "drinks",
-    "description": "Vitalis Sparkling Electrolyte Water: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "sugar-free"
-    ],
-    "price_cents": 2799,
-    "currency": "USD",
-    "stock_qty": 11
-  },
-  {
-    "id": "p182",
-    "name": "Keto Cereal (Chocolate)",
-    "brand": "TrueForm",
-    "category": "breakfast",
-    "description": "TrueForm Keto Cereal: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "keto",
-      "gluten-free"
-    ],
-    "price_cents": 999,
-    "currency": "USD",
-    "stock_qty": 95
-  },
-  {
-    "id": "p183",
-    "name": "Vanilla Extract (Original)",
+    "id": "p172",
+    "name": "Vanilla Extract (Organic 500 g)",
     "brand": "Sunfield",
     "category": "baking",
     "description": "Sunfield Vanilla Extract: pantry staple for healthier baking.",
@@ -3603,152 +3408,33 @@
     ],
     "price_cents": 999,
     "currency": "USD",
-    "stock_qty": 7
+    "stock_qty": 8
   },
   {
-    "id": "p184",
-    "name": "Aloe Vera Gel (Chocolate)",
-    "brand": "Sunfield",
-    "category": "personal-care",
-    "description": "Sunfield Aloe Vera Gel: gentle, cruelty-free personal care.",
+    "id": "p173",
+    "name": "Vanilla Extract (500 g)",
+    "brand": "Kinfolk Nutrition",
+    "category": "baking",
+    "description": "Kinfolk Nutrition Vanilla Extract: pantry staple for healthier baking.",
     "tags": [
-      "personal care",
-      "skincare",
-      "cosmetics",
-      "self-care"
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
     ],
     "dietary": [
       "vegan"
     ],
-    "price_cents": 2099,
+    "price_cents": 1699,
     "currency": "USD",
-    "stock_qty": 32
+    "stock_qty": 36
   },
   {
-    "id": "p185",
-    "name": "Egg White Protein (Berry)",
+    "id": "p174",
+    "name": "Gluten-Free Flour Mix (Organic 500 g)",
     "brand": "PurePath",
-    "category": "protein",
-    "description": "PurePath Egg White Protein: 20-30 g of protein per serving, mixes easily with water or plant milk.",
-    "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegetarian",
-      "lactose-free"
-    ],
-    "price_cents": 3099,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p186",
-    "name": "Oat Energy Balls (Berry)",
-    "brand": "GreenRoot",
-    "category": "snacks",
-    "description": "GreenRoot Oat Energy Balls: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
-    ],
-    "dietary": [
-      "gluten-free"
-    ],
-    "price_cents": 1099,
-    "currency": "USD",
-    "stock_qty": 0
-  },
-  {
-    "id": "p187",
-    "name": "Probiotic 30B (Chocolate)",
-    "brand": "NorthPeak",
-    "category": "vitamins",
-    "description": "NorthPeak Probiotic 30B: daily supplement, 60 servings.",
-    "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
-    ],
-    "dietary": [
-      "vegetarian",
-      "lactose-free"
-    ],
-    "price_cents": 3499,
-    "currency": "USD",
-    "stock_qty": 54
-  },
-  {
-    "id": "p188",
-    "name": "Beetroot Nitrate Shot (Original)",
-    "brand": "BlueCrest",
-    "category": "pre-workout",
-    "description": "BlueCrest Beetroot Nitrate Shot: take 20-30 minutes before training.",
-    "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 4099,
-    "currency": "USD",
-    "stock_qty": 93
-  },
-  {
-    "id": "p189",
-    "name": "Golden Turmeric Latte (Unflavored)",
-    "brand": "Sunfield",
-    "category": "drinks",
-    "description": "Sunfield Golden Turmeric Latte: ready to drink, pack of 6.",
-    "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
-    ],
-    "dietary": [
-      "vegan",
-      "organic"
-    ],
-    "price_cents": 2099,
-    "currency": "USD",
-    "stock_qty": 44
-  },
-  {
-    "id": "p190",
-    "name": "Nut Butter (Chocolate)",
-    "brand": "Kinfolk Nutrition",
-    "category": "breakfast",
-    "description": "Kinfolk Nutrition Nut Butter: quick and filling start to the day.",
-    "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
-    ],
-    "dietary": [
-      "vegan",
-      "non-gmo"
-    ],
-    "price_cents": 999,
-    "currency": "USD",
-    "stock_qty": 49
-  },
-  {
-    "id": "p191",
-    "name": "Oat Flour (Berry)",
-    "brand": "BlueCrest",
     "category": "baking",
-    "description": "BlueCrest Oat Flour: pantry staple for healthier baking.",
+    "description": "PurePath Gluten-Free Flour Mix: pantry staple for healthier baking.",
     "tags": [
       "baking",
       "flour",
@@ -3759,13 +3445,201 @@
       "vegan",
       "gluten-free"
     ],
-    "price_cents": 999,
+    "price_cents": 1099,
     "currency": "USD",
-    "stock_qty": 77
+    "stock_qty": 25
   },
   {
-    "id": "p192",
-    "name": "Mineral Sunscreen SPF 50 (Unflavored)",
+    "id": "p175",
+    "name": "Gluten-Free Flour Mix (1 kg)",
+    "brand": "NorthPeak",
+    "category": "baking",
+    "description": "NorthPeak Gluten-Free Flour Mix: pantry staple for healthier baking.",
+    "tags": [
+      "baking",
+      "flour",
+      "sweetener",
+      "pantry"
+    ],
+    "dietary": [
+      "vegan",
+      "gluten-free"
+    ],
+    "price_cents": 1699,
+    "currency": "USD",
+    "stock_qty": 31
+  },
+  {
+    "id": "p176",
+    "name": "Natural Deodorant (Unscented)",
+    "brand": "Oak & Oat",
+    "category": "personal-care",
+    "description": "Oak & Oat Natural Deodorant: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 2199,
+    "currency": "USD",
+    "stock_qty": 103
+  },
+  {
+    "id": "p177",
+    "name": "Bamboo Toothbrush Set (Mint)",
+    "brand": "PurePath",
+    "category": "personal-care",
+    "description": "PurePath Bamboo Toothbrush Set: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 599,
+    "currency": "USD",
+    "stock_qty": 3
+  },
+  {
+    "id": "p178",
+    "name": "Shea Body Butter (Unscented)",
+    "brand": "GreenRoot",
+    "category": "personal-care",
+    "description": "GreenRoot Shea Body Butter: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 2999,
+    "currency": "USD",
+    "stock_qty": 29
+  },
+  {
+    "id": "p179",
+    "name": "Mineral Sunscreen SPF 50 (Unscented)",
+    "brand": "GreenRoot",
+    "category": "personal-care",
+    "description": "GreenRoot Mineral Sunscreen SPF 50: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 1799,
+    "currency": "USD",
+    "stock_qty": 58
+  },
+  {
+    "id": "p180",
+    "name": "Mineral Sunscreen SPF 50 (Lavender)",
+    "brand": "Sunfield",
+    "category": "personal-care",
+    "description": "Sunfield Mineral Sunscreen SPF 50: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 3499,
+    "currency": "USD",
+    "stock_qty": 32
+  },
+  {
+    "id": "p181",
+    "name": "Aloe Vera Gel (Mint)",
+    "brand": "TrueForm",
+    "category": "personal-care",
+    "description": "TrueForm Aloe Vera Gel: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 1699,
+    "currency": "USD",
+    "stock_qty": 8
+  },
+  {
+    "id": "p182",
+    "name": "Collagen Face Cream (Mint)",
+    "brand": "Sunfield",
+    "category": "personal-care",
+    "description": "Sunfield Collagen Face Cream: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [],
+    "price_cents": 3099,
+    "currency": "USD",
+    "stock_qty": 59
+  },
+  {
+    "id": "p183",
+    "name": "Mineral Sunscreen SPF 50 (Mint)",
+    "brand": "PurePath",
+    "category": "personal-care",
+    "description": "PurePath Mineral Sunscreen SPF 50: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 2599,
+    "currency": "USD",
+    "stock_qty": 33
+  },
+  {
+    "id": "p184",
+    "name": "Collagen Face Cream (Citrus)",
+    "brand": "TrueForm",
+    "category": "personal-care",
+    "description": "TrueForm Collagen Face Cream: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [],
+    "price_cents": 3299,
+    "currency": "USD",
+    "stock_qty": 76
+  },
+  {
+    "id": "p185",
+    "name": "Mineral Sunscreen SPF 50 (Citrus)",
     "brand": "Oak & Oat",
     "category": "personal-care",
     "description": "Oak & Oat Mineral Sunscreen SPF 50: gentle, cruelty-free personal care.",
@@ -3778,151 +3652,226 @@
     "dietary": [
       "vegan"
     ],
-    "price_cents": 3999,
+    "price_cents": 3699,
     "currency": "USD",
-    "stock_qty": 108
+    "stock_qty": 115
   },
   {
-    "id": "p193",
-    "name": "Pea Protein Isolate (Vanilla)",
-    "brand": "Oak & Oat",
-    "category": "protein",
-    "description": "Oak & Oat Pea Protein Isolate: 20-30 g of protein per serving, mixes easily with water or plant milk.",
+    "id": "p186",
+    "name": "Natural Deodorant (Mint)",
+    "brand": "TrueForm",
+    "category": "personal-care",
+    "description": "TrueForm Natural Deodorant: gentle, cruelty-free personal care.",
     "tags": [
-      "protein powder",
-      "muscle",
-      "post-workout",
-      "shake"
-    ],
-    "dietary": [
-      "vegan",
-      "gluten-free"
-    ],
-    "price_cents": 4199,
-    "currency": "USD",
-    "stock_qty": 30
-  },
-  {
-    "id": "p194",
-    "name": "Protein Bar (Berry)",
-    "brand": "BlueCrest",
-    "category": "snacks",
-    "description": "BlueCrest Protein Bar: a satisfying snack between meals, box of 12.",
-    "tags": [
-      "snack",
-      "on the go",
-      "bar",
-      "healthy snack"
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
     ],
     "dietary": [
       "vegan"
     ],
-    "price_cents": 399,
+    "price_cents": 699,
+    "currency": "USD",
+    "stock_qty": 87
+  },
+  {
+    "id": "p187",
+    "name": "Vegan Lip Balm (Lavender)",
+    "brand": "TrueForm",
+    "category": "personal-care",
+    "description": "TrueForm Vegan Lip Balm: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 1299,
     "currency": "USD",
     "stock_qty": 0
   },
   {
-    "id": "p195",
-    "name": "Vitamin D3 + K2 (Original)",
-    "brand": "GreenRoot",
-    "category": "vitamins",
-    "description": "GreenRoot Vitamin D3 + K2: daily supplement, 60 servings.",
+    "id": "p188",
+    "name": "Bamboo Toothbrush Set (Lavender)",
+    "brand": "TrueForm",
+    "category": "personal-care",
+    "description": "TrueForm Bamboo Toothbrush Set: gentle, cruelty-free personal care.",
     "tags": [
-      "supplement",
-      "vitamin",
-      "immunity",
-      "capsules"
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 1799,
+    "currency": "USD",
+    "stock_qty": 104
+  },
+  {
+    "id": "p189",
+    "name": "Bamboo Toothbrush Set (Unscented)",
+    "brand": "Vitalis",
+    "category": "personal-care",
+    "description": "Vitalis Bamboo Toothbrush Set: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
     ],
     "dietary": [
       "vegan"
     ],
     "price_cents": 1699,
     "currency": "USD",
-    "stock_qty": 45
+    "stock_qty": 6
   },
   {
-    "id": "p196",
-    "name": "Pre-Workout Energy (Chocolate)",
-    "brand": "Vitalis",
-    "category": "pre-workout",
-    "description": "Vitalis Pre-Workout Energy: take 20-30 minutes before training.",
+    "id": "p190",
+    "name": "Charcoal Toothpaste (Mint)",
+    "brand": "PurePath",
+    "category": "personal-care",
+    "description": "PurePath Charcoal Toothpaste: gentle, cruelty-free personal care.",
     "tags": [
-      "workout",
-      "energy",
-      "gym",
-      "endurance"
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
     ],
     "dietary": [
       "vegan"
     ],
-    "price_cents": 4699,
+    "price_cents": 3899,
     "currency": "USD",
-    "stock_qty": 97
+    "stock_qty": 69
   },
   {
-    "id": "p197",
-    "name": "Oat Milk Barista (Berry)",
-    "brand": "TrueForm",
-    "category": "drinks",
-    "description": "TrueForm Oat Milk Barista: ready to drink, pack of 6.",
+    "id": "p191",
+    "name": "Collagen Face Cream (Lavender)",
+    "brand": "Oak & Oat",
+    "category": "personal-care",
+    "description": "Oak & Oat Collagen Face Cream: gentle, cruelty-free personal care.",
     "tags": [
-      "drink",
-      "beverage",
-      "milk alternative",
-      "coffee"
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [],
+    "price_cents": 1099,
+    "currency": "USD",
+    "stock_qty": 0
+  },
+  {
+    "id": "p192",
+    "name": "Shea Body Butter (Citrus)",
+    "brand": "TrueForm",
+    "category": "personal-care",
+    "description": "TrueForm Shea Body Butter: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 1399,
+    "currency": "USD",
+    "stock_qty": 120
+  },
+  {
+    "id": "p193",
+    "name": "Aloe Vera Gel (Lavender)",
+    "brand": "BlueCrest",
+    "category": "personal-care",
+    "description": "BlueCrest Aloe Vera Gel: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
     ],
     "dietary": [
       "vegan"
     ],
     "price_cents": 1299,
     "currency": "USD",
-    "stock_qty": 7
+    "stock_qty": 25
   },
   {
-    "id": "p198",
-    "name": "Overnight Oats (Berry)",
-    "brand": "Sunfield",
-    "category": "breakfast",
-    "description": "Sunfield Overnight Oats: quick and filling start to the day.",
+    "id": "p194",
+    "name": "Aloe Vera Gel (Citrus)",
+    "brand": "PurePath",
+    "category": "personal-care",
+    "description": "PurePath Aloe Vera Gel: gentle, cruelty-free personal care.",
     "tags": [
-      "breakfast",
-      "oats",
-      "cereal",
-      "morning"
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
     ],
     "dietary": [
       "vegan"
     ],
-    "price_cents": 2299,
+    "price_cents": 3599,
     "currency": "USD",
-    "stock_qty": 30
+    "stock_qty": 78
   },
   {
-    "id": "p199",
-    "name": "Almond Flour (Berry)",
-    "brand": "BlueCrest",
-    "category": "baking",
-    "description": "BlueCrest Almond Flour: pantry staple for healthier baking.",
+    "id": "p195",
+    "name": "Shea Body Butter (Mint)",
+    "brand": "IronLeaf",
+    "category": "personal-care",
+    "description": "IronLeaf Shea Body Butter: gentle, cruelty-free personal care.",
     "tags": [
-      "baking",
-      "flour",
-      "sweetener",
-      "pantry"
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
     ],
     "dietary": [
       "vegan",
-      "gluten-free"
+      "organic"
     ],
-    "price_cents": 899,
+    "price_cents": 3099,
     "currency": "USD",
-    "stock_qty": 95
+    "stock_qty": 70
   },
   {
-    "id": "p200",
-    "name": "Natural Deodorant (Original)",
-    "brand": "BlueCrest",
+    "id": "p196",
+    "name": "Charcoal Toothpaste (Citrus)",
+    "brand": "Vitalis",
     "category": "personal-care",
-    "description": "BlueCrest Natural Deodorant: gentle, cruelty-free personal care.",
+    "description": "Vitalis Charcoal Toothpaste: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 2499,
+    "currency": "USD",
+    "stock_qty": 59
+  },
+  {
+    "id": "p197",
+    "name": "Charcoal Toothpaste (Lavender)",
+    "brand": "Vitalis",
+    "category": "personal-care",
+    "description": "Vitalis Charcoal Toothpaste: gentle, cruelty-free personal care.",
     "tags": [
       "personal care",
       "skincare",
@@ -3934,6 +3883,64 @@
     ],
     "price_cents": 2199,
     "currency": "USD",
-    "stock_qty": 48
+    "stock_qty": 27
+  },
+  {
+    "id": "p198",
+    "name": "Bamboo Toothbrush Set (Citrus)",
+    "brand": "BlueCrest",
+    "category": "personal-care",
+    "description": "BlueCrest Bamboo Toothbrush Set: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 3299,
+    "currency": "USD",
+    "stock_qty": 17
+  },
+  {
+    "id": "p199",
+    "name": "Vegan Lip Balm (Citrus)",
+    "brand": "IronLeaf",
+    "category": "personal-care",
+    "description": "IronLeaf Vegan Lip Balm: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan",
+      "organic"
+    ],
+    "price_cents": 999,
+    "currency": "USD",
+    "stock_qty": 12
+  },
+  {
+    "id": "p200",
+    "name": "Charcoal Toothpaste (Unscented)",
+    "brand": "Oak & Oat",
+    "category": "personal-care",
+    "description": "Oak & Oat Charcoal Toothpaste: gentle, cruelty-free personal care.",
+    "tags": [
+      "personal care",
+      "skincare",
+      "cosmetics",
+      "self-care"
+    ],
+    "dietary": [
+      "vegan"
+    ],
+    "price_cents": 3099,
+    "currency": "USD",
+    "stock_qty": 4
   }
 ]
