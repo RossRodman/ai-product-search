@@ -4,6 +4,7 @@ import { CATEGORIES, type Category, type DietaryTag } from "../src/lib/catalog";
 
 type Template = {
   names: string[];
+  variants: string[];
   tags: string[];
   dietary: DietaryTag[][];
   priceRange: [number, number];
@@ -35,6 +36,7 @@ const TEMPLATES: Record<Category, Template> = {
       "Hemp Protein Powder",
       "Egg White Protein",
     ],
+    variants: ["Vanilla", "Chocolate", "Unflavored", "Salted Caramel"],
     tags: ["protein powder", "muscle", "post-workout", "shake"],
     dietary: [
       ["vegan", "gluten-free"],
@@ -60,6 +62,7 @@ const TEMPLATES: Record<Category, Template> = {
       "Seaweed Crisps",
       "Oat Energy Balls",
     ],
+    variants: ["Chocolate", "Peanut", "Sea Salt", "Berry"],
     tags: ["snack", "on the go", "bar", "healthy snack"],
     dietary: [
       ["vegan"],
@@ -85,6 +88,7 @@ const TEMPLATES: Record<Category, Template> = {
       "Zinc Picolinate",
       "Probiotic 30B",
     ],
+    variants: ["60 capsules", "120 capsules", "90 tablets", "Liquid drops"],
     tags: ["supplement", "vitamin", "immunity", "capsules"],
     dietary: [
       ["vegan"],
@@ -110,6 +114,7 @@ const TEMPLATES: Record<Category, Template> = {
       "L-Citrulline",
       "Beetroot Nitrate Shot",
     ],
+    variants: ["Citrus", "Berry", "Unflavored", "Watermelon"],
     tags: ["workout", "energy", "gym", "endurance"],
     dietary: [
       ["vegan"],
@@ -135,6 +140,7 @@ const TEMPLATES: Record<Category, Template> = {
       "Sparkling Electrolyte Water",
       "Golden Turmeric Latte",
     ],
+    variants: ["Original", "Vanilla", "Unsweetened", "6-pack"],
     tags: ["drink", "beverage", "milk alternative", "coffee"],
     dietary: [
       ["vegan"],
@@ -160,6 +166,7 @@ const TEMPLATES: Record<Category, Template> = {
       "Keto Cereal",
       "Nut Butter",
     ],
+    variants: ["Original", "Cinnamon", "Cocoa", "Berry"],
     tags: ["breakfast", "oats", "cereal", "morning"],
     dietary: [
       ["vegan"],
@@ -185,6 +192,7 @@ const TEMPLATES: Record<Category, Template> = {
       "Vanilla Extract",
       "Oat Flour",
     ],
+    variants: ["500 g", "1 kg", "250 g", "Organic 500 g"],
     tags: ["baking", "flour", "sweetener", "pantry"],
     dietary: [
       ["vegan", "gluten-free"],
@@ -210,6 +218,7 @@ const TEMPLATES: Record<Category, Template> = {
       "Aloe Vera Gel",
       "Mineral Sunscreen SPF 50",
     ],
+    variants: ["Unscented", "Lavender", "Citrus", "Mint"],
     tags: ["personal care", "skincare", "cosmetics", "self-care"],
     dietary: [
       ["vegan"],
@@ -237,33 +246,36 @@ function mulberry32(seed: number) {
 }
 
 const rand = mulberry32(42);
-const TOTAL = 200;
+const PER_CATEGORY = 25;
 const products = [];
 
-for (let i = 0; i < TOTAL; i++) {
-  const category = CATEGORIES[i % CATEGORIES.length];
+for (const category of CATEGORIES) {
   const t = TEMPLATES[category];
-  const variant = Math.floor(i / CATEGORIES.length) % t.names.length;
-  const name = t.names[variant];
-  const brand = BRANDS[Math.floor(rand() * BRANDS.length)];
-  const [lo, hi] = t.priceRange;
-  const price = lo + rand() * (hi - lo);
-  const priceCents = Math.round(price) * 100 - 1;
-  const stockQty = rand() < 0.15 ? 0 : Math.floor(rand() * 120);
-  const flavor = ["Vanilla", "Chocolate", "Unflavored", "Berry", "Original"][Math.floor(rand() * 5)];
+  const combos = t.names.flatMap((name, n) => t.variants.map((variant) => ({ name, n, variant })));
+  for (let i = combos.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [combos[i], combos[j]] = [combos[j], combos[i]];
+  }
 
-  products.push({
-    id: `p${String(i + 1).padStart(3, "0")}`,
-    name: `${name} (${flavor})`,
-    brand,
-    category,
-    description: t.describe(name, brand),
-    tags: t.tags,
-    dietary: t.dietary[variant],
-    price_cents: Math.max(priceCents, 99),
-    currency: "USD",
-    stock_qty: stockQty,
-  });
+  for (const { name, n, variant } of combos.slice(0, PER_CATEGORY)) {
+    const brand = BRANDS[Math.floor(rand() * BRANDS.length)];
+    const [lo, hi] = t.priceRange;
+    const priceCents = Math.round(lo + rand() * (hi - lo)) * 100 - 1;
+    const stockQty = rand() < 0.15 ? 0 : 1 + Math.floor(rand() * 120);
+
+    products.push({
+      id: `p${String(products.length + 1).padStart(3, "0")}`,
+      name: `${name} (${variant})`,
+      brand,
+      category,
+      description: t.describe(name, brand),
+      tags: t.tags,
+      dietary: t.dietary[n],
+      price_cents: Math.max(priceCents, 99),
+      currency: "USD",
+      stock_qty: stockQty,
+    });
+  }
 }
 
 const out = join(process.cwd(), "data", "products.json");
