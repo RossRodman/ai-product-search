@@ -81,4 +81,7 @@ jobs:
       - run: pnpm db:migrate
       - name: Migrations are idempotent
         run: pnpm db:migrate
+      - run: pnpm db:seed
+      - name: Seed is idempotent
+        run: pnpm db:seed
       - run: pnpm test
