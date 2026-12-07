@@ -84,4 +84,6 @@ jobs:
       - run: pnpm db:seed
       - name: Seed is idempotent
         run: pnpm db:seed
+      - name: Embeddings skip without OPENAI_API_KEY
+        run: pnpm db:embed
       - run: pnpm test

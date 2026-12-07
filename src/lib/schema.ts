@@ -22,6 +22,7 @@ export const products = pgTable(
     stockQty: integer("stock_qty").notNull().default(0),
     searchText: text("search_text").notNull(),
     embedding: vector("embedding", { dimensions: 1536 }),
+    embeddingHash: text("embedding_hash"),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [

@@ -28,7 +28,7 @@ corepack enable               # once: provides the pnpm version pinned in packag
 cp .env.example .env          # fill in keys (optional for a first run)
 pnpm install
 pnpm db:up                    # Postgres + pgvector in Docker (port 5433)
-pnpm db:setup                 # migrations + 200 test products
+pnpm db:setup                 # migrations + 200 test products + embeddings
 pnpm dev                      # http://localhost:3000
 ```
 
@@ -39,8 +39,9 @@ Claude credentials: `ant auth login` locally, or set `ANTHROPIC_API_KEY` (requir
 | Script                      | What it does                                                                                 |
 | --------------------------- | -------------------------------------------------------------------------------------------- |
 | `pnpm data:generate`        | Regenerates `data/products.json` (deterministic)                                             |
-| `pnpm db:setup`             | `db:migrate` + `db:seed`                                                                     |
+| `pnpm db:setup`             | `db:migrate` + `db:seed` + `db:embed`                                                        |
 | `pnpm db:seed`              | Validates `data/products.json` and loads it: upserts by id, removes products not in the file |
+| `pnpm db:embed`             | Embeds only new products or products whose text changed; skipped without `OPENAI_API_KEY`    |
 | `pnpm db:migrate`           | Applies Drizzle migrations from `drizzle/`                                                   |
 | `pnpm db:generate`          | Creates a new migration after changing `src/lib/schema.ts`                                   |
 | `pnpm db:check`             | Checks that the migrations are consistent                                                    |
@@ -49,7 +50,7 @@ Claude credentials: `ant auth login` locally, or set `ANTHROPIC_API_KEY` (requir
 | `pnpm lint` / `pnpm format` | ESLint / Prettier                                                                            |
 | `pnpm test:e2e`             | Playwright E2E (builds the app first)                                                        |
 
-CI (GitHub Actions) runs lint, format check, typecheck, unit tests, a production build with E2E, and a database job (Postgres + pgvector) that checks the migrations match the schema, applies them twice and runs the DB integration tests. It runs on every PR and on pushes to `main` and `dev`.
+CI (GitHub Actions) runs lint, format check, typecheck, unit tests, a production build with E2E, and a database job (Postgres + pgvector) that checks the migrations match the schema, applies them twice, seeds twice and runs the DB integration tests. It runs on every PR and on pushes to `main` and `dev`.
 
 ## Layout
 
@@ -57,8 +58,10 @@ CI (GitHub Actions) runs lint, format check, typecheck, unit tests, a production
 drizzle/                      SQL migrations (extensions, products table, HNSW + GIN indexes)
 drizzle.config.ts             Drizzle Kit config
 data/products.json            200 test products (8 categories, unique names, some out of stock)
-scripts/                      catalog generator and seed script
+scripts/                      catalog generator, seed and embed scripts
 src/lib/seed.ts               catalog validation (Zod) and seeding
+src/lib/embeddings.ts         OpenAI embeddings client
+src/lib/embed-catalog.ts      embeds new or changed products (md5 of the search text)
 src/lib/schema.ts             Drizzle schema: products table and indexes
 src/lib/db.ts                 Postgres pool + Drizzle client
 src/lib/catalog.ts            shared categories / dietary tags

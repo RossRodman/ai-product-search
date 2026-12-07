@@ -15,6 +15,13 @@
       "when": 1796374142032,
       "tag": "0001_products",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796633313954,
+      "tag": "0002_embedding_hash",
+      "breakpoints": true
     }
   ]
 }
