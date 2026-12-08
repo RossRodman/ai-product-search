@@ -65,13 +65,18 @@ describe("query → filters → SQL", () => {
     expect(query.sql).not.toContain("4000");
   });
 
-  it("adds vector similarity only when an embedding is available", () => {
+  it("uses trigram rank alone without an embedding and RRF with an embedding", () => {
     const f = parseQueryWithRules("vegan protein");
     const db = drizzle.mock({ schema });
     const keyword = buildSearchQuery(db, f, { embedding: null, rawQuery: "vegan protein" }).toSQL();
     const hybrid = buildSearchQuery(db, f, { embedding: [0.1, 0.2], rawQuery: "vegan protein" }).toSQL();
+
     expect(keyword.sql).not.toContain("<=>");
+    expect(keyword.sql).toContain("word_similarity");
+    expect(keyword.sql).toContain("row_number() over");
     expect(hybrid.sql).toContain("<=>");
+    expect(hybrid.sql.match(/row_number\(\) over/g)).toHaveLength(2);
     expect(hybrid.params).toContain("[0.1,0.2]");
+    expect(hybrid.params.filter((value) => value === 60)).toHaveLength(2);
   });
 });

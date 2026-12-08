@@ -3,6 +3,8 @@ import type { Database } from "./db";
 import type { QueryFilters } from "./query-filters";
 import { products } from "./schema";
 
+export const RRF_K = 60;
+
 export type ProductResult = {
   id: string;
   name: string;
@@ -53,11 +55,19 @@ export function buildSearchQuery(
     conditions.push(lte(products.priceCents, Math.round(filters.max_price_usd * 100)));
   if (filters.in_stock_only) conditions.push(gt(products.stockQty, 0));
 
-  const text = `${filters.semantic_query} ${opts.rawQuery}`.trim();
+  const text = filters.semantic_query.trim() || opts.rawQuery.trim();
   const trigram = sql<number>`word_similarity(${text}, ${products.searchText})`;
+  const keywordRank = sql<number>`row_number() over (order by ${trigram} desc, ${products.id} asc)`;
+  const keywordRrf = sql<number>`(1.0 / (${RRF_K} + ${keywordRank}))`;
+
   const score = opts.embedding
-    ? sql<number>`(0.75 * coalesce(1 - (${cosineDistance(products.embedding, opts.embedding)}), 0) + 0.25 * ${trigram})`
-    : trigram;
+    ? (() => {
+        const distance = cosineDistance(products.embedding, opts.embedding);
+        const semanticRank = sql<number>`row_number() over (order by ${distance} asc nulls last, ${products.id} asc)`;
+        const semanticRrf = sql<number>`case when ${products.embedding} is null then 0.0 else 1.0 / (${RRF_K} + ${semanticRank}) end`;
+        return sql<number>`(${keywordRrf} + ${semanticRrf})`;
+      })()
+    : keywordRrf;
   const byScore = desc(sql.identifier("score"));
 
   const orderBy =

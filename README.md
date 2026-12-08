@@ -14,7 +14,7 @@ Next.js (App Router, TypeScript) · Postgres + pgvector · Claude (`@anthropic-a
 query ──► LLM ─────► QueryFilters {semantic_query, category, dietary, min/max price, in_stock_only, sort}
    └────► OpenAI embedding ─┐
                             ▼
-          SQL: hard filters in WHERE + score = 0.75·vector + 0.25·trigram
+          SQL: hard filters in WHERE + RRF(vector rank, trigram rank)
                             ▼
           rows from DB ──► response (price/stock copied verbatim)
 ```
