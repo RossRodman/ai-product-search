@@ -1,5 +1,6 @@
 import type { Category, DietaryTag } from "./catalog";
 import type { QueryFilters } from "./query-filters";
+import { normalizeSearchQuery } from "./query-normalizer";
 
 const N = String.raw`\$?\s*(\d+(?:[.,]\d+)?)\s*(?:\$|usd|dollars?|доларів|дол\.?|баксів)?`;
 
@@ -50,7 +51,7 @@ const FILLER = /in stock|available|в наявності|є в наявност�
 const toNumber = (s: string) => Number(s.replace(",", "."));
 
 export function parseQueryWithRules(query: string): QueryFilters {
-  let rest = query.toLowerCase();
+  let rest = normalizeSearchQuery(query);
   let min: number | null = null;
   let max: number | null = null;
 

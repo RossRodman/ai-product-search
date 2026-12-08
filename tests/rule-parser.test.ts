@@ -61,7 +61,7 @@ describe("rule-based parser", () => {
 
   it("keeps the product words in semantic_query and drops price and stock words", () => {
     expect(parseQueryWithRules("Vegan protein under $40, in stock").semantic_query).toBe("vegan protein");
-    expect(parseQueryWithRules("вітаміни від 10 до 30 доларів").semantic_query).toBe("вітаміни");
+    expect(parseQueryWithRules("вітаміни від 10 до 30 доларів").semantic_query).toBe("vitamin");
     expect(parseQueryWithRules("cheapest creatine").semantic_query).toBe("creatine");
   });
 

@@ -56,6 +56,20 @@ describe.skipIf(!url)("hybrid search", () => {
     expect(hits / goldenSet.length).toBeGreaterThanOrEqual(0.9);
   });
 
+  it.each([
+    ["protein", "protien"],
+    ["vegan protein", "veagn protien"],
+    ["plant based protein", "веганський протеїн"],
+  ])("returns the same top 5 for %s and %s", async (canonical, variant) => {
+    const search = async (query: string) => {
+      const filters = parseQueryWithRules(query);
+      return buildSearchQuery(db, filters, { embedding: null, rawQuery: query, limit: 5 });
+    };
+
+    const [canonicalRows, variantRows] = await Promise.all([search(canonical), search(variant)]);
+    expect(variantRows.map(({ id }) => id)).toEqual(canonicalRows.map(({ id }) => id));
+  });
+
   it("uses reciprocal-rank fusion for vector and trigram results", async () => {
     const queryVector = Array.from({ length: 1536 }, (_, i) => (i === 0 ? 1 : 0));
     const nearVector = Array.from({ length: 1536 }, (_, i) => (i === 0 ? 0.9 : i === 1 ? 0.1 : 0));
