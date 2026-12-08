@@ -1,6 +1,6 @@
 import { and, arrayContains, asc, cosineDistance, desc, eq, gt, gte, lte, sql, type SQL } from "drizzle-orm";
 import type { Database } from "./db";
-import type { QueryFilters } from "./query-parser";
+import type { QueryFilters } from "./query-filters";
 import { products } from "./schema";
 
 export type ProductResult = {

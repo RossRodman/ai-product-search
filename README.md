@@ -1,17 +1,17 @@
 # AI product search
 
-Natural-language search for a store: a query like **"vegan protein under $40"** is turned into structured filters (Claude) and combined with semantic search (OpenAI embeddings + pgvector) over 200 test products. Prices and stock come **only from the database**: the LLM returns search intent and never sees or outputs product data.
+Natural-language search for a store: a query like **"vegan protein under $40"** is turned into structured filters (Claude or OpenAI) and combined with semantic search (OpenAI embeddings + pgvector) over 200 test products. Prices and stock come **only from the database**: the LLM returns search intent and never sees or outputs product data.
 
 Handles typos (pg_trgm), synonyms and other languages (embeddings, plus the LLM normalising the query to English).
 
 ## Stack
 
-Next.js (App Router, TypeScript) · Postgres + pgvector · Claude (`@anthropic-ai/sdk`, structured outputs) · OpenAI `text-embedding-3-small` · Vitest · Vercel
+Next.js (App Router, TypeScript) · Postgres + pgvector · Claude (`@anthropic-ai/sdk`) or OpenAI (`openai`) with structured outputs · OpenAI `text-embedding-3-small` · Vitest · Vercel
 
 ## How a search works
 
 ```
-query ──► Claude ──► QueryFilters {semantic_query, category, dietary, min/max price, in_stock_only, sort}
+query ──► LLM ─────► QueryFilters {semantic_query, category, dietary, min/max price, in_stock_only, sort}
    └────► OpenAI embedding ─┐
                             ▼
           SQL: hard filters in WHERE + score = 0.75·vector + 0.25·trigram
@@ -19,7 +19,7 @@ query ──► Claude ──► QueryFilters {semantic_query, category, dietary
           rows from DB ──► response (price/stock copied verbatim)
 ```
 
-If Claude is unavailable, a heuristic parser is used. If there is no OpenAI key, ranking is keyword-only.
+The LLM is chosen with `LLM_PROVIDER` (`claude` by default, or `openai`). Its output is validated with the same Zod schema; if the provider fails or returns invalid filters, a rule-based parser is used. If there is no OpenAI key, ranking is keyword-only.
 
 ## Getting started
 
@@ -65,7 +65,10 @@ src/lib/embed-catalog.ts      embeds new or changed products (md5 of the search 
 src/lib/schema.ts             Drizzle schema: products table and indexes
 src/lib/db.ts                 Postgres pool + Drizzle client
 src/lib/catalog.ts            shared categories / dietary tags
-src/lib/query-parser.ts       Claude → QueryFilters (+ heuristic fallback)
+src/lib/query-filters.ts      QueryFilters Zod schema and LLM prompt
+src/lib/llm-parsers.ts        Claude and OpenAI providers behind one interface
+src/lib/rule-parser.ts        rule-based parser (English and Ukrainian)
+src/lib/query-parser.ts       LLM → validated filters, falls back to the rules
 src/lib/search.ts             search query (Drizzle), row → result mapping
 src/lib/search-service.ts     parse + embed + query
 src/app/api/search/route.ts   GET /api/search?q=

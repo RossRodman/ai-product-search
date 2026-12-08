@@ -1,12 +1,13 @@
 import { getDb } from "./db";
 import { embed, embeddingsEnabled } from "./embeddings";
-import { parseQuery, type QueryFilters } from "./query-parser";
+import type { QueryFilters } from "./query-filters";
+import { parseQuery, type ParsedQuery } from "./query-parser";
 import { buildSearchQuery, rowToResult, type ProductResult } from "./search";
 
 export type SearchResponse = {
   query: string;
   filters: QueryFilters;
-  parser: "claude" | "heuristic";
+  parser: ParsedQuery["parser"];
   mode: "hybrid" | "keyword";
   results: ProductResult[];
 };

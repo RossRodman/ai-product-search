@@ -2,7 +2,7 @@ import { TransactionRollbackError } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
 import { afterAll, describe, expect, it } from "vitest";
-import { parseQueryHeuristic } from "@/lib/query-parser";
+import { parseQueryWithRules } from "@/lib/rule-parser";
 import * as schema from "@/lib/schema";
 import { buildSearchQuery, rowToResult } from "@/lib/search";
 
@@ -71,7 +71,7 @@ describe.skipIf(!url)("database schema (after migrations)", () => {
         },
       ]);
 
-      const filters = parseQueryHeuristic("vegan protein under $40");
+      const filters = parseQueryWithRules("vegan protein under $40");
       const rows = await buildSearchQuery(tx, filters, { embedding: vector, rawQuery: "vegan protein" });
       const results = rows.map(rowToResult);
 
