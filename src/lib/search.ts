@@ -1,6 +1,7 @@
 import { and, arrayContains, asc, cosineDistance, desc, eq, gt, gte, lte, sql, type SQL } from "drizzle-orm";
 import type { Database } from "./db";
 import type { QueryFilters } from "./query-filters";
+import { normalizeSearchQuery } from "./query-normalizer";
 import { products } from "./schema";
 
 export const RRF_K = 60;
@@ -55,7 +56,7 @@ export function buildSearchQuery(
     conditions.push(lte(products.priceCents, Math.round(filters.max_price_usd * 100)));
   if (filters.in_stock_only) conditions.push(gt(products.stockQty, 0));
 
-  const text = filters.semantic_query.trim() || opts.rawQuery.trim();
+  const text = normalizeSearchQuery(filters.semantic_query.trim() || opts.rawQuery.trim());
   const trigram = sql<number>`word_similarity(${text}, ${products.searchText})`;
   const keywordRank = sql<number>`row_number() over (order by ${trigram} desc, ${products.id} asc)`;
   const keywordRrf = sql<number>`(1.0 / (${RRF_K} + ${keywordRank}))`;

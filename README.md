@@ -2,7 +2,8 @@
 
 Natural-language search for a store: a query like **"vegan protein under $40"** is turned into structured filters (Claude or OpenAI) and combined with semantic search (OpenAI embeddings + pgvector) over 200 test products. Prices and stock come **only from the database**: the LLM returns search intent and never sees or outputs product data.
 
-Handles typos (pg_trgm), synonyms and other languages (embeddings, plus the LLM normalising the query to English).
+Normalises common typos and synonyms before ranking (`protien` → `protein`, `plant based` / `веганський` →
+`vegan`), with pg_trgm and embeddings covering fuzzy wording and other languages.
 
 ## Stack
 
