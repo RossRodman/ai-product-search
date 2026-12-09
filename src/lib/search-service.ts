@@ -1,5 +1,6 @@
 import { getDb } from "./db";
 import { embed, embeddingsEnabled } from "./embeddings";
+import type { QueryFilters } from "./query-filters";
 import { parseQuery, type ParsedQuery } from "./query-parser";
 import { buildSearchQuery, rowToResult } from "./search";
 import type { SearchResponse } from "./search-response";
@@ -19,9 +20,9 @@ async function parseWithCache(query: string) {
   return { ...parsed, cached: false };
 }
 
-export async function searchProducts(query: string): Promise<SearchResponse> {
+export async function searchProducts(query: string, userFilters?: QueryFilters): Promise<SearchResponse> {
   const [{ filters, parser, cached }, embedding] = await Promise.all([
-    parseWithCache(query),
+    userFilters ? { filters: userFilters, parser: "user" as const, cached: false } : parseWithCache(query),
     embeddingsEnabled() ? embed([query]).then(([v]) => v) : Promise.resolve(null),
   ]);
 

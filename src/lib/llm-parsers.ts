@@ -52,9 +52,10 @@ export function openaiParser(client?: OpenAI): LlmParser {
 
 const parsers: Record<LlmProvider, LlmParser> = { claude: claudeParser(), openai: openaiParser() };
 
-export function getLlmParser(provider = process.env.LLM_PROVIDER || "claude"): LlmParser {
+export function getLlmParser(provider = process.env.LLM_PROVIDER || "claude"): LlmParser | null {
+  if (provider === "rules") return null;
   if (!LLM_PROVIDERS.includes(provider as LlmProvider)) {
-    throw new Error(`LLM_PROVIDER must be one of ${LLM_PROVIDERS.join(", ")}, got "${provider}"`);
+    throw new Error(`LLM_PROVIDER must be one of ${LLM_PROVIDERS.join(", ")} or rules, got "${provider}"`);
   }
   return parsers[provider as LlmProvider];
 }
