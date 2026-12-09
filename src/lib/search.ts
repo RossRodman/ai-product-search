@@ -2,22 +2,10 @@ import { and, arrayContains, asc, cosineDistance, desc, eq, gt, gte, lte, sql, t
 import type { Database } from "./db";
 import type { QueryFilters } from "./query-filters";
 import { normalizeSearchQuery } from "./query-normalizer";
+import type { ProductResult } from "./search-response";
 import { products } from "./schema";
 
 export const RRF_K = 60;
-
-export type ProductResult = {
-  id: string;
-  name: string;
-  brand: string;
-  category: string;
-  description: string;
-  dietary: string[];
-  price: { cents: number; currency: string; formatted: string };
-  inStock: boolean;
-  stockQty: number;
-  score: number;
-};
 
 export type ProductRow = Awaited<ReturnType<typeof buildSearchQuery>>[number];
 
