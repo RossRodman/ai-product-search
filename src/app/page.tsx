@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import type { SearchResponse } from "@/lib/search-service";
+import type { SearchResponse } from "@/lib/search-response";
 
 const EXAMPLES = [
   "vegan protein under $40",

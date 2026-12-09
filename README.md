@@ -71,11 +71,27 @@ src/lib/llm-parsers.ts        Claude and OpenAI providers behind one interface
 src/lib/rule-parser.ts        rule-based parser (English and Ukrainian)
 src/lib/query-parser.ts       LLM → validated filters, falls back to the rules
 src/lib/search.ts             search query (Drizzle), row → result mapping
-src/lib/search-service.ts     parse + embed + query
-src/app/api/search/route.ts   GET /api/search?q=
+src/lib/search-service.ts     parse (cached) + embed + query
+src/lib/search-response.ts    API response contract (Zod)
+src/lib/rate-limit.ts         in-memory rate limiter
+src/lib/ttl-cache.ts          in-memory TTL + LRU cache
+src/app/api/search/route.ts   GET /api/search?q=: validation, rate limit, logging
 src/app/page.tsx              demo UI
 tests/                        Vitest (tests/integration needs DATABASE_URL)
 ```
+
+## API
+
+`GET /api/search?q=<query>` (1–200 characters)
+
+| Status | Body                                                  | When                                     |
+| ------ | ----------------------------------------------------- | ---------------------------------------- |
+| 200    | `{ query, filters, parser, cached, mode, results[] }` | search ran (an empty `results` is fine)  |
+| 400    | `{ error }`                                           | `q` is missing, blank or too long        |
+| 429    | `{ error }` + `Retry-After`                           | more than 30 requests a minute per IP    |
+| 500    | `{ error: "Search failed" }`                          | unexpected failure, details only in logs |
+
+The contract is the Zod schema in `src/lib/search-response.ts`. Every response has `Cache-Control: no-store` and `X-RateLimit-Limit` / `X-RateLimit-Remaining`. Parsed filters from the LLM are cached in memory for an hour (500 queries, case- and space-insensitive), so a repeated query skips the LLM; prices and stock are always read from the database. Each request writes one JSON log line: status, time, query, parser, cache hit, mode and result count (no IP).
 
 ## Deploying to Vercel
 
