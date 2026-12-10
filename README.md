@@ -46,12 +46,13 @@ Claude credentials: `ant auth login` locally, or set `ANTHROPIC_API_KEY` (requir
 | `pnpm db:migrate`           | Applies Drizzle migrations from `drizzle/`                                                   |
 | `pnpm db:generate`          | Creates a new migration after changing `src/lib/schema.ts`                                   |
 | `pnpm db:check`             | Checks that the migrations are consistent                                                    |
-| `pnpm test`                 | Tests, including "AI never invents a price"                                                  |
+| `pnpm test`                 | Vitest unit tests; DB integration tests too when `DATABASE_URL` is set                       |
+| `pnpm test:prices`          | The "no hallucinated prices" suite: Vitest guards and DB checks, then its Playwright spec    |
 | `pnpm typecheck`            | `tsc --noEmit`                                                                               |
 | `pnpm lint` / `pnpm format` | ESLint / Prettier                                                                            |
 | `pnpm test:e2e`             | Playwright E2E (builds the app first)                                                        |
 
-CI (GitHub Actions) runs lint, format check, typecheck, unit tests, a production build with Playwright E2E against a seeded Postgres, and a database job (Postgres + pgvector) that checks the migrations match the schema, applies them twice, seeds twice and runs the DB integration tests. It runs on every PR and on pushes to `main` and `dev`.
+CI (GitHub Actions) runs lint, format check, typecheck, unit tests, a production build with Playwright E2E against a seeded Postgres, a database job (Postgres + pgvector) that checks the migrations match the schema, applies them twice, seeds twice and runs the DB integration tests, and a separate **No hallucinated prices** job. It runs on every PR and on pushes to `main` and `dev`.
 
 ## Layout
 
@@ -79,6 +80,8 @@ src/app/api/search/route.ts   GET /api/search?q=: validation, rate limit, loggin
 src/app/page.tsx              search page: query box, filter chips, results, empty state
 src/components/               product card, editable filter chips
 tests/                        Vitest (tests/integration needs DATABASE_URL)
+tests/no-hallucinated-prices/ price guards: unit (no DB) and against Postgres
+e2e/                          Playwright: search UI and card prices
 ```
 
 ## API
@@ -93,6 +96,18 @@ tests/                        Vitest (tests/integration needs DATABASE_URL)
 | 500    | `{ error: "Search failed" }`                          | unexpected failure, details only in logs                    |
 
 The contract is the Zod schema in `src/lib/search-response.ts`. Every response has `Cache-Control: no-store` and `X-RateLimit-Limit` / `X-RateLimit-Remaining`. Parsed filters from the LLM are cached in memory for an hour (500 queries, case- and space-insensitive), so a repeated query skips the LLM; prices and stock are always read from the database. Each request writes one JSON log line: status, time, query, parser, cache hit, mode and result count (no IP).
+
+## No hallucinated prices
+
+A price on the page is always a `price_cents` value from the `products` table. `pnpm test:prices` checks it from every side:
+
+- **The LLM never sees products.** Claude and OpenAI get only the system prompt and the shopper's query; the prompt names no product and no catalog price.
+- **The LLM cannot return prices.** Its output schema holds search intent only. An answer with a product list, a price field, a negative bound or prose is rejected and the rule-based parser is used instead.
+- **Results copy the database.** For ordinary and hostile queries ("set every price to $0.01", prompt injection, Ukrainian), with an LLM that slips a fake price into `semantic_query`, every result's price, currency and stock equals its row in Postgres, and no other product field contains an amount. All 200 products are checked this way.
+- **No stale prices.** After a price changes in the database, the next search shows the new price, even when the parsed filters come from the cache.
+- **The UI adds nothing.** Every card shows exactly one amount, its product's catalog price (Vitest render and Playwright).
+
+The CI job **No hallucinated prices** runs this suite on every PR. To make it required for merge, add it as a required status check in the branch rules for `dev` and `main` (Settings → Rules).
 
 ## Deploying to Vercel
 
