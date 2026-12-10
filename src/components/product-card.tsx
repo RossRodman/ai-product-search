@@ -4,6 +4,7 @@ export function ProductCard({ product }: { product: ProductResult }) {
   return (
     <article
       data-testid="product-card"
+      data-product-id={product.id}
       className="flex flex-col gap-2 rounded-lg border border-neutral-200 p-4 dark:border-neutral-800"
     >
       <div className="flex items-start justify-between gap-3">
