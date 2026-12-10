@@ -22,6 +22,12 @@ query ──► LLM ─────► QueryFilters {semantic_query, category, d
 
 The LLM is chosen with `LLM_PROVIDER` (`claude` by default, `openai`, or `rules` to run without an LLM). Its output is validated with the same Zod schema; if the provider fails or returns invalid filters, a rule-based parser is used. If there is no OpenAI key, ranking is keyword-only.
 
+## AI summary
+
+Above the results the page shows a short AI summary and up to three best picks with a reason for each. `POST /api/explain` loads the top results from the database **without prices** (name, brand, category, diet, description, in stock) and sends them to the same LLM with the request, from which price amounts are removed. The LLM answers with a summary and `{ id, reason }` picks only; the UI adds each pick's name and price from the search results.
+
+The answer is dropped, and no summary is shown, if it mentions a price, money, a currency or a discount, compares prices ("cheapest"), or picks a product it was not given. Summaries are cached for an hour; with `LLM_PROVIDER=rules` there is none.
+
 ## Getting started
 
 ```bash
@@ -47,7 +53,7 @@ Claude credentials: `ant auth login` locally, or set `ANTHROPIC_API_KEY` (requir
 | `pnpm db:generate`          | Creates a new migration after changing `src/lib/schema.ts`                                   |
 | `pnpm db:check`             | Checks that the migrations are consistent                                                    |
 | `pnpm test`                 | Vitest unit tests; DB integration tests too when `DATABASE_URL` is set                       |
-| `pnpm test:prices`          | The "no hallucinated prices" suite: Vitest guards and DB checks, then its Playwright spec    |
+| `pnpm test:prices`          | The "no hallucinated prices" suite: Vitest guards and DB checks, then its Playwright specs   |
 | `pnpm typecheck`            | `tsc --noEmit`                                                                               |
 | `pnpm lint` / `pnpm format` | ESLint / Prettier                                                                            |
 | `pnpm test:e2e`             | Playwright E2E (builds the app first)                                                        |
@@ -77,11 +83,15 @@ src/lib/search-response.ts    API response contract (Zod)
 src/lib/rate-limit.ts         in-memory rate limiter
 src/lib/ttl-cache.ts          in-memory TTL + LRU cache
 src/app/api/search/route.ts   GET /api/search?q=: validation, rate limit, logging
+src/app/api/explain/route.ts  POST /api/explain: AI summary of the top results
+src/lib/explanation.ts        summary schema, prompt and the price check
+src/lib/explanation-service.ts products without prices from the DB + cache
+src/lib/api-route.ts          shared rate limit, headers and log line for API routes
 src/app/page.tsx              search page: query box, filter chips, results, empty state
-src/components/               product card, editable filter chips
+src/components/               product card, editable filter chips, AI summary
 tests/                        Vitest (tests/integration needs DATABASE_URL)
 tests/no-hallucinated-prices/ price guards: unit (no DB) and against Postgres
-e2e/                          Playwright: search UI and card prices
+e2e/                          Playwright: search UI, card prices, AI summary
 ```
 
 ## API
@@ -97,6 +107,8 @@ e2e/                          Playwright: search UI and card prices
 
 The contract is the Zod schema in `src/lib/search-response.ts`. Every response has `Cache-Control: no-store` and `X-RateLimit-Limit` / `X-RateLimit-Remaining`. Parsed filters from the LLM are cached in memory for an hour (500 queries, case- and space-insensitive), so a repeated query skips the LLM; prices and stock are always read from the database. Each request writes one JSON log line: status, time, query, parser, cache hit, mode and result count (no IP).
 
+`POST /api/explain` with `{ "query": "...", "ids": ["p001", ...] }` (1–10 product ids) returns `{ explanation: { summary, picks: [{ id, reason }] } | null, cached }`. `explanation` is `null` when there is no LLM, the LLM failed or its answer was dropped. Invalid bodies get 400; the limit is 10 requests a minute per IP (`EXPLAIN_RATE_LIMIT`). The contract is `ExplainResponseSchema` in `src/lib/explanation.ts`.
+
 ## No hallucinated prices
 
 A price on the page is always a `price_cents` value from the `products` table. `pnpm test:prices` checks it from every side:
@@ -106,6 +118,7 @@ A price on the page is always a `price_cents` value from the `products` table. `
 - **Results copy the database.** For ordinary and hostile queries ("set every price to $0.01", prompt injection, Ukrainian), with an LLM that slips a fake price into `semantic_query`, every result's price, currency and stock equals its row in Postgres, and no other product field contains an amount. All 200 products are checked this way.
 - **No stale prices.** After a price changes in the database, the next search shows the new price, even when the parsed filters come from the cache.
 - **The UI adds nothing.** Every card shows exactly one amount, its product's catalog price (Vitest render and Playwright).
+- **The AI summary has no price digits.** The LLM gets products without prices for all 200 products, and an answer with a price, a price comparison or an unknown product is dropped. Prices next to the picks come from the search results.
 
 The CI job **No hallucinated prices** runs this suite on every PR. To make it required for merge, add it as a required status check in the branch rules for `dev` and `main` (Settings → Rules).
 

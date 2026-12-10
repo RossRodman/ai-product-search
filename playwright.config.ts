@@ -18,6 +18,12 @@ export default defineConfig({
     url: `http://localhost:${PORT}`,
     reuseExistingServer: !process.env.CI,
     timeout: 180_000,
-    env: { ...process.env, LLM_PROVIDER: "rules", OPENAI_API_KEY: "", SEARCH_RATE_LIMIT: "1000" },
+    env: {
+      ...process.env,
+      LLM_PROVIDER: "rules",
+      OPENAI_API_KEY: "",
+      SEARCH_RATE_LIMIT: "1000",
+      EXPLAIN_RATE_LIMIT: "1000",
+    },
   },
 });

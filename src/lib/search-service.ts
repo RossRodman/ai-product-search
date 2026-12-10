@@ -4,11 +4,9 @@ import type { QueryFilters } from "./query-filters";
 import { parseQuery, type ParsedQuery } from "./query-parser";
 import { buildSearchQuery, rowToResult } from "./search";
 import type { SearchResponse } from "./search-response";
-import { createTtlCache } from "./ttl-cache";
+import { cacheKey, createTtlCache } from "./ttl-cache";
 
 const parsedQueries = createTtlCache<ParsedQuery>(500, 60 * 60 * 1000);
-
-const cacheKey = (query: string) => query.normalize("NFKC").toLowerCase().replace(/\s+/g, " ").trim();
 
 async function parseWithCache(query: string) {
   const key = cacheKey(query);

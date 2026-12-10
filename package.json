@@ -15,7 +15,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test:e2e": "playwright test",
-    "test:prices": "vitest run tests/no-hallucinated-prices && playwright test no-hallucinated-prices",
+    "test:prices": "vitest run tests/no-hallucinated-prices && playwright test no-hallucinated-prices ai-explanation",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:check": "drizzle-kit check",
