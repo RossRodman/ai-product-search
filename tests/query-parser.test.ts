@@ -130,8 +130,9 @@ describe("LLM providers", () => {
   });
 
   it("picks the provider from LLM_PROVIDER and rejects unknown ones", () => {
-    expect(getLlmParser("claude").provider).toBe("claude");
-    expect(getLlmParser("openai").provider).toBe("openai");
+    expect(getLlmParser("claude")?.provider).toBe("claude");
+    expect(getLlmParser("openai")?.provider).toBe("openai");
+    expect(getLlmParser("rules")).toBeNull();
     expect(() => getLlmParser("gemini")).toThrow(/LLM_PROVIDER/);
   });
 });

@@ -23,7 +23,7 @@ export const SearchResponseSchema = z
   .object({
     query: z.string(),
     filters: QueryFiltersSchema,
-    parser: z.enum([...LLM_PROVIDERS, "rules"]),
+    parser: z.enum([...LLM_PROVIDERS, "rules", "user"]),
     cached: z.boolean(),
     mode: z.enum(["hybrid", "keyword"]),
     results: z.array(ProductResultSchema),

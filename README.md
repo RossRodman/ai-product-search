@@ -20,7 +20,7 @@ query ──► LLM ─────► QueryFilters {semantic_query, category, d
           rows from DB ──► response (price/stock copied verbatim)
 ```
 
-The LLM is chosen with `LLM_PROVIDER` (`claude` by default, or `openai`). Its output is validated with the same Zod schema; if the provider fails or returns invalid filters, a rule-based parser is used. If there is no OpenAI key, ranking is keyword-only.
+The LLM is chosen with `LLM_PROVIDER` (`claude` by default, `openai`, or `rules` to run without an LLM). Its output is validated with the same Zod schema; if the provider fails or returns invalid filters, a rule-based parser is used. If there is no OpenAI key, ranking is keyword-only.
 
 ## Getting started
 
@@ -51,7 +51,7 @@ Claude credentials: `ant auth login` locally, or set `ANTHROPIC_API_KEY` (requir
 | `pnpm lint` / `pnpm format` | ESLint / Prettier                                                                            |
 | `pnpm test:e2e`             | Playwright E2E (builds the app first)                                                        |
 
-CI (GitHub Actions) runs lint, format check, typecheck, unit tests, a production build with E2E, and a database job (Postgres + pgvector) that checks the migrations match the schema, applies them twice, seeds twice and runs the DB integration tests. It runs on every PR and on pushes to `main` and `dev`.
+CI (GitHub Actions) runs lint, format check, typecheck, unit tests, a production build with Playwright E2E against a seeded Postgres, and a database job (Postgres + pgvector) that checks the migrations match the schema, applies them twice, seeds twice and runs the DB integration tests. It runs on every PR and on pushes to `main` and `dev`.
 
 ## Layout
 
@@ -76,20 +76,21 @@ src/lib/search-response.ts    API response contract (Zod)
 src/lib/rate-limit.ts         in-memory rate limiter
 src/lib/ttl-cache.ts          in-memory TTL + LRU cache
 src/app/api/search/route.ts   GET /api/search?q=: validation, rate limit, logging
-src/app/page.tsx              demo UI
+src/app/page.tsx              search page: query box, filter chips, results, empty state
+src/components/               product card, editable filter chips
 tests/                        Vitest (tests/integration needs DATABASE_URL)
 ```
 
 ## API
 
-`GET /api/search?q=<query>` (1–200 characters)
+`GET /api/search?q=<query>` (1–200 characters). Optional `filters=<JSON>` (same shape as `filters` in the response) replaces LLM parsing: the UI sends it when the shopper edits a filter chip, and the response then has `parser: "user"`.
 
-| Status | Body                                                  | When                                     |
-| ------ | ----------------------------------------------------- | ---------------------------------------- |
-| 200    | `{ query, filters, parser, cached, mode, results[] }` | search ran (an empty `results` is fine)  |
-| 400    | `{ error }`                                           | `q` is missing, blank or too long        |
-| 429    | `{ error }` + `Retry-After`                           | more than 30 requests a minute per IP    |
-| 500    | `{ error: "Search failed" }`                          | unexpected failure, details only in logs |
+| Status | Body                                                  | When                                                        |
+| ------ | ----------------------------------------------------- | ----------------------------------------------------------- |
+| 200    | `{ query, filters, parser, cached, mode, results[] }` | search ran (an empty `results` is fine)                     |
+| 400    | `{ error }`                                           | `q` is missing, blank or too long, or `filters` is invalid  |
+| 429    | `{ error }` + `Retry-After`                           | more than 30 requests a minute per IP (`SEARCH_RATE_LIMIT`) |
+| 500    | `{ error: "Search failed" }`                          | unexpected failure, details only in logs                    |
 
 The contract is the Zod schema in `src/lib/search-response.ts`. Every response has `Cache-Control: no-store` and `X-RateLimit-Limit` / `X-RateLimit-Remaining`. Parsed filters from the LLM are cached in memory for an hour (500 queries, case- and space-insensitive), so a repeated query skips the LLM; prices and stock are always read from the database. Each request writes one JSON log line: status, time, query, parser, cache hit, mode and result count (no IP).
 

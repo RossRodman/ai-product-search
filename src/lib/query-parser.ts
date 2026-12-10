@@ -1,10 +1,12 @@
-import { getLlmParser, type LlmParser, type LlmProvider } from "./llm-parsers";
+import { getLlmParser, type LlmProvider } from "./llm-parsers";
 import { QueryFiltersSchema, type QueryFilters } from "./query-filters";
 import { parseQueryWithRules } from "./rule-parser";
 
 export type ParsedQuery = { filters: QueryFilters; parser: LlmProvider | "rules" };
 
-export async function parseQuery(query: string, llm: LlmParser = getLlmParser()): Promise<ParsedQuery> {
+export async function parseQuery(query: string, llm = getLlmParser()): Promise<ParsedQuery> {
+  if (!llm) return { filters: parseQueryWithRules(query), parser: "rules" };
+
   try {
     return { filters: QueryFiltersSchema.parse(await llm.parse(query)), parser: llm.provider };
   } catch (err) {

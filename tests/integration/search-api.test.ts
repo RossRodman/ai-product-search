@@ -30,9 +30,10 @@ const catalog = SeedCatalogSchema.parse(
 const byId = new Map(catalog.map((p) => [p.id, p]));
 
 let ip = 0;
-async function search(q: string) {
+async function search(q: string, filters?: object) {
+  const params = new URLSearchParams({ q, ...(filters ? { filters: JSON.stringify(filters) } : {}) });
   const res = await GET(
-    new Request(`http://localhost/api/search?q=${encodeURIComponent(q)}`, {
+    new Request(`http://localhost/api/search?${params}`, {
       headers: { "x-forwarded-for": `10.1.0.${++ip}` },
     }),
   );
@@ -82,6 +83,23 @@ describe.skipIf(!url)("GET /api/search against the database", () => {
     llm.fail = false;
     expect((await search("magnesium from 10 to 20")).body).toMatchObject({ parser: "claude", cached: false });
     expect(llm.calls).toBe(2);
+  });
+
+  it("applies filters edited by the user without calling the LLM", async () => {
+    const parsed = (await search("vegan protein under $40")).body;
+    llm.calls = 0;
+
+    const { body } = await search("vegan protein under $40", {
+      ...parsed.filters,
+      dietary: [],
+      max_price_usd: 30,
+    });
+
+    expect(llm.calls).toBe(0);
+    expect(body.parser).toBe("user");
+    expect(body.results.length).toBeGreaterThan(0);
+    expect(body.results.every((r) => r.category === "protein" && r.price.cents <= 3000)).toBe(true);
+    expect(body.results.some((r) => !r.dietary.includes("vegan"))).toBe(true);
   });
 
   it("returns an empty result list, not an error, when nothing matches", async () => {

@@ -1,10 +1,19 @@
 import { z } from "zod";
+import { QueryFiltersSchema } from "@/lib/query-filters";
 import { createRateLimiter } from "@/lib/rate-limit";
 import { searchProducts } from "@/lib/search-service";
 
 const QuerySchema = z.string().trim().min(1, "Missing ?q=").max(200, "Query too long (max 200 characters)");
 
-const RATE_LIMIT = 30;
+const parseJson = (text: string) => {
+  try {
+    return JSON.parse(text);
+  } catch {
+    return undefined;
+  }
+};
+
+const RATE_LIMIT = Number(process.env.SEARCH_RATE_LIMIT) || 30;
 const rateLimit = createRateLimiter(RATE_LIMIT, 60_000);
 
 export async function GET(request: Request) {
@@ -29,11 +38,16 @@ export async function GET(request: Request) {
     return respond(429, { error: "Too many requests, try again later" });
   }
 
-  const q = QuerySchema.safeParse(new URL(request.url).searchParams.get("q") ?? "");
+  const params = new URL(request.url).searchParams;
+  const q = QuerySchema.safeParse(params.get("q") ?? "");
   if (!q.success) return respond(400, { error: q.error.issues[0].message });
 
+  const rawFilters = params.get("filters");
+  const filters = rawFilters === null ? null : QueryFiltersSchema.safeParse(parseJson(rawFilters));
+  if (filters && !filters.success) return respond(400, { error: "Invalid filters" });
+
   try {
-    const result = await searchProducts(q.data);
+    const result = await searchProducts(q.data, filters?.data);
     return respond(200, result, {
       query: q.data,
       parser: result.parser,

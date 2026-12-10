@@ -36,11 +36,14 @@ const response: SearchResponse = {
 };
 
 let ip = 0;
-const request = (q: string | null, from = `10.0.0.${++ip}`) =>
+const request = (q: string | null, from = `10.0.0.${++ip}`, filters?: string) =>
   GET(
-    new Request(`http://localhost/api/search${q === null ? "" : `?q=${encodeURIComponent(q)}`}`, {
-      headers: { "x-forwarded-for": `${from}, 172.16.0.1` },
-    }),
+    new Request(
+      `http://localhost/api/search?${new URLSearchParams({ ...(q === null ? {} : { q }), ...(filters === undefined ? {} : { filters }) })}`,
+      {
+        headers: { "x-forwarded-for": `${from}, 172.16.0.1` },
+      },
+    ),
   );
 
 describe("GET /api/search", () => {
@@ -61,7 +64,29 @@ describe("GET /api/search", () => {
     expect(res.headers.get("x-ratelimit-limit")).toBe("30");
     expect(res.headers.get("x-ratelimit-remaining")).toBe("29");
     expect(SearchResponseSchema.parse(await res.json())).toEqual(response);
-    expect(searchProducts).toHaveBeenCalledWith("vegan protein under $40");
+    expect(searchProducts).toHaveBeenCalledWith("vegan protein under $40", undefined);
+  });
+
+  it("passes filters edited in the UI to the search instead of parsing the query", async () => {
+    const edited = { ...response.filters, dietary: [], max_price_usd: 20 };
+
+    const res = await request("vegan protein under $40", undefined, JSON.stringify(edited));
+
+    expect(res.status).toBe(200);
+    expect(searchProducts).toHaveBeenCalledWith("vegan protein under $40", edited);
+  });
+
+  it.each([
+    ["not JSON", "{oops"],
+    ["an unknown category", JSON.stringify({ ...response.filters, category: "cars" })],
+    ["min above max", JSON.stringify({ ...response.filters, min_price_usd: 50, max_price_usd: 10 })],
+    ["extra fields", JSON.stringify({ ...response.filters, price: 1 })],
+  ])("returns 400 when filters are %s", async (_, filters) => {
+    const res = await request("protein", undefined, filters);
+
+    expect(res.status).toBe(400);
+    expect(await res.json()).toEqual({ error: "Invalid filters" });
+    expect(searchProducts).not.toHaveBeenCalled();
   });
 
   it.each([
