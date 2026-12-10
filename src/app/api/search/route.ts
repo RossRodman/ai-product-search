@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { QueryFiltersSchema } from "@/lib/query-filters";
-import { createRateLimiter } from "@/lib/rate-limit";
+import { apiRoute } from "@/lib/api-route";
 import { searchProducts } from "@/lib/search-service";
 
 const QuerySchema = z.string().trim().min(1, "Missing ?q=").max(200, "Query too long (max 200 characters)");
@@ -13,30 +13,11 @@ const parseJson = (text: string) => {
   }
 };
 
-const RATE_LIMIT = Number(process.env.SEARCH_RATE_LIMIT) || 30;
-const rateLimit = createRateLimiter(RATE_LIMIT, 60_000);
+const start = apiRoute("search", Number(process.env.SEARCH_RATE_LIMIT) || 30);
 
 export async function GET(request: Request) {
-  const started = performance.now();
-  const ip = request.headers.get("x-forwarded-for")?.split(",")[0].trim() || "unknown";
-  const rate = rateLimit(ip);
-  const headers = new Headers({
-    "Cache-Control": "no-store",
-    "X-RateLimit-Limit": String(RATE_LIMIT),
-    "X-RateLimit-Remaining": String(rate.remaining),
-  });
-
-  const respond = (status: number, body: object, log: object = {}) => {
-    console.info(
-      JSON.stringify({ event: "search", status, ms: Math.round(performance.now() - started), ...log }),
-    );
-    return Response.json(body, { status, headers });
-  };
-
-  if (!rate.allowed) {
-    headers.set("Retry-After", String(rate.retryAfterSeconds));
-    return respond(429, { error: "Too many requests, try again later" });
-  }
+  const { respond, limited } = start(request);
+  if (limited) return limited;
 
   const params = new URL(request.url).searchParams;
   const q = QuerySchema.safeParse(params.get("q") ?? "");

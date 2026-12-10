@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { AiSummary } from "@/components/ai-summary";
 import { FilterChips } from "@/components/filter-chips";
 import { ProductCard } from "@/components/product-card";
 import type { QueryFilters } from "@/lib/query-filters";
@@ -107,6 +108,14 @@ export default function Home() {
             {PARSER_LABELS[data.parser]}
             {data.cached ? " (cached)" : ""} · {data.mode} search
           </p>
+
+          {data.results.length > 0 && (
+            <AiSummary
+              key={`${data.query}|${data.results.map((p) => p.id).join(",")}`}
+              query={data.filters.semantic_query || data.query}
+              results={data.results}
+            />
+          )}
 
           {data.results.length > 0 ? (
             <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

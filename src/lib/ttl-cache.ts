@@ -12,3 +12,5 @@ export function createTtlCache<T>(max: number, ttlMs: number, now = Date.now) {
     },
   };
 }
+
+export const cacheKey = (query: string) => query.normalize("NFKC").toLowerCase().replace(/\s+/g, " ").trim();
