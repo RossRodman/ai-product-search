@@ -1,10 +1,12 @@
 # AI product search
 
-[![CI](https://github.com/RossRodman/ai-product-search/actions/workflows/ci.yml/badge.svg)](https://github.com/RossRodman/ai-product-search/actions/workflows/ci.yml)
+[![CI](https://github.com/RossRodman/ai-product-search/actions/workflows/ci.yml/badge.svg)](https://github.com/RossRodman/ai-product-search/actions/workflows/ci.yml) [![Live demo](https://img.shields.io/badge/demo-live-000?logo=vercel)](https://ai-product-search-bay.vercel.app)
 
 Search a store in your own words: **"vegan protein under $40"**, **"веганський протеїн до 30$"** or **"chocolat protien bar"**. An LLM (Claude or OpenAI) turns the query into structured filters, Postgres finds the products with SQL filters plus semantic and fuzzy ranking, and the page shows them with filter chips you can edit and a short AI summary.
 
 Prices and stock come **only from the database**. The LLM never sees a price and is never allowed to write one, and a dedicated CI job proves it.
+
+**Live demo: [ai-product-search-bay.vercel.app](https://ai-product-search-bay.vercel.app)**
 
 ![Demo: a search, the AI summary, editing the filter chips and a query with typos](docs/demo.gif)
 
