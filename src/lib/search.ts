@@ -1,31 +1,13 @@
-import type { QueryFilters } from "./query-parser";
+import { and, arrayContains, asc, cosineDistance, desc, eq, gt, gte, lte, sql, type SQL } from "drizzle-orm";
+import type { Database } from "./db";
+import type { QueryFilters } from "./query-filters";
+import { normalizeSearchQuery } from "./query-normalizer";
+import type { ProductResult } from "./search-response";
+import { products } from "./schema";
 
-/** A product as returned to the client. Every field is copied from a DB row. */
-export type ProductResult = {
-  id: string;
-  name: string;
-  brand: string;
-  category: string;
-  description: string;
-  dietary: string[];
-  price: { cents: number; currency: string; formatted: string };
-  inStock: boolean;
-  stockQty: number;
-  score: number;
-};
+export const RRF_K = 60;
 
-export type ProductRow = {
-  id: string;
-  name: string;
-  brand: string;
-  category: string;
-  description: string;
-  dietary: string[];
-  price_cents: number;
-  currency: string;
-  stock_qty: number;
-  score: number;
-};
+export type ProductRow = Awaited<ReturnType<typeof buildSearchQuery>>[number];
 
 export function rowToResult(row: ProductRow): ProductResult {
   return {
@@ -36,60 +18,69 @@ export function rowToResult(row: ProductRow): ProductResult {
     description: row.description,
     dietary: row.dietary,
     price: {
-      cents: row.price_cents,
+      cents: row.priceCents,
       currency: row.currency,
       formatted: new Intl.NumberFormat("en-US", { style: "currency", currency: row.currency }).format(
-        row.price_cents / 100,
+        row.priceCents / 100,
       ),
     },
-    inStock: row.stock_qty > 0,
-    stockQty: row.stock_qty,
+    inStock: row.stockQty > 0,
+    stockQty: row.stockQty,
     score: Number(row.score),
   };
 }
 
-/**
- * Hybrid search: hard filters in WHERE, ranking = vector similarity (meaning,
- * synonyms, other languages) + trigram similarity (typos, exact words).
- * Without an embedding it falls back to trigram-only ranking.
- */
-export function buildSearchSql(
+export function buildSearchQuery(
+  db: Pick<Database, "select">,
   filters: QueryFilters,
-  opts: { embedding: string | null; rawQuery: string; limit?: number },
-): { text: string; values: unknown[] } {
-  const values: unknown[] = [];
-  const p = (v: unknown) => {
-    values.push(v);
-    return `$${values.length}`;
-  };
+  opts: { embedding: number[] | null; rawQuery: string; limit?: number },
+) {
+  const conditions: SQL[] = [];
+  if (filters.category) conditions.push(eq(products.category, filters.category));
+  if (filters.dietary.length) conditions.push(arrayContains(products.dietary, filters.dietary));
+  if (filters.min_price_usd != null)
+    conditions.push(gte(products.priceCents, Math.round(filters.min_price_usd * 100)));
+  if (filters.max_price_usd != null)
+    conditions.push(lte(products.priceCents, Math.round(filters.max_price_usd * 100)));
+  if (filters.in_stock_only) conditions.push(gt(products.stockQty, 0));
 
-  const where: string[] = [];
-  if (filters.category) where.push(`category = ${p(filters.category)}`);
-  if (filters.dietary.length) where.push(`dietary @> ${p(filters.dietary)}::text[]`);
-  if (filters.min_price_usd != null) where.push(`price_cents >= ${p(Math.round(filters.min_price_usd * 100))}`);
-  if (filters.max_price_usd != null) where.push(`price_cents <= ${p(Math.round(filters.max_price_usd * 100))}`);
-  if (filters.in_stock_only) where.push(`stock_qty > 0`);
+  const text = normalizeSearchQuery(filters.semantic_query.trim() || opts.rawQuery.trim());
+  const trigram = sql<number>`word_similarity(${text}, ${products.searchText})`;
+  const keywordRank = sql<number>`row_number() over (order by ${trigram} desc, ${products.id} asc)`;
+  const keywordRrf = sql<number>`(1.0 / (${RRF_K} + ${keywordRank}))`;
 
-  const textQ = p(`${filters.semantic_query} ${opts.rawQuery}`.trim());
-  const trigram = `word_similarity(${textQ}, search_text)`;
   const score = opts.embedding
-    ? `(0.75 * (1 - (embedding <=> ${p(opts.embedding)}::vector)) + 0.25 * ${trigram})`
-    : trigram;
+    ? (() => {
+        const distance = cosineDistance(products.embedding, opts.embedding);
+        const semanticRank = sql<number>`row_number() over (order by ${distance} asc nulls last, ${products.id} asc)`;
+        const semanticRrf = sql<number>`case when ${products.embedding} is null then 0.0 else 1.0 / (${RRF_K} + ${semanticRank}) end`;
+        return sql<number>`(${keywordRrf} + ${semanticRrf})`;
+      })()
+    : keywordRrf;
+  const byScore = desc(sql.identifier("score"));
 
   const orderBy =
     filters.sort === "price_asc"
-      ? "price_cents ASC, score DESC"
+      ? [asc(products.priceCents), byScore]
       : filters.sort === "price_desc"
-        ? "price_cents DESC, score DESC"
-        : "score DESC";
+        ? [desc(products.priceCents), byScore]
+        : [byScore];
 
-  const text = `
-    SELECT id, name, brand, category, description, dietary, price_cents, currency, stock_qty,
-           ${score} AS score
-    FROM products
-    ${where.length ? `WHERE ${where.join(" AND ")}` : ""}
-    ORDER BY ${orderBy}
-    LIMIT ${p(opts.limit ?? 20)}`;
-
-  return { text, values };
+  return db
+    .select({
+      id: products.id,
+      name: products.name,
+      brand: products.brand,
+      category: products.category,
+      description: products.description,
+      dietary: products.dietary,
+      priceCents: products.priceCents,
+      currency: products.currency,
+      stockQty: products.stockQty,
+      score: score.as("score"),
+    })
+    .from(products)
+    .where(conditions.length ? and(...conditions) : undefined)
+    .orderBy(...orderBy)
+    .limit(opts.limit ?? 20);
 }

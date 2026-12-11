@@ -1,9 +1,28 @@
 "use client";
 
 import { useState } from "react";
-import type { SearchResponse } from "@/lib/search-service";
+import { AiSummary } from "@/components/ai-summary";
+import { FilterChips } from "@/components/filter-chips";
+import { ProductCard } from "@/components/product-card";
+import type { QueryFilters } from "@/lib/query-filters";
+import type { SearchResponse } from "@/lib/search-response";
 
-const EXAMPLES = ["vegan protein under $40", "веганський протеїн до 40$", "chocolat protien bar", "cheapest keto snack"];
+const EXAMPLES = [
+  "vegan protein under $40",
+  "веганський протеїн до 40$",
+  "chocolat protien bar",
+  "cheapest keto snack",
+];
+
+const PARSER_LABELS: Record<SearchResponse["parser"], string> = {
+  claude: "Claude",
+  openai: "OpenAI",
+  rules: "rules",
+  user: "you",
+};
+
+const hasNarrowingFilters = (f: QueryFilters) =>
+  f.category !== null || f.dietary.length > 0 || f.min_price_usd !== null || f.max_price_usd !== null;
 
 export default function Home() {
   const [query, setQuery] = useState("");
@@ -11,13 +30,15 @@ export default function Home() {
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 
-  async function search(q: string) {
+  async function search(q: string, filters?: QueryFilters) {
     if (!q.trim()) return;
     setQuery(q);
     setLoading(true);
     setError(null);
     try {
-      const res = await fetch(`/api/search?q=${encodeURIComponent(q)}`);
+      const params = new URLSearchParams({ q });
+      if (filters) params.set("filters", JSON.stringify(filters));
+      const res = await fetch(`/api/search?${params}`);
       const json = await res.json();
       if (!res.ok) throw new Error(json.error ?? "Search failed");
       setData(json);
@@ -28,10 +49,14 @@ export default function Home() {
     }
   }
 
+  const refine = (filters: QueryFilters) => data && search(data.query, filters);
+
   return (
-    <main className="mx-auto max-w-3xl px-4 py-12">
+    <main className="mx-auto w-full max-w-5xl px-4 py-12">
       <h1 className="text-2xl font-semibold">AI product search</h1>
-      <p className="mt-1 text-sm text-neutral-500">Ask in your own words. Prices and stock come only from the store database.</p>
+      <p className="mt-1 text-sm text-neutral-500">
+        Ask in your own words. Prices and stock come only from the store database.
+      </p>
 
       <form
         className="mt-6 flex gap-2"
@@ -43,48 +68,88 @@ export default function Home() {
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
+          maxLength={200}
           placeholder="vegan protein under $40"
+          aria-label="Search products"
           className="flex-1 rounded-md border border-neutral-300 px-3 py-2 dark:border-neutral-700 dark:bg-neutral-900"
         />
-        <button disabled={loading} className="rounded-md bg-black px-4 py-2 text-white disabled:opacity-50 dark:bg-white dark:text-black">
+        <button
+          disabled={loading}
+          className="rounded-md bg-black px-4 py-2 text-white disabled:opacity-50 dark:bg-white dark:text-black"
+        >
           {loading ? "Searching…" : "Search"}
         </button>
       </form>
 
       <div className="mt-3 flex flex-wrap gap-2">
         {EXAMPLES.map((ex) => (
-          <button key={ex} onClick={() => search(ex)} className="rounded-full border px-3 py-1 text-xs text-neutral-600 dark:text-neutral-300">
+          <button
+            key={ex}
+            onClick={() => search(ex)}
+            className="rounded-full border px-3 py-1 text-xs text-neutral-600 dark:text-neutral-300"
+          >
             {ex}
           </button>
         ))}
       </div>
 
-      {error && <p className="mt-6 text-red-600">{error}</p>}
+      {error && (
+        <p role="alert" className="mt-6 text-red-600">
+          {error}
+        </p>
+      )}
 
       {data && (
-        <section className="mt-8">
-          <pre className="overflow-x-auto rounded-md bg-neutral-100 p-3 text-xs dark:bg-neutral-900">
-            {JSON.stringify({ parser: data.parser, mode: data.mode, filters: data.filters }, null, 2)}
-          </pre>
-          <p className="mt-4 text-sm text-neutral-500">{data.results.length} results</p>
-          <ul className="mt-2 divide-y divide-neutral-200 dark:divide-neutral-800">
-            {data.results.map((p) => (
-              <li key={p.id} className="flex items-start justify-between gap-4 py-3">
-                <div>
-                  <p className="font-medium">{p.name}</p>
-                  <p className="text-sm text-neutral-500">
-                    {p.brand} · {p.category} {p.dietary.length > 0 && `· ${p.dietary.join(", ")}`}
-                  </p>
-                </div>
-                <div className="text-right">
-                  <p className="font-medium">{p.price.formatted}</p>
-                  <p className={`text-xs ${p.inStock ? "text-green-600" : "text-neutral-400"}`}>
-                    {p.inStock ? `In stock (${p.stockQty})` : "Out of stock"}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ul>
+        <section aria-busy={loading} className={`mt-8 ${loading ? "opacity-60" : ""}`}>
+          <FilterChips filters={data.filters} onChange={refine} />
+
+          <p className="mt-4 text-sm text-neutral-500">
+            {data.results.length} {data.results.length === 1 ? "result" : "results"} · filters by{" "}
+            {PARSER_LABELS[data.parser]}
+            {data.cached ? " (cached)" : ""} · {data.mode} search
+          </p>
+
+          {data.results.length > 0 && (
+            <AiSummary
+              key={`${data.query}|${data.results.map((p) => p.id).join(",")}`}
+              query={data.filters.semantic_query || data.query}
+              results={data.results}
+            />
+          )}
+
+          {data.results.length > 0 ? (
+            <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {data.results.map((p) => (
+                <ProductCard key={p.id} product={p} />
+              ))}
+            </div>
+          ) : (
+            <div className="mt-6 rounded-lg border border-dashed border-neutral-300 p-8 text-center dark:border-neutral-700">
+              <h2 className="font-medium">No products match “{data.query}”</h2>
+              <p className="mt-1 text-sm text-neutral-500">
+                {hasNarrowingFilters(data.filters)
+                  ? "Try removing a filter or raising the price limit."
+                  : "Try different words or one of the examples above."}
+              </p>
+              {hasNarrowingFilters(data.filters) && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    refine({
+                      ...data.filters,
+                      category: null,
+                      dietary: [],
+                      min_price_usd: null,
+                      max_price_usd: null,
+                    })
+                  }
+                  className="mt-4 rounded-md border px-3 py-1.5 text-sm"
+                >
+                  Clear filters
+                </button>
+              )}
+            </div>
+          )}
         </section>
       )}
     </main>

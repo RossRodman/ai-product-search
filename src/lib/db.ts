@@ -1,7 +1,10 @@
+import { drizzle, type NodePgDatabase } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
+import * as schema from "./schema";
 
-// One pool per server instance (reused across hot reloads in dev).
-const globalForDb = globalThis as unknown as { pgPool?: Pool };
+export type Database = NodePgDatabase<typeof schema>;
+
+const globalForDb = globalThis as unknown as { pgPool?: Pool; db?: Database };
 
 export function getPool(): Pool {
   if (!globalForDb.pgPool) {
@@ -10,4 +13,9 @@ export function getPool(): Pool {
     globalForDb.pgPool = new Pool({ connectionString, max: 5 });
   }
   return globalForDb.pgPool;
+}
+
+export function getDb(): Database {
+  globalForDb.db ??= drizzle(getPool(), { schema });
+  return globalForDb.db;
 }

@@ -8,33 +8,51 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "data:generate": "tsx scripts/generate-products.ts",
     "db:up": "docker compose up -d",
-    "db:setup": "tsx scripts/db-setup.ts"
+    "db:setup": "drizzle-kit migrate && tsx scripts/db-seed.ts && tsx scripts/db-embed.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test:e2e": "playwright test",
+    "test:prices": "vitest run tests/no-hallucinated-prices && playwright test no-hallucinated-prices ai-explanation",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:check": "drizzle-kit check",
+    "db:seed": "tsx scripts/db-seed.ts",
+    "db:embed": "tsx scripts/db-embed.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",
+    "drizzle-orm": "^0.45.4",
     "next": "16.5.0",
-    "openai": "^7.69.0",
+    "openai": "~7.68.0",
     "pg": "^8.23.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/turbopack": "4.3.3",
-    "@types/node": "^20",
+    "@types/node": "^22.20.7",
     "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "dotenv": "^18.0.10",
+    "drizzle-kit": "^0.31.11",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
+    "eslint-config-prettier": "^10.1.9",
+    "prettier": "^3.10.1",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=22"
   }
 }
